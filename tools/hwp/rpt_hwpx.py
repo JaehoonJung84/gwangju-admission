@@ -42,7 +42,8 @@ INTENT = {'sec': 1670, 'item': 3000, 'sub': 3600, 'bl': 0}   # PDF 실측값
 
 def conv(py, src, dst, fmt):
     r = subprocess.run([py, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'hwp_conv.py'),
-                        src, dst, fmt], capture_output=True, text=True, timeout=300)
+                        src, dst, fmt], capture_output=True, text=True,
+                       encoding='utf-8', errors='replace', timeout=300)
     if 'save True' not in r.stdout:
         raise SystemExit('한글 변환 실패: %s %s' % (r.stdout, r.stderr))
 
