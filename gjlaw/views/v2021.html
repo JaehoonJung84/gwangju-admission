@@ -1,0 +1,114 @@
+
+<style>
+/*
+.as_view {
+    color: #666;
+    margin-left: 10px;
+    font-weight: bold;
+    border: 1px solid #666;
+    padding: 5px 14px 5px 30px;
+    font-size: 14px;
+    background: url(/_modules/bbs/views/basic/img/icon_preview.png) left top no-repeat;
+}
+*/
+
+.button_type1 {
+ background: #f8f8f8;
+  background-image: -webkit-linear-gradient(top, #f8f8f8, #ddd);
+  background-image: -moz-linear-gradient(top, #f8f8f8, #ddd);
+  background-image: -ms-linear-gradient(top, #f8f8f8, #ddd);
+  background-image: -o-linear-gradient(top, #f8f8f8, #ddd);
+  background-image: linear-gradient(to bottom, #f8f8f8, #ddd);
+  -webkit-border-radius: 3;
+  -moz-border-radius: 3;
+  border-radius: 3px;
+  font-family: Arial;
+  color: #222;
+  font-size: 14px;
+  padding: 3px 20px 3px 20px;
+  border: solid #ccc 1px;
+  text-decoration: none;
+  font-weight:700;
+  display:inline-block;
+  cursor:pointer
+}
+
+.button_type1:hover {
+  background: #ddd;
+  background-image: -webkit-linear-gradient(top, #ddd, #f8f8f8);
+  background-image: -moz-linear-gradient(top, #ddd, #f8f8f8);
+  background-image: -ms-linear-gradient(top, #ddd, #f8f8f8);
+  background-image: -o-linear-gradient(top, #ddd, #f8f8f8);
+  background-image: linear-gradient(to bottom, #ddd, #f8f8f8);
+  text-decoration: none;
+  }
+
+</style>
+<p class="tit">규정집<span class="arrow"></span>일반행정 <span class="arrow"></span> 직제 규정</p>
+
+<div style="display:grid">
+	<div style="justify-self: left;">
+		
+	</div>
+	<div style="justify-self: right;">
+		<a href="/page/?site=gwangju&mn=912&type=list&rc=294" class="button_type1 mn999_hidden" title="목록">목록</a>
+	</div>
+</div>
+
+<div class="rules_view">
+	<div class="rules_Tbl">
+		<table>
+			<caption>규정집 현행규정 안내표</caption>
+			<thead>
+				<tr>
+					<th colspan="2">직제 규정 <span class="date">제개정일 : 2010.10.04</span></th>
+				</tr>
+			</thead>	
+			<tbody>
+				<tr>
+					<td>규정</td>
+					<td class="txtl">
+													<a href="/site/widget/get_download/?file_name=2010-08-31-직제규정(2010-10-04).hwp&real_name=%2Fdatas%2Frules%2F3b4b87a5a5b1d1ad2dcb2bebace00c62.hwp&download_type=2"  title="새창 다운로드">2010-08-31-직제규정(2010-10-04).hwp</a>
+
+														<a id="as_0_294" class="btn_preview" href="/convert.php?fn=/datas/rules/3b4b87a5a5b1d1ad2dcb2bebace00c62.hwp" target="_blank" title="새창">바로보기</a>
+							
+							<a class="btn_download2" href="/site/widget/get_download/?file_name=2010-08-31-%EC%A7%81%EC%A0%9C%EA%B7%9C%EC%A0%95%282010-10-04%29.hwp&real_name=/datas/rules/3b4b87a5a5b1d1ad2dcb2bebace00c62.hwp&download_type=2" target="_blank" title="새창 다운로드">다운로드</a>
+							
+											</td>
+				</tr>
+				<tr>
+					<td colspan="2">
+						<div class="rules_box">
+													</div>
+					</td>
+				</tr>
+				<tr>
+					<td>별첨</td>
+					<td class="txtl"> 
+											</td>
+				</tr>
+			</tbody>
+		</table>
+	</div>
+</div>
+<div style="display:grid">
+	<div style="justify-self: left;">
+		
+	</div>
+	<div style="justify-self: right;">
+		<a href="/page/?site=gwangju&mn=912&type=list&rc=294" class="button_type1 mn999_hidden" title="목록으로 이동">목록</a>
+	</div>
+</div>
+
+<script>
+$('html, body').animate({
+	scrollTop : $("#rules_cnt").offset().top
+}, 500);
+
+$(document).ready(function() {
+	// URL 쿼리스트링에 mn:999 일 경우 목록 버튼 숨기기
+	if(location.search.includes('mn=999')) {
+		$('.mn999_hidden').hide();
+	}
+});
+</script>
