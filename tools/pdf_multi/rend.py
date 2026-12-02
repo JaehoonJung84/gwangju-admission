@@ -1,0 +1,328 @@
+# -*- coding: utf-8 -*-
+"""디자인 PDF 의 글월만 다른 말로 갈아끼운다 — 판·그림·괘선은 그대로 둔다.
+
+  python rend.py ug cn      → out_ug_cn.pdf
+"""
+import fitz, sys, io, re, os, importlib, tempfile
+import lay, cfg
+from fontTools.ttLib import TTFont
+from fontTools import subset as ftsubset
+from fontTools import merge
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+HAN = re.compile(r'[가-힣]')
+
+# 원본 글꼴 → 대체 글꼴 굵기. 원본은 자소를 뺀 부분집합이라 다른 말을 찍을 수 없다.
+FONTMAP = {
+    'TTMGothicL': 300, 'TTMGothicR': 400, 'TTMGothicM': 500,
+    'TTMGothicSB': 600, 'TTMGothicB': 700, 'TTMGothicEB': 800,
+    'TTOmniGothicB': 700, 'TTOmniGothicH': 900,
+    'SDGdGothic': 700, 'SDGyeokdongG204Rg': 400, 'SDGyeokdongG205Bd': 700,
+    'SDGyeokdongG206Hv': 900, 'SDMyeongjoNeoa-dMd': 500,
+    'SDGothicNeoa-bUltLt': 300, 'KoPubDotumLight': 300,
+    'Freesentation-6SemiBold': 600, 'Freesentation-8ExtraBold': 800,
+    'KBLJump_EB_ExtendedTTF': 800, 'EliceDXNeolli-Bd': 700,
+    'FieldGothicTEST-No.36XBo': 800, 'Ownglyph_the_sea_breeze-Rg': 400,
+}
+WEIGHTS = sorted(set(FONTMAP.values()))
+
+# 글꼴에 없는 글자는 모양이 같은 것으로 바꾼다.
+SUBST = {'∼': '~', '–': '-', '⋅': '·', 'ㆍ': '·'}
+
+# 중국어·일본어 글자 뒤에서는 낱말 사이가 아니어도 줄을 넘길 수 있다.
+CJK = ('⺀', '鿿', '豈', '﫿', '＀', '￯')
+NOBREAK_BEFORE = '，。、；：？！）」』】》%’”…·~-:/'
+NOBREAK_AFTER = '（「『【《‘“'
+
+
+def is_cjk(ch):
+    o = ord(ch)
+    return (0x2e80 <= o <= 0x9fff) or (0xf900 <= o <= 0xfaff) or (0xff00 <= o <= 0xffef)
+
+
+class Fonts(object):
+    def __init__(self, lang):
+        self.lang = lang
+        self.full = {w: os.path.join(HERE, 'fonts', 'Noto-%s-%d.ttf' % (lang, w))
+                     for w in WEIGHTS}
+        self.file = dict(self.full)
+        self.font = {w: fitz.Font(fontfile=p) for w, p in self.full.items()}
+        # 모자라는 글자를 떼어 올 글꼴(한글이 든 Noto Sans KR)
+        self.alt = {w: fitz.Font(fontfile=os.path.join(HERE, 'fonts', 'Noto-vi-%d.ttf' % w))
+                    for w in WEIGHTS}
+
+    def has(self, name, ch):
+        w = self.w(name)
+        return self.font[w].has_glyph(ord(ch)) or self.alt[w].has_glyph(ord(ch))
+
+    @staticmethod
+    def _cut(src, codes, out):
+        opt = ftsubset.Options()
+        opt.drop_tables += ['DSIG']
+        opt.layout_features = ['*']
+        opt.notdef_outline = True
+        sub = ftsubset.Subsetter(options=opt)
+        sub.populate(unicodes=codes)
+        f = ftsubset.load_font(src, opt)
+        sub.subset(f)
+        ftsubset.save_font(f, out, opt)
+
+    def shrink(self, used, outdir):
+        """쓴 글자만 남긴 글꼴을 따로 만들어 쓴다.
+
+        doc.subset_fonts() 는 쓰면 안 된다 — 원본 디자인 글꼴(KBLJump 등)까지 건드려
+        표지의 'GWANGJU' 가 겹쳐 찍힌다. 그래서 새로 넣는 글꼴만 미리 줄인다.
+        중문 글꼴(Noto Sans SC)에는 한글이 한 자도 없다. 카카오 채널명처럼
+        한글 그대로 두는 글월이 있으니, 모자라는 글자는 Noto Sans KR 에서 떼어 붙인다.
+        """
+        for w, chars in used.items():
+            if not chars:
+                continue
+            out = os.path.join(outdir, 'sub-%s-%d.ttf' % (self.lang, w))
+            codes = {ord(c) for c in chars}
+            have = {c for c in codes if self.font[w].has_glyph(c)}
+            lack = codes - have
+            self._cut(self.full[w], have, out)
+            if lack:
+                alt = os.path.join(HERE, 'fonts', 'Noto-vi-%d.ttf' % w)   # 한글이 든 Noto Sans KR
+                extra = os.path.join(outdir, 'extra-%s-%d.ttf' % (self.lang, w))
+                self._cut(alt, lack, extra)
+                merged = os.path.join(outdir, 'mrg-%s-%d.ttf' % (self.lang, w))
+                merge.Merger().merge([out, extra]).save(merged)
+                out = merged
+            self.file[w] = out
+
+    def w(self, name):
+        return FONTMAP.get(name, 400)
+
+    def f(self, name):
+        return self.font[self.w(name)]
+
+
+BULLET = re.compile(r'^(\s*(?:[○•\-–※]|\d{1,2}\.|\(\d{1,2}\))\s+)')
+
+
+def fix(t):
+    for a, b in SUBST.items():
+        t = t.replace(a, b)
+    return t
+
+
+def rgb(color):
+    return ((color >> 16) & 255) / 255.0, ((color >> 8) & 255) / 255.0, (color & 255) / 255.0
+
+
+def chunks(seg):
+    """줄을 넘길 수 있는 자리로 토막낸다. 한자는 글자마다, 로마자는 낱말마다."""
+    out, cur = [], ''
+    for i, ch in enumerate(seg):
+        if ch == ' ':
+            if cur:
+                out.append(cur)
+            cur = ''
+            out.append(' ')
+            continue
+        nxt = seg[i + 1] if i + 1 < len(seg) else ''
+        cur += ch
+        if is_cjk(ch) and nxt and nxt not in NOBREAK_BEFORE and ch not in NOBREAK_AFTER:
+            out.append(cur)
+            cur = ''
+    if cur:
+        out.append(cur)
+    return out
+
+
+def wrap(text, font, size, width):
+    """'\\n' 을 지키며 width 안에서 접는다. 넘어간 줄은 글머리 폭만큼 내어쓴다."""
+    out = []
+    for seg in text.split('\n'):
+        seg = seg.rstrip()
+        if not seg:
+            out.append(('', 0.0))
+            continue
+        m = BULLET.match(seg)
+        ind = font.text_length(m.group(1), size) if m else 0.0
+        rows, cur = [], ''
+        for piece in chunks(seg):
+            if piece == ' ':
+                cur = cur + ' ' if cur else cur
+                continue
+            cand = cur + piece
+            lim = width if not rows else width - ind
+            if font.text_length(cand.rstrip(), size) <= lim or not cur.strip():
+                cur = cand
+            else:
+                rows.append(cur.rstrip())
+                cur = piece
+        rows.append(cur.rstrip())
+        out.extend((t, 0.0 if i == 0 else ind) for i, t in enumerate(rows))
+    return out
+
+
+def layout_lines(c, tx, in_table, F):
+    L, R = c['cell']
+    first = c['lines'][0]
+    w = F.w(c['font'])
+    font = F.font[w]
+    n0 = len(c['lines'])
+    PAD = 3.0
+    if c['align'] == 'C':
+        avail = (R - L) - 2 * PAD
+        left = None
+    elif c['align'] == 'R':
+        avail = max(c['bbox'][2] - L - PAD, 20.0)
+        left = c['bbox'][2]
+    else:
+        left = first['bbox'][0]
+        avail = max(R - PAD - left, 20.0)
+    size = c['size']
+    rowh = max(c['row'][1] - c['row'][0], c['bbox'][3] - c['bbox'][1] + 4.0)
+    if not in_table:
+        rowh = max(c['limit'] - c['bbox'][1], c['bbox'][3] - c['bbox'][1] + 2.0)
+
+    def wide(lines, s):
+        return max((font.text_length(t, s) + ind for t, ind in lines if t), default=0) > avail + 0.2
+
+    def fits_row(s, n):
+        return (n - 1) * s * 1.15 + s + 0.8 <= rowh
+
+    # 글머리(•)가 그림으로 박혀 있는 목록은 줄 수가 늘면 글머리와 글줄이 어긋난다.
+    # 번역문의 줄 수가 원본과 같으면 글자를 줄여서라도 그 줄 수를 지킨다.
+    nseg = len(tx.split(chr(10)))
+    if nseg == n0 and n0 >= 2:
+        s = size
+        while s >= size * 0.58 - 0.001:
+            lines = wrap(tx, font, s, avail)
+            if len(lines) == n0 and not wide(lines, s):
+                return s, lines, left, avail, w
+            s = round(s - 0.25, 2)
+
+    cand = []
+    s = size
+    while True:
+        lines = wrap(tx, font, s, avail)
+        cand.append((s, lines))
+        if not wide(lines, s):
+            if len(lines) <= n0:
+                return s, lines, left, avail, w
+            if s <= size * 0.88 + 0.001 and fits_row(s, len(lines)):
+                return s, lines, left, avail, w
+            if s == size and fits_row(s, len(lines)):
+                return s, lines, left, avail, w
+        if s <= size * 0.58 + 0.001:
+            break
+        s = round(s - 0.25, 2)
+    good = [(s, l) for s, l in cand if not wide(l, s)]
+    pool = good or cand
+    nmin = min(len(l) for _, l in pool)
+    for s, lines in pool:
+        if len(lines) == nmin:
+            return s, lines, left, avail, w
+    return pool[-1][0], pool[-1][1], left, avail, w
+
+
+def draw_cell(page, c, tx, F):
+    L, R = c['cell']
+    in_table = (L > lay.PAGE_L + 0.5) or (R < lay.PAGE_R - 0.5)
+    size, lines, left, avail, w = layout_lines(c, tx, in_table, F)
+    n0, n = len(c['lines']), len(lines)
+    col = rgb(c['color'])
+    fname = 'N%d' % w
+    page.insert_font(fontname=fname, fontfile=F.file[w])
+    font = F.font[w]
+
+    if n == n0 and abs(size - c['size']) < 0.001:
+        ys = [l['origin'][1] for l in c['lines']]
+    else:
+        if n0 >= 2:
+            lead = (c['lines'][-1]['origin'][1] - c['lines'][0]['origin'][1]) / (n0 - 1)
+            lead *= size / c['size']
+        else:
+            lead = size * 1.38
+        if not in_table and n > 1:
+            room = c['limit'] - c['bbox'][1] - size
+            if room > 0:
+                lead = min(lead, max(room / (n - 1), size * 1.02))
+        if in_table:
+            rtop, rbot = c['row']
+            if n > 1:
+                lead = min(lead, max((rbot - rtop - size - 0.8) / (n - 1), size * 1.02))
+            mid = (rtop + rbot) / 2 if (rbot - rtop) > size else (c['bbox'][1] + c['bbox'][3]) / 2
+            y0 = mid + size * 0.36 - lead * (n - 1) / 2
+        else:
+            y0 = c['lines'][0]['origin'][1]
+        ys = [y0 + lead * i for i in range(n)]
+
+    for y, (t, ind) in zip(ys, lines):
+        if not t:
+            continue
+        if c['align'] == 'C':
+            x = (L + R) / 2 - font.text_length(t, size) / 2
+        elif c['align'] == 'R':
+            x = left - font.text_length(t, size)
+        else:
+            x = left + ind
+        page.insert_text((x, y), t, fontname=fname, fontsize=size, color=col)
+    return n, n0, size
+
+
+def run(tag, lang, out=None):
+    # 대역은 문서마다 따로 둔다 — 같은 낱말이 문서마다 다른 뜻일 수 있다
+    # (어학연수의 '중국' 은 나라 이름, 대학원의 '중국' 은 문의 언어라 中国/中文 으로 갈린다).
+    tr = importlib.import_module('%s_%s' % (lang, tag))
+    TRANS = tr.T
+    OVER = getattr(tr, 'OVER', {})
+    F = Fonts(lang)
+    lay.set_margin(cfg.DOCS[tag]['margin'])
+    tmp = tempfile.mkdtemp(prefix='pdfmulti')
+    used = {w: set() for w in WEIGHTS}
+    pre = fitz.open(cfg.src(tag))
+    for pi, page in enumerate(pre):
+        for ci, c in enumerate(lay.cells_of(page)):
+            tx = OVER.get((tag, pi + 1, ci), TRANS.get(c['key']))
+            if tx:
+                used[F.w(c['font'])] |= set(fix(tx))
+    pre.close()
+    F.shrink(used, tmp)
+
+    doc = fitz.open(cfg.src(tag))
+    report = []
+    for pi, page in enumerate(doc):
+        cells = lay.cells_of(page)
+        todo = []
+        for ci, c in enumerate(cells):
+            tx = OVER.get((tag, pi + 1, ci), TRANS.get(c['key']))
+            if tx is None:
+                if HAN.search(c['key']):
+                    report.append('MISS p%d.%02d %s' % (pi + 1, ci, c['key'][:80]))
+                continue
+            if not tx:
+                continue
+            tx = fix(tx)
+            miss = sorted({ch for ch in tx if ch not in chr(10) + ' ' and not F.has(c['font'], ch)})
+            if miss:
+                report.append('GLYPH p%d.%02d %s' % (pi + 1, ci, ' '.join(miss)))
+            todo.append((c, tx))
+        for c, tx in todo:
+            for l in c['lines']:
+                page.add_redact_annot(fitz.Rect(l['bbox'][0] - 0.6, l['bbox'][1] - 0.6,
+                                                l['bbox'][2] + 0.6, l['bbox'][3] + 0.6),
+                                      fill=None, cross_out=False)
+        if todo:
+            page.apply_redactions(images=fitz.PDF_REDACT_IMAGE_NONE,
+                                  graphics=fitz.PDF_REDACT_LINE_ART_NONE,
+                                  text=fitz.PDF_REDACT_TEXT_REMOVE)
+        for c, tx in todo:
+            n, n0, size = draw_cell(page, c, tx, F)
+            if n != n0 or abs(size - c['size']) > 0.01:
+                report.append('FIT  p%d lines %d->%d size %.2f->%.2f | %s'
+                              % (pi + 1, n0, n, c['size'], size, tx[:60].replace('\n', '/')))
+    path = out or ('out_%s_%s.pdf' % (tag, lang))
+    doc.save(path, garbage=4, deflate=True)
+    io.open('report_%s_%s.txt' % (tag, lang), 'w', encoding='utf-8').write('\n'.join(report))
+    print('saved', path, 'issues', len(report),
+          'miss', sum(1 for r in report if r.startswith('MISS')))
+
+
+if __name__ == '__main__':
+    run(sys.argv[1], sys.argv[2])

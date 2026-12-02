@@ -9,7 +9,7 @@ OUTDIR = os.path.join(BASE, '다국어 버전')
 DOCS = {
     'ug': dict(src='(학부)2027학년도 광주대학교 국제협력처 신편입생 모집요강_낱장.pdf',
                margin=(42.0, 377.5), pages=56),
-    'gr': dict(src='(대학원)2027학년도 광주대학교 국제협력처 신편입생 모집요강_낱장.pdf',
+    'gr': dict(src='261201국제협력처 대학원 4단리플렛 모집요강 _낱장.pdf',
                margin=(40.0, 448.0), pages=8),
     'kl': dict(src='(어학연수)2027학년도 광주대학교 국제협력처 모집요강_낱장.pdf',
                margin=(33.0, 467.5), pages=8),

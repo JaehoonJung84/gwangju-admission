@@ -71,20 +71,49 @@ def cell_bounds(cuts, bbox):
     return round(left, 2), round(right, 2)
 
 
+def split_runs(spans):
+    """한 글줄이라도 글자크기가 확 다르거나 사이가 멀면 딴 글상자로 본다.
+
+    표지의 '… 모집요강' + 배지 '대학원' 처럼 같은 줄에 찍힌 별개의 글상자를
+    한 덩이로 묶으면 번역·자리잡기가 다 어긋난다. 굵은 머리말 뒤에 본문이 붙는
+    경우(사이 0, 크기 같음)는 나누지 않는다.
+    """
+    runs, cur, last = [], [spans[0]], spans[0]
+    for b in spans[1:]:
+        if not b['text'].strip():          # 띄어쓰기만 든 조각은 앞에 붙인다
+            cur.append(b)
+            continue
+        gap = b['bbox'][0] - last['bbox'][2]
+        if abs(b['size'] - last['size']) > 1.0 or gap > 0.8 * max(last['size'], b['size']):
+            runs.append(cur)
+            cur = [b]
+        else:
+            cur.append(b)
+        last = b
+    runs.append(cur)
+    return runs
+
+
 def lines_of(page):
     out = []
     for b in page.get_text('dict')['blocks']:
         if b['type'] != 0:
             continue
         for l in b['lines']:
-            spans = [s for s in l['spans'] if s['text'].strip()]
-            if not spans:
+            if not ''.join(s['text'] for s in l['spans']).strip():
                 continue
-            s0 = spans[0]
-            out.append(dict(text=''.join(s['text'] for s in l['spans']),
-                            bbox=[round(v, 2) for v in l['bbox']],
-                            font=s0['font'].split('+')[-1], size=round(s0['size'], 2),
-                            color=s0['color'], origin=[round(v, 2) for v in s0['origin']]))
+            spans = l['spans']
+            while spans and not spans[0]['text'].strip():
+                spans = spans[1:]
+            for run in split_runs(spans):
+                s0 = run[0]
+                x0 = min(s['bbox'][0] for s in run)
+                x1 = max(s['bbox'][2] for s in run)
+                out.append(dict(text=''.join(s['text'] for s in run),
+                                bbox=[round(x0, 2), round(l['bbox'][1], 2),
+                                      round(x1, 2), round(l['bbox'][3], 2)],
+                                font=s0['font'].split('+')[-1], size=round(s0['size'], 2),
+                                color=s0['color'], origin=[round(v, 2) for v in s0['origin']]))
     out.sort(key=lambda d: (round(d['bbox'][1], 1), d['bbox'][0]))
     return out
 
@@ -104,6 +133,10 @@ def cells_of(page):
             prev = c['lines'][-1]
             if prev['font'] != l['font']:
                 continue
+            # 가로로 전혀 겹치지 않으면 다른 단(段)이다 — 괘선 없는 2단 짜임에서
+            # 왼쪽 단과 오른쪽 단 글줄이 한 덩이로 묶이는 것을 막는다.
+            if l['bbox'][0] >= prev['bbox'][2] or prev['bbox'][0] >= l['bbox'][2]:
+                continue
             gap = l['bbox'][1] - prev['bbox'][3]
             lim = l['size'] * (1.25 if LISTY.match(l['text'].lstrip()) else 0.75)
             if -1.0 <= gap <= lim and not crossed(hcuts, prev, l):
@@ -121,7 +154,11 @@ def cells_of(page):
         L, R = c['cell']
         gl, gr = xs0 - L, R - xs1
         bullet = c['text'].lstrip()[:1] in ('○', '※', '-')
-        if abs(gl - gr) < 3.0 and gl > 2.0 and not bullet:
+        # 가운데 맞춤은 '모든 줄이 저마다 가운데' 일 때만. 덩이 전체의 좌우 여백만 보면
+        # 길이가 들쭉날쭉한 글머리 목록이 통째로 가운데로 쏠린다.
+        each_c = all(abs((x['bbox'][0] - L) - (R - x['bbox'][2])) < 3.0 and (x['bbox'][0] - L) > 2.0
+                     for x in c['lines'])
+        if each_c and abs(gl - gr) < 3.0 and gl > 2.0 and not bullet:
             c['align'] = 'C'
         elif len(c['lines']) == 1 and gr < 8.0 and gl > 25.0 and not bullet:
             c['align'] = 'R'
