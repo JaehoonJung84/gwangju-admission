@@ -1,0 +1,5 @@
+OUT    p2 [[-2.1, 490.1, 423.5, 564.1]] GWANGJU UNIVERS
+OUT    p2 [[64.5, 552.9, 421.2, 604.9]] OFFICE OF INTERNATION
+OUT    p3 [[-23.8, 490.1, 72.3, 564.1]] SITY
+OUT    p3 [[-20.7, 552.9, 170.4, 604.9]] NALAFFAIRS
+OVERLAP p5 Your dream, || your finest self!

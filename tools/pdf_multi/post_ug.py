@@ -21,6 +21,10 @@ COVER = {
     'vi': ('Năm học 2027 Học kỳ 1 - ĐH Gwangju',
            'Tuyển sinh đặc biệt sinh viên nước ngoài',
            'Hệ đại học'),
+    # 영문 제목은 한 줄에 안 들어가 두 줄로 나눈다(배지는 첫 줄 옆으로 올린다)
+    'en': ('2027 Spring Semester, Gwangju University',
+           ['Special Admission for International', 'Freshmen and Transfer Students'],
+           'Undergraduate'),
 }
 
 # 카카오 말풍선 아이콘 자리(모든 쪽 같은 자리)
@@ -36,8 +40,17 @@ def _subset(lang, w):
     if key in _SUB:
         return _SUB[key]
     from fontTools import subset as ftsubset
-    chars = set(''.join(''.join(t) for t in COVER.values()))
-    src = os.path.join(HERE, 'fonts', 'Noto-%s-%d.ttf' % (lang, w))
+    def flat(t):
+        for x in t:
+            if isinstance(x, list):
+                for y in x:
+                    yield y
+            else:
+                yield x
+    chars = set(''.join(''.join(flat(t)) for t in COVER.values()))
+    import rend
+    src = os.path.join(HERE, 'fonts',
+                       'Noto-%s-%d.ttf' % (rend.FONTLANG.get(lang, lang), w))
     out = os.path.join(tempfile.mkdtemp(prefix='cover'), 'cv-%s-%d.ttf' % (lang, w))
     opt = ftsubset.Options()
     opt.drop_tables += ['DSIG']
@@ -85,6 +98,16 @@ def front(doc, lang):
                        graphics=fitz.PDF_REDACT_LINE_ART_REMOVE_IF_COVERED,
                        text=fitz.PDF_REDACT_TEXT_REMOVE)
     fn, fo = _font(p, lang, 700)
+    if isinstance(l2, list):
+        # 영문: 제목이 두 줄이라 배지를 첫 줄(연도) 옆으로 올린다
+        bs = 10.0
+        s1 = _fit(fo, l1, 10.5, 377.0 - 59.2 - 6.3 - (fo.text_length(bd, bs) + 14.0))
+        p.insert_text((59.2, 182.2), l1, fontname=fn, fontsize=s1, color=NAVY)
+        _badge(p, fn, fo, 59.2 + fo.text_length(l1, s1) + 6.3, 177.8, bd, bs, 15.0)
+        s2 = min(_fit(fo, l2[0], 16.0, 318.0), _fit(fo, l2[1], 16.0, 318.0))
+        p.insert_text((58.7, 205.2), l2[0], fontname=fn, fontsize=s2, color=NAVY)
+        p.insert_text((58.7, 205.2 + s2 * 1.20), l2[1], fontname=fn, fontsize=s2, color=NAVY)
+        return
     s1 = _fit(fo, l1, 12.0 if lang == 'cn' else 11.5, 300.0)
     p.insert_text((59.2, 182.2), l1, fontname=fn, fontsize=s1, color=NAVY)
     # 둘째 줄 + 배지가 오른쪽 여백(377) 안에 들어가도록 크기를 맞춘다
@@ -110,15 +133,20 @@ def back(doc, lang):
                        text=fitz.PDF_REDACT_TEXT_REMOVE)
     fn, fo = _font(p, lang, 700)
     cx = 208.8
-    s1 = _fit(fo, l1, 13.5 if lang == 'cn' else 12.5, 330.0)
-    p.insert_text((cx - fo.text_length(l1, s1) / 2, 274.3), l1,
+    rows = [l1] + (l2 if isinstance(l2, list) else [l2])
+    base = 12.5 if lang == 'cn' else 12.0
+    s1 = _fit(fo, rows[0], base, 330.0)
+    p.insert_text((cx - fo.text_length(rows[0], s1) / 2, 272.0), rows[0],
                   fontname=fn, fontsize=s1, color=NAVY)
-    s2 = _fit(fo, l2, 13.5 if lang == 'cn' else 12.5, 330.0)
-    p.insert_text((cx - fo.text_length(l2, s2) / 2, 292.4), l2,
-                  fontname=fn, fontsize=s2, color=NAVY)
+    s2 = min(_fit(fo, t, base, 330.0) for t in rows[1:])
+    y = 272.0
+    for t in rows[1:]:
+        y += s2 * 1.38
+        p.insert_text((cx - fo.text_length(t, s2) / 2, y), t,
+                      fontname=fn, fontsize=s2, color=NAVY)
     bs = 10.0 if lang == 'cn' else 9.0
     bw = fo.text_length(bd, bs) + 12.0
-    _badge(p, fn, fo, cx - bw / 2, 308.0, bd, bs, 14.9, pad=6.0)
+    _badge(p, fn, fo, cx - bw / 2, y + 14.0, bd, bs, 14.9, pad=6.0)
 
 
 def kakao(doc):

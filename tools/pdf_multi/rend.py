@@ -197,8 +197,11 @@ def layout_lines(c, tx, in_table, F):
     if nseg >= 2:
         # 번역문에 줄나눔을 적어 두었으면 그 줄 수를 지킨다. 더 접히면 글머리(•)와
         # 어긋나고, 표지 제목은 네 줄로 흘러 배지를 덮는다.
+        # 큰 제목은 많이 줄여서라도 적어 둔 줄 수를 지키고(배지를 덮으면 안 된다),
+        # 본문은 0.8배까지만 — 그보다 작아져야 한다면 차라리 접는 게 낫다.
+        floor = 0.55 if size >= 14.0 else 0.80
         s = size
-        while s >= size * 0.55 - 0.001:
+        while s >= size * floor - 0.001:
             lines = wrap(tx, font, s, avail)
             if len(lines) == nseg and not wide(lines, s):
                 return s, lines, left, avail, w
@@ -208,9 +211,10 @@ def layout_lines(c, tx, in_table, F):
     # 엇갈려 앉힌 제목 짜임이 무너지고 윗줄과 겹친다. 0.7배까지 줄여 본다.
     if n0 == 1 and nseg == 1 and size >= 14.0:
         s = size
-        while s >= size * 0.70 - 0.001:
+        while s >= size * 0.50 - 0.001:
             lines = wrap(tx, font, s, avail)
-            if len(lines) == 1:
+            # 낱말 하나(예: 'Graduate')는 접히지 않으므로 너비도 같이 봐야 한다
+            if len(lines) == 1 and not wide(lines, s):
                 return s, lines, left, avail, w
             s = round(s - 0.25, 2)
 
