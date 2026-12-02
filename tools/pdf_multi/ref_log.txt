@@ -1,0 +1,68 @@
+ug1 p1 SKIP 0 vs 4
+ug1 p2 ok 0/0
+ug1 p3 ok 11/23
+ug1 p4 SKIP 53 vs 52
+ug1 p5 SKIP 29 vs 39
+ug1 p6 SKIP 38 vs 44
+ug1 p7 SKIP 128 vs 131
+ug1 p8 SKIP 131 vs 135
+ug1 p9 SKIP 62 vs 58
+ug1 p10 SKIP 30 vs 33
+ug1 p11 SKIP 13 vs 17
+ug1 p12 SKIP 6 vs 11
+ug1 p13 SKIP 19 vs 20
+ug1 p14 ok 0/1
+ug1 p15 ok 0/0
+ug1 p16 SKIP 0 vs 6
+ug2 p1 SKIP 0 vs 4
+ug2 p2 ok 0/0
+ug2 p3 ok 11/23
+ug2 p4 SKIP 53 vs 52
+ug2 p5 SKIP 29 vs 39
+ug2 p6 SKIP 38 vs 44
+ug2 p7 SKIP 128 vs 131
+ug2 p8 SKIP 131 vs 135
+ug2 p9 SKIP 62 vs 58
+ug2 p10 SKIP 30 vs 33
+ug2 p11 SKIP 13 vs 17
+ug2 p12 SKIP 6 vs 11
+ug2 p13 SKIP 19 vs 20
+ug2 p14 ok 0/1
+ug2 p15 ok 0/0
+ug2 p16 ok 0/0
+gr1 p1 SKIP 5 vs 4
+gr1 p2 ok 0/0
+gr1 p3 ok 12/25
+gr1 p4 SKIP 54 vs 56
+gr1 p5 SKIP 29 vs 41
+gr1 p6 SKIP 41 vs 40
+gr1 p7 SKIP 109 vs 113
+gr1 p8 SKIP 87 vs 88
+gr1 p9 SKIP 83 vs 86
+gr1 p10 SKIP 40 vs 42
+gr1 p11 SKIP 31 vs 34
+gr1 p12 SKIP 20 vs 26
+gr1 p13 SKIP 6 vs 11
+gr1 p14 SKIP 79 vs 56
+gr1 p15 SKIP 109 vs 24
+gr1 p16 SKIP 19 vs 20
+gr1 p17 ok 0/1
+gr1 p18 SKIP 1 vs 6
+gr2 p1 SKIP 5 vs 4
+gr2 p2 ok 0/0
+gr2 p3 ok 12/25
+gr2 p4 SKIP 54 vs 56
+gr2 p5 SKIP 29 vs 41
+gr2 p6 SKIP 41 vs 29
+gr2 p7 SKIP 114 vs 116
+gr2 p8 SKIP 87 vs 91
+gr2 p9 SKIP 83 vs 86
+gr2 p10 SKIP 40 vs 42
+gr2 p11 SKIP 31 vs 34
+gr2 p12 SKIP 20 vs 26
+gr2 p13 SKIP 6 vs 11
+gr2 p14 SKIP 79 vs 56
+gr2 p15 SKIP 109 vs 24
+gr2 p16 SKIP 19 vs 20
+gr2 p17 ok 0/1
+gr2 p18 SKIP 1 vs 6
