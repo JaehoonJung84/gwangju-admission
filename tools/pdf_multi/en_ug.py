@@ -10,7 +10,7 @@ import importlib
 import en_ug_base, fix_ug, kname
 
 T = dict(en_ug_base.T)
-for _m in ('en_ug2', 'en_ug3', 'en_ug4', 'en_ug5'):
+for _m in ('en_ug2', 'en_ug3', 'en_ug4', 'en_ug5', 'en_ug6'):
     try:
         T.update(importlib.import_module(_m).T)
     except ImportError:

@@ -10,6 +10,7 @@ import re
 LISTY = re.compile(r'^(?:[○※•-]|\d{1,2}\.)\s')
 
 PAGE_L, PAGE_R = 42.0, 377.5     # 본문 좌우 여백 — set_margin() 으로 문서마다 바꾼다
+PAGE_W = 420.0                   # 쪽 너비(재단선 밖까지) — cells_of() 가 채운다
 
 
 def set_margin(m):
@@ -68,6 +69,17 @@ def cell_bounds(cuts, bbox):
             left = x
         if x >= x1 - 0.6 and x < right:
             right = x
+    # 말풍선처럼 재단선 밖까지 뻗은 도형 안에 든 글월은 그 도형의 오른끝까지 쓴다.
+    # (사진 설명 알약이 쪽 여백보다 넓어 두 줄로 접히던 것 — 9~12쪽)
+    if right >= PAGE_R - 0.01 and left > PAGE_L + 0.5:
+        ext = PAGE_W
+        for x, a, b in cuts:
+            if b < ymid - 0.5 or a > ymid + 0.5:
+                continue
+            if PAGE_R - 0.01 <= x < ext:
+                ext = x
+        if ext < PAGE_W:
+            right = ext
     return round(left, 2), round(right, 2)
 
 
@@ -94,12 +106,24 @@ def split_runs(spans):
     return runs
 
 
+def _ink_x(run):
+    """글자가 실제로 찍히기 시작하는 x. 디자인에서 들여쓰기는 앞 빈칸으로 준다 —
+    빈칸까지 왼끝으로 삼으면 번역문이 한 칸 왼쪽으로 밀려 앞단이 안 맞는다."""
+    for s in run:
+        for ch in s.get('chars', ()):
+            if ch['c'].strip():
+                return ch['bbox'][0]
+    return min(s['bbox'][0] for s in run)
+
+
 def lines_of(page):
     out = []
-    for b in page.get_text('dict')['blocks']:
+    for b in page.get_text('rawdict')['blocks']:
         if b['type'] != 0:
             continue
         for l in b['lines']:
+            for s in l['spans']:
+                s['text'] = ''.join(c['c'] for c in s.get('chars', ()))
             if not ''.join(s['text'] for s in l['spans']).strip():
                 continue
             spans = l['spans']
@@ -107,7 +131,7 @@ def lines_of(page):
                 spans = spans[1:]
             for run in split_runs(spans):
                 s0 = run[0]
-                x0 = min(s['bbox'][0] for s in run)
+                x0 = _ink_x(run)
                 x1 = max(s['bbox'][2] for s in run)
                 out.append(dict(text=''.join(s['text'] for s in run),
                                 bbox=[round(x0, 2), round(l['bbox'][1], 2),
@@ -119,6 +143,8 @@ def lines_of(page):
 
 
 def cells_of(page):
+    global PAGE_W
+    PAGE_W = round(page.rect.x1, 2)
     cuts = cuts_for(page)
     hcuts = hcuts_for(page)
     lines = lines_of(page)
@@ -185,7 +211,30 @@ def cells_of(page):
             if o['bbox'][1] < bot - 0.5 and o['bbox'][3] > c['bbox'][3] + 0.5:
                 c['rowfound'] = False
                 break
+    # 바로 위아래 칸과 왼끝이 똑같으면 왼쪽 맞춤 덩이다 — 어쩌다 좌우 여백이
+    # 비슷해졌다고 가운데·오른쪽 맞춤으로 보면 그 줄만 따로 논다(24쪽 ④번 항목).
+    for c in cells:
+        if c['align'] == 'L':
+            continue
+        for o in cells:
+            if o is c:
+                continue
+            # 가운데 맞춤은 같은 칸(표의 한 열)끼리만 견준다 — 열이 다르면 폭이 달라
+            # 왼끝이 같을 수 없다. 오른쪽 맞춤은 칸 경계와 상관없이 본다.
+            if c['align'] == 'C' and (abs(o['cell'][0] - c['cell'][0]) > 1.0
+                                      or abs(o['cell'][1] - c['cell'][1]) > 1.0):
+                continue
+            if c['align'] == 'R' and (o['bbox'][0] >= c['bbox'][2] or c['bbox'][0] >= o['bbox'][2]):
+                continue
+            if abs(o['bbox'][0] - c['bbox'][0]) > 1.5:
+                continue
+            dy = max(o['bbox'][1] - c['bbox'][3], c['bbox'][1] - o['bbox'][3])
+            if dy < 4.0 * c['size']:
+                c['align'] = 'L'
+                c['centered'] = False
+                break
     cells.sort(key=lambda c: (round(c['bbox'][1], 1), c['bbox'][0]))
+    flow(cells, hcuts)
     # 괘선이 없어 칸의 오른끝이 쪽 여백까지 열려 있으면, 옆 단 글월을 덮어쓴다.
     # 세로로 겹치면서 오른쪽에 있는 다른 칸의 왼끝까지로 좁힌다.
     for c in cells:
@@ -216,7 +265,7 @@ def cells_of(page):
                 continue
             if b < c['cell'][0] + 1 or a > c['cell'][1] - 1:
                 continue
-            lim = min(lim, y - 1.2)
+            lim = min(lim, y - 2.6)
         c['limit'] = round(max(lim, c['bbox'][3]), 2)
     return cells
 
@@ -247,3 +296,45 @@ def row_bounds(hcuts, bbox, cell, size=8.0):
                              (bbox[3] - bbox[1]) * 1.8)
           and abs((bbox[1] - top) - (bot - bbox[3])) <= max(3.0, 0.5 * size))
     return round(top, 2), round(bot, 2), ok
+
+
+# 글머리·번호로 새 항목이 시작되는 자리
+MARK = re.compile(r'^\s*(?:[①-⑳○●■□▶▷◆◇★☆※•▪\-–]|\d{1,2}[.)]|\(\d{1,2}\))')
+
+
+def flow(cells, hcuts):
+    """한 문단이 여러 칸(=여러 글줄)으로 쪼개진 것을 한 묶음으로 센다.
+
+    굵은 머리말과 본문은 글꼴이 달라 딴 칸이 되지만, 번역하면 길이가 달라져
+    줄마다 글자크기가 들쭉날쭉해진다. 묶음을 알면 한 크기로 고르게 흘릴 수 있다.
+    """
+    gid = 0
+    for c in cells:
+        c['flow'] = None
+    for i, c in enumerate(cells):
+        if c['flow'] is not None or c['align'] != 'L' or len(c['lines']) != 1:
+            continue
+        grp = [c]
+        for o in cells[i + 1:]:
+            if o['flow'] is not None or o['align'] != 'L' or len(o['lines']) != 1:
+                continue
+            p = grp[-1]
+            if abs(o['cell'][0] - p['cell'][0]) > 1.0 or abs(o['cell'][1] - p['cell'][1]) > 1.0:
+                continue
+            if abs(o['size'] - p['size']) > 0.01:
+                continue
+            gap = o['bbox'][1] - p['bbox'][3]
+            if gap < -1.0 or gap > 0.9 * p['size']:
+                continue
+            if o['bbox'][0] >= p['bbox'][2] or p['bbox'][0] >= o['bbox'][2]:
+                continue
+            if MARK.match(o['text']) or o['bbox'][0] < grp[0]['bbox'][0] - 0.5:
+                break
+            if crossed(hcuts, p['lines'][-1], o['lines'][0]):
+                break
+            grp.append(o)
+        if len(grp) < 2:
+            continue
+        for k, g in enumerate(grp):
+            g['flow'], g['fidx'], g['fn'] = gid, k, len(grp)
+        gid += 1

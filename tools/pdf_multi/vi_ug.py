@@ -495,6 +495,8 @@ import vi_ug2
 T.update(vi_ug2.T)
 import vi_ug3
 T.update(vi_ug3.T)
+import vi_ug4
+T.update(vi_ug4.T)
 
 # ── 2026-12-02 보정: 표시·연락처 삭제와 이름 로마자 (fix_ug.py)
 import fix_ug, kname

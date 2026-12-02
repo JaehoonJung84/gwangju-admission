@@ -9,5 +9,3 @@ OVERLAP p9 HAPPY || 光州大学
 OVERLAP p10 我们的 || Global Campus Life
 OVERLAP p12 共同书写的 || Global Campus Story
 OVERLAP p13 在光州大学 || 放飞你的梦想！
-OVERLAP p32 时尚配饰设计、IT融合产品开发、元宇宙 || GTQ图形技术资格(Photoshop、Illustrator、In
-OVERLAP p49 “没有土木工学(道路、隧道、给排水、 || 基础设施等)就没有未来”

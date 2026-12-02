@@ -60,7 +60,7 @@ T = {
  '국가장학금지원대학': 'National Scholarship participating university',
  '첨단산업 인재양성 부트캠프': 'Advanced Industry Talent Bootcamp',
  '산업통상자원부': 'Ministry of Trade, Industry and Energy',
- '창의융합형공학인재 양성사업': 'Creative Convergence Engineering Talent Project',
+ '창의융합형공학인재 양성사업': 'Creative Convergence' + chr(10) + 'Engineering Project',
  '중소벤처기업부': 'Ministry of SMEs and Startups',
  '창업보육센터운영 지원사업': 'Business Incubator Support Project',
  '소상공인디지털특성화 대학사업': 'Digital Specialization University Project for Small Business',

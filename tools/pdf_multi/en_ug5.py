@@ -17,7 +17,29 @@ T = {
  '너의 멋진 모습을!': 'your finest self!',
 
  '1. 지원자는 두 개 이상의 모집단위에 중복 지원 불가 2. 원서의 기재 사항은 모두 정확히 입력하여야 하며, 입력 착오·누락·오기 및 제출서류 미비로 발생하는 불이익은 지원자 본인 부담 3. 기재 사항이 사실과 다르거나 입학사정에 중대한 영향을 미칠 사항을 사전에 고지하지 않은 경우 합격 취소 4. 입학사정에 사용된 전형자료에 주요 사항의 누락·허위·부정이 확인될 경우 입학 전후를 불문하고 합격 및 입학 취소, 재학 중이라도 부정한 방법으로 입학한 사실이 드러나면 입학 허가 취소 5. 제4호에 따라 입학 허가가 취소된 경우 납부한 등록금은 반환하지 않음 6. 입학성적 및 평가 내용은 공개하지 않음 7. 제출한 원서 및 서류는 합격 여부와 관계없이 반환하지 않으므로, 비자 신청 등에 필요한 서류는 별도 준비 필요 8. 필수 제출서류를 기한 내 제출하지 않을 경우 면접 대상에서 제외하고 불합격 처리하며, 합격 후 확인된 경우 합격(입학) 무효 처리 9. 졸업예정증명서 제출자는 입학 전까지 졸업증명서를 제출하여야 함 10. 원서접수가 완료(전형료 결제 및 입금)된 후에는 지원을 취소할 수 없으며 전형료는 반환하지 않음 11. 등록기간 내 등록금 미납 시 합격 취소 12. 등록을 포기하려는 경우 학기 개시일 7일 전까지 국제협력처에 등록 포기 의사를 통보 13. 복수 대학 합격 시 1개 대학에만 등록하여야 하며, 이중학적은 금지되므로 학기 개시일(2027. 3. 2.) 이전에 타 대학 학적을 정리하여야 함 (위반 시 입학 취소) 14. 사증(비자) 발급 거부 또는 체류자격 변경 불허로 입국하지 못한 경우 입학 허가 취소, 등록금은 본교 규정에 따라 반환 15. 신입생은 입학 후 첫 학기 휴학 불가 16. 원서접수 후 TOPIK 급수 상승 시 면접심사 전까지 성적증명서를 제출하여야 장학금 산정에 반영 17. 번역공증·아포스티유·영사확인 등 인증 절차는 해당 발급기관에 문의 18. 등록금 및 장학금은 본교 규정에 따름 19. 연락처는 전형 기간 중 연락 가능한 것으로 정확히 기재하여야 하며, 연락처 오류로 인한 안내 미수신의 불이익은 지원자 본인 부담 20. 본 요강의 국문본과 다국어 번역본의 내용이 서로 다를 경우 국문본을 우선 적용 21. 본 요강에 명시되지 않은 사항은 본교 학사 관련 규정 및 「외국인 유학생 입학 시행세칙」에 따르며, 그 밖의 사항은 국제협력처가 정함 22. 문의: 062-670-2855(중국), 2779(베트남), 2569(몽골 및 기타 국가), 2858(영어)':
-   "1. Applicants may not apply to more than one program.\n2. Entries must be accurate; errors or missing papers are the applicant's loss.\n3. Admission is cancelled for false entries or undisclosed material matters.\n4. If the documents used for the decision contain omission, falsehood or fraud,\n     admission is cancelled, before or after enrolment, and the permit revoked.\n5. Tuition already paid is not refunded where the permit is revoked under 4.\n6. Admission scores and evaluation details are not disclosed.\n7. Documents submitted are not returned; prepare visa documents separately.\n8. Missing the document deadline means rejection; if found later, void.\n9. A certificate of expected graduation must be followed by the graduation one.\n10. Once the fee is paid, neither the application nor the fee can be withdrawn.\n11. Admission is cancelled if tuition is not paid within the period.\n12. To give up a place, notify the Office of International Affairs 7 days ahead.\n13. Those admitted to more than one university may enrol at only one; dual\n      enrolment is banned, so close any other record before 2027. 3. 2.\n14. If a visa is refused or a change of status not permitted, the permit is\n      revoked and tuition is refunded under University regulations.\n15. New students may not take a leave of absence in their first semester.\n16. If a TOPIK level rises after application, submit the score report before\n      the interview for it to count towards the scholarship.\n17. For notarization, apostille or consular authentication, ask the issuer.\n18. Tuition and scholarships follow University regulations.\n19. Contact details must be accurate and reachable throughout the admission\n      period; applicants bear any loss from notices not received.\n20. Where the Korean text and a translation differ, the Korean text prevails.\n21. Matters not specified here follow the University's academic regulations and\n      the Rules on Admission of International Students; the OIA decides the rest.\n22. Inquiries: 062-670-2855 (Chinese), 2779 (Vietnamese), 2569 (Mongolian and\n      other countries), 2858 (English)",
+   "1. Applicants may not apply to more than one program." + NL +
+   "2. Entries must be accurate; errors or missing papers are the applicant’s loss." + NL +
+   "3. Admission is cancelled for false entries or undisclosed material matters." + NL +
+   "4. If the documents used for the decision contain omission, falsehood or fraud, admission is cancelled, before or after enrolment, and the permit revoked." + NL +
+   "5. Tuition already paid is not refunded where the permit is revoked under 4." + NL +
+   "6. Admission scores and evaluation details are not disclosed." + NL +
+   "7. Documents submitted are not returned; prepare visa documents separately." + NL +
+   "8. Missing the document deadline means rejection; if found later, void." + NL +
+   "9. A certificate of expected graduation must be followed by the graduation one." + NL +
+   "10. Once the fee is paid, neither the application nor the fee can be withdrawn." + NL +
+   "11. Admission is cancelled if tuition is not paid within the period." + NL +
+   "12. To give up a place, notify the Office of International Affairs 7 days ahead." + NL +
+   "13. Those admitted to more than one university may enrol at only one; dual enrolment is banned, so close any other record before 2027. 3. 2." + NL +
+   "14. If a visa is refused or a change of status not permitted, the permit is revoked and tuition is refunded under University regulations." + NL +
+   "15. New students may not take a leave of absence in their first semester." + NL +
+   "16. If a TOPIK level rises after application, submit the score report before the interview for it to count towards the scholarship." + NL +
+   "17. For notarization, apostille or consular authentication, ask the issuer." + NL +
+   "18. Tuition and scholarships follow University regulations." + NL +
+   "19. Contact details must be accurate and reachable throughout the admission period; applicants bear any loss from notices not received." + NL +
+   "20. Where the Korean text and a translation differ, the Korean text prevails." + NL +
+   "21. Matters not specified here follow the University’s academic regulations and the Rules on Admission of International Students; the OIA decides the rest." + NL +
+   "22. Inquiries: 062-670-2855 (Chinese), 2779 (Vietnamese), 2569 (Mongolian and other countries), 2858 (English)",
+
 
  # ── 6~7쪽 단과대학 칸(w91)은 두 줄뿐이라 'College of'를 뺀다
  '보건복지 대학': 'Health &' + NL + 'Welfare',
@@ -136,7 +158,7 @@ T = {
  '소방학교, 소방안전 체험관 현장 실습': 'Fire academy practice',
 
  # ── 42쪽 문헌정보
- '입학담당': 'Admis.',
+ '입학담당': 'Contact' + NL + 'Info',
 
  # ── 44쪽 회계세무
  '한국세무사회 현장견학': 'Visit to the Korean Tax' + NL + 'Accountants Association',

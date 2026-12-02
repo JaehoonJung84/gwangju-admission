@@ -104,7 +104,8 @@ class Fonts(object):
         return self.font[self.w(name)]
 
 
-BULLET = re.compile(r'^(\s*(?:[○•\-–※]|\d{1,2}\.|\(\d{1,2}\))\s+)')
+# 번호·글머리 뒤 글월은 넘어간 줄도 그 자리에 맞춰 내어쓴다(한글 Shift+Tab).
+BULLET = re.compile(r'^(\s*(?:[①-⑳⓵-⓾❶-❿➊-➓Ⓐ-ⓩ○●■□▶▷◆◇★☆※•▪\-–]|\d{1,2}\.|\(\d{1,2}\))\s*)')
 
 
 def fix(t):
@@ -164,7 +165,55 @@ def wrap(text, font, size, width):
     return out
 
 
-def layout_lines(c, tx, in_table, F):
+def fill_across(text, font, size, avails):
+    """한 문단을 여러 글줄 칸에 차례로 흘려 넣는다. 다 못 담으면 None."""
+    words = text.split()
+    if not words:
+        return []
+    out, i = [], 0
+    for av in avails:
+        cur = ''
+        while i < len(words):
+            cand = (cur + ' ' + words[i]).strip() if cur else words[i]
+            if font.text_length(cand, size) <= av:
+                cur, i = cand, i + 1
+            elif not cur:
+                return None          # 낱말 하나도 안 들어가면 더 줄여야 한다
+            else:
+                break
+        out.append(cur)
+        if i >= len(words):
+            break
+    if i < len(words):
+        return None
+    return out + [''] * (len(avails) - len(out))
+
+
+def avail_of(c):
+    L, R = c['cell']
+    if c['align'] == 'C':
+        return (R - L) - 6.0
+    if c['align'] == 'R':
+        return max(c['bbox'][2] - L - 3.0, 20.0)
+    return max(R - 3.0 - c['bbox'][0], 20.0)
+
+
+def balance(grp, texts, F):
+    """한 문단을 이룬 칸 묶음에 같은 글자크기로 고르게 나눠 담는다."""
+    size = grp[0]['size']
+    font = F.font[F.w(grp[0]['font'])]
+    avails = [avail_of(c) for c in grp]
+    joined = ' '.join(' '.join(t.split()) for t in texts)
+    s = size
+    while s >= size * 0.55 - 0.001:
+        rows = fill_across(joined, font, s, avails)
+        if rows is not None:
+            return s, rows
+        s = round(s - 0.05, 2)
+    return None, None
+
+
+def layout_lines(c, tx, in_table, F, fixed=None):
     L, R = c['cell']
     first = c['lines'][0]
     w = F.w(c['font'])
@@ -181,6 +230,8 @@ def layout_lines(c, tx, in_table, F):
         left = first['bbox'][0]
         avail = max(R - PAD - left, 20.0)
     size = c['size']
+    if fixed is not None:
+        return fixed, wrap(tx, font, fixed, avail), left, avail, w
     rowh = max(c['row'][1] - c['row'][0], c['bbox'][3] - c['bbox'][1] + 4.0)
     if not in_table:
         rowh = max(c['limit'] - c['bbox'][1], c['bbox'][3] - c['bbox'][1] + 2.0)
@@ -189,23 +240,36 @@ def layout_lines(c, tx, in_table, F):
         return max((font.text_length(t, s) + ind for t, ind in lines if t), default=0) > avail + 0.2
 
     def fits_row(s, n):
-        return (n - 1) * s * 1.15 + s + 0.8 <= rowh
+        # 글줄 상자는 글자크기보다 크다(한자·베트남어 성조는 더 크다) — 1.30배로 센다
+        return (n - 1) * s * 1.15 + s * 1.30 <= rowh
 
     # 글머리(•)가 그림으로 박혀 있는 목록은 줄 수가 늘면 글머리와 글줄이 어긋난다.
     # 번역문의 줄 수가 원본과 같으면 글자를 줄여서라도 그 줄 수를 지킨다.
     nseg = len(tx.split(chr(10)))
+    # 표 칸은 줄 수가 늘어도 줄 높이 안에 들어가기만 하면 글자를 줄이지 않는다 —
+    # 적어 둔 줄 수를 지키느라 6pt 까지 작아지는 것보다 한 줄 더 접는 편이 낫다.
+    if nseg >= 2 and in_table:
+        l0 = wrap(tx, font, size, avail)
+        # 넉넉히(2pt 여유) 들어갈 때만 — 아슬아슬하면 한자처럼 글자가 큰 글꼴에서 넘친다
+        if (not wide(l0, size) and len(l0) <= len(c['lines']) + 2
+                and (len(l0) - 1) * size * 1.15 + size * 1.30 <= rowh - 2.0):
+            return size, l0, left, avail, w
     if nseg >= 2:
         # 번역문에 줄나눔을 적어 두었으면 그 줄 수를 지킨다. 더 접히면 글머리(•)와
         # 어긋나고, 표지 제목은 네 줄로 흘러 배지를 덮는다.
         # 큰 제목은 많이 줄여서라도 적어 둔 줄 수를 지키고(배지를 덮으면 안 된다),
         # 본문은 0.8배까지만 — 그보다 작아져야 한다면 차라리 접는 게 낫다.
-        floor = 0.55 if size >= 14.0 else 0.80
-        s = size
-        while s >= size * floor - 0.001:
-            lines = wrap(tx, font, s, avail)
-            if len(lines) == nseg and not wide(lines, s):
-                return s, lines, left, avail, w
-            s = round(s - 0.25, 2)
+        # 먼저 줄 높이까지 지켜 보고, 안 되면 줄 수만 지킨다. 표 칸에서는 줄 높이가
+        # 먼저다 — 적어 둔 줄 수를 지키려다 아래 줄을 덮으면 안 된다.
+        for hard in ((True,) if in_table else (True, False)):
+            floor = (0.55 if size >= 14.0 else (0.65 if hard else 0.80))
+            s = size
+            while s >= size * floor - 0.001:
+                lines = wrap(tx, font, s, avail)
+                if (len(lines) == nseg and not wide(lines, s)
+                        and (not hard or fits_row(s, nseg))):
+                    return s, lines, left, avail, w
+                s = round(s - 0.25, 2)
 
     # 큰 제목(14pt 이상)이 원래 한 줄이면 한 줄로 둔다 — 두 줄로 흘리면
     # 엇갈려 앉힌 제목 짜임이 무너지고 윗줄과 겹친다. 0.7배까지 줄여 본다.
@@ -242,14 +306,14 @@ def layout_lines(c, tx, in_table, F):
     return pool[-1][0], pool[-1][1], left, avail, w
 
 
-def draw_cell(page, c, tx, F):
+def draw_cell(page, c, tx, F, force=None):
     L, R = c['cell']
     # '표 안인가' 는 괘선으로 잡은 본래 경계로 가린다 — 옆 단 때문에 좁힌 것은 표가 아니다.
     L0, R0 = c.get('cell0', c['cell'])
     in_table = ((L0 > lay.PAGE_L + 0.5) or (R0 < lay.PAGE_R - 0.5)) and c.get('rowfound', True)
     # 위·아래 괘선이 다 있는 칸만 표로 본다. 머리글 띠에 걸쳐 오른끝만 잡힌 제목을
     # 표 칸으로 보면 세로 가운데 맞춤이 걸려 윗줄을 덮는다.
-    size, lines, left, avail, w = layout_lines(c, tx, in_table, F)
+    size, lines, left, avail, w = layout_lines(c, tx, in_table, F, force)
     n0, n = len(c['lines']), len(lines)
     col = rgb(c['color'])
     fname = 'N%d' % w
@@ -274,6 +338,13 @@ def draw_cell(page, c, tx, F):
                 lead = min(lead, max((rbot - rtop - size - 0.8) / (n - 1), size * 1.02))
             mid = (rtop + rbot) / 2 if (rbot - rtop) > size else (c['bbox'][1] + c['bbox'][3]) / 2
             y0 = mid + size * 0.36 - lead * (n - 1) / 2
+            # 글줄 덩이가 표 줄 밖으로 나가지 않게 — 아래로 삐져나오면 위로 당긴다
+            if rbot - rtop > size:
+                low = y0 + lead * (n - 1) + size * 0.24
+                if low > rbot - 0.8:
+                    y0 -= low - (rbot - 0.8)
+                if y0 - size * 0.78 < rtop + 0.8:
+                    y0 = rtop + 0.8 + size * 0.78
         else:
             y0 = c['lines'][0]['origin'][1]
         ys = [y0 + lead * i for i in range(n)]
@@ -338,10 +409,70 @@ def run(tag, lang, out=None):
             page.apply_redactions(images=fitz.PDF_REDACT_IMAGE_NONE,
                                   graphics=fitz.PDF_REDACT_LINE_ART_NONE,
                                   text=fitz.PDF_REDACT_TEXT_REMOVE)
+        # 한 문단이 여러 글줄 칸으로 쪼개져 있으면 한 크기로 고르게 다시 흘린다 —
+        # 줄마다 6pt·7.8pt 로 들쭉날쭉해지는 것을 막는다(학과소개 ①~⑥ 항목).
+        forced, groups = {}, {}
+        for c, tx in todo:
+            if tx == '' or c.get('flow') is None:
+                continue
+            groups.setdefault(c['flow'], []).append((c, tx))
+        for items in groups.values():
+            if len(items) != items[0][0]['fn']:
+                continue
+            items.sort(key=lambda it: it[0]['fidx'])
+            grp = [c for c, _ in items]
+            need, worst = False, grp[0]['size']
+            for c, tx in items:
+                L0, R0 = c.get('cell0', c['cell'])
+                it = ((L0 > lay.PAGE_L + 0.5) or (R0 < lay.PAGE_R - 0.5)) and c.get('rowfound', True)
+                sz = layout_lines(c, tx, it, F)[0]
+                worst = min(worst, sz)
+                if sz < c['size'] - 0.02:
+                    need = True
+            if not need:
+                continue
+            sz, rows = balance(grp, [tx for _, tx in items], F)
+            if sz is None or sz < worst + 0.02:
+                continue
+            for c, row in zip(grp, rows):
+                forced[id(c)] = (sz, row)
+        # 같은 크기·글꼴의 짧은 이름표(학과 이름·사진 설명)는 쪽 안에서 크기를 하나로 —
+        # 칸 너비에 따라 7.9pt·9.9pt 로 갈리면 같은 줄에 놓인 것끼리도 따로 논다.
+        bysz = {}
+        for c, tx in todo:
+            if tx == '' or id(c) in forced or c['size'] >= 14.0:
+                continue
+            if len(tx) > 80 or len(c['lines']) > 3:
+                continue
+            L0, R0 = c.get('cell0', c['cell'])
+            it = ((L0 > lay.PAGE_L + 0.5) or (R0 < lay.PAGE_R - 0.5)) and c.get('rowfound', True)
+            if it:
+                continue
+            sz, ln = layout_lines(c, tx, it, F)[:2]
+            if len(ln) > 3:
+                continue
+            bysz.setdefault((round(c['size'], 2), c['font']), []).append((c, sz))
+        for (sz0, _f), lst in bysz.items():
+            big = sz0 >= 12.0          # 큰 제목은 둘만 어긋나도 눈에 띈다
+            if len(lst) < (2 if big else 3):
+                continue
+            m = min(s for _c, s in lst)
+            if m >= sz0 - 0.01 or m < sz0 * (0.55 if big else 0.70):
+                continue
+            for c, s in lst:
+                if s > m + 0.01:
+                    forced[id(c)] = (m, None)
         for c, tx in todo:
             if tx == '':
                 continue
-            n, n0, size = draw_cell(page, c, tx, F)
+            fc = forced.get(id(c))
+            if fc is not None:
+                body = tx if fc[1] is None else fc[1]
+                if not body:
+                    continue
+                n, n0, size = draw_cell(page, c, body, F, force=fc[0])
+            else:
+                n, n0, size = draw_cell(page, c, tx, F)
             if n != n0 or abs(size - c['size']) > 0.01:
                 report.append('FIT  p%d lines %d->%d size %.2f->%.2f | %s'
                               % (pi + 1, n0, n, c['size'], size, tx[:60].replace('\n', '/')))
