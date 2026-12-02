@@ -197,6 +197,16 @@ def layout_lines(c, tx, in_table, F):
                 return s, lines, left, avail, w
             s = round(s - 0.25, 2)
 
+    # 큰 제목(14pt 이상)이 원래 한 줄이면 한 줄로 둔다 — 두 줄로 흘리면
+    # 엇갈려 앉힌 제목 짜임이 무너지고 윗줄과 겹친다. 0.7배까지 줄여 본다.
+    if n0 == 1 and nseg == 1 and size >= 14.0:
+        s = size
+        while s >= size * 0.70 - 0.001:
+            lines = wrap(tx, font, s, avail)
+            if len(lines) == 1:
+                return s, lines, left, avail, w
+            s = round(s - 0.25, 2)
+
     cand = []
     s = size
     while True:
@@ -223,7 +233,11 @@ def layout_lines(c, tx, in_table, F):
 
 def draw_cell(page, c, tx, F):
     L, R = c['cell']
-    in_table = (L > lay.PAGE_L + 0.5) or (R < lay.PAGE_R - 0.5)
+    # '표 안인가' 는 괘선으로 잡은 본래 경계로 가린다 — 옆 단 때문에 좁힌 것은 표가 아니다.
+    L0, R0 = c.get('cell0', c['cell'])
+    in_table = ((L0 > lay.PAGE_L + 0.5) or (R0 < lay.PAGE_R - 0.5)) and c.get('rowfound', True)
+    # 위·아래 괘선이 다 있는 칸만 표로 본다. 머리글 띠에 걸쳐 오른끝만 잡힌 제목을
+    # 표 칸으로 보면 세로 가운데 맞춤이 걸려 윗줄을 덮는다.
     size, lines, left, avail, w = layout_lines(c, tx, in_table, F)
     n0, n = len(c['lines']), len(lines)
     col = rgb(c['color'])

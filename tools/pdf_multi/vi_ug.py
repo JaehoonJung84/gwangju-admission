@@ -121,9 +121,9 @@ T = {
  '2025 외국인 태권도 경연축제': '2025 Lễ hội thi đấu Taekwondo dành cho người nước ngoài',
 
  # ── 13쪽 교내 주요시설
- '광주대에서': 'Tại Đại học Gwangju',
- '너의 꿈을 펼쳐봐!': 'hãy vẽ nên ước mơ của bạn!',
- '교내 주요시설': 'Các cơ sở chính trong trường',
+ '광주대에서': 'Tại ĐH Gwangju',
+ '너의 꿈을 펼쳐봐!': 'hãy vẽ ước mơ!',
+ '교내 주요시설': 'Cơ sở chính của trường',
  '호심도서관': 'Thư viện Hosim',
  '호심기념관': 'Nhà tưởng niệm Hosim',
  '호심미술관': 'Bảo tàng mỹ thuật Hosim',
@@ -185,8 +185,8 @@ T = {
  '지원자격': 'Điều kiện dự tuyển',
  '내용': 'Nội dung',
  '○ 부모가 모두 외국인인 외국인 ○ 이중 국적자 및 무국적자는 외국인으로 인정하지 않음':
-   '○ Người nước ngoài có cả cha và mẹ đều là người nước ngoài\n'
-   '○ Người hai quốc tịch và người không quốc tịch không được công nhận là người nước ngoài',
+   '○ Người nước ngoài có cha và mẹ đều là người nước ngoài\n'
+   '○ Người hai quốc tịch và người không quốc tịch không được coi là người nước ngoài',
  '공통': 'Chung',
  '○ 국내외에서 우리나라 초·중등교육에 상응하는 교육과정을 전부 이수한 졸업자 및 졸업예정자':
    '○ Người đã hoàn thành toàn bộ chương trình tương đương giáo dục\n   tiểu học·trung học của Hàn Quốc, đã hoặc sắp tốt nghiệp',
@@ -224,8 +224,8 @@ T = {
    '○ Theo tiêu chuẩn Bộ Tư pháp, công dân nước dùng tiếng Anh\n'
    '   làm tiếng mẹ đẻ·ngôn ngữ chính thức và đã học trung học·\n'
    '   đại học tại nước đó được miễn nộp chứng chỉ',
- '영어트랙': 'Hệ tiếng Anh',
- '한국어트랙': 'Hệ tiếng Hàn',
+ '영어트랙': 'Anh ngữ',
+ '한국어트랙': 'Hàn ngữ',
  '○ TOPIK 4급 이상 또는 동등한 자격 취득 (예체능 3급 이상)':
    '○ Đạt TOPIK cấp 4 trở lên hoặc tương đương (nghệ thuật·thể dục: cấp 3 trở lên)',
  '졸업요건': 'Điều kiện\ntốt nghiệp',
@@ -289,9 +289,9 @@ T = {
  '학부(과)': 'Ngành',
  '계열': 'Khối',
  '등록금(원)': 'Học phí (KRW)',
- '이중언어과정': 'Hệ song ngữ',
+ '이중언어과정': 'Song ngữ',
  '자연': 'Tự nhiên',
- '인문사회': 'Nhân văn XH',
+ '인문사회': 'Nhân văn',
  '예체능': 'NT·Thể dục',
  '공학': 'Kỹ thuật',
  '보건 복지 대학': 'Khoa\nY tế\nPhúc lợi',
@@ -490,3 +490,8 @@ T = {
  '영어': 'Tiếng Anh',
  '몽골 및 기타 국가': 'Mông Cổ và các nước khác',
 }
+
+import vi_ug2
+T.update(vi_ug2.T)
+import vi_ug3
+T.update(vi_ug3.T)

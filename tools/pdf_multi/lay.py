@@ -160,32 +160,48 @@ def cells_of(page):
                      for x in c['lines'])
         if each_c and abs(gl - gr) < 3.0 and gl > 2.0 and not bullet:
             c['align'] = 'C'
-        elif len(c['lines']) == 1 and gr < 8.0 and gl > 25.0 and not bullet:
+        elif len(c['lines']) == 1 and gr < 12.0 and gl > 25.0 and not bullet:
             c['align'] = 'R'
         else:
             c['align'] = 'L'
         c['centered'] = c['align'] == 'C'
         c['bbox'] = [xs0, c['lines'][0]['bbox'][1], xs1, c['lines'][-1]['bbox'][3]]
-        c['row'] = row_bounds(hcuts, c['bbox'], c['cell'])
+        rb = row_bounds(hcuts, c['bbox'], c['cell'])
+        c['row'], c['rowfound'] = rb[:2], rb[2]
     cells.sort(key=lambda c: (round(c['bbox'][1], 1), c['bbox'][0]))
+    # 괘선이 없어 칸의 오른끝이 쪽 여백까지 열려 있으면, 옆 단 글월을 덮어쓴다.
+    # 세로로 겹치면서 오른쪽에 있는 다른 칸의 왼끝까지로 좁힌다.
+    for c in cells:
+        c['cell0'] = c['cell']          # 괘선으로 잡은 본래 경계(표 안인지 가릴 때 쓴다)
+        L, R = c['cell']
+        for o in cells:
+            if o is c or o['bbox'][0] < c['bbox'][2] - 0.5:
+                continue
+            if o['bbox'][3] <= c['bbox'][1] + 1 or o['bbox'][1] >= c['bbox'][3] - 1:
+                continue      # 세로로 안 겹치면 남
+            R = min(R, o['bbox'][0] - 6.0)
+        c['cell'] = (L, round(max(R, c['bbox'][2] + 1.0), 2))
     # 아래쪽으로 쓸 수 있는 공간 — 가로로 겹치는 다음 칸의 윗머리까지
     H = page.rect.y1
     for i, c in enumerate(cells):
         lim = H - 18.0
         for o in cells:
-            if o is c or o['bbox'][1] < c['bbox'][3] - 0.5:
+            # 아래에 있는 칸은 글상자가 조금 겹치더라도 '아래 칸' 으로 센다 —
+            # 30pt 제목처럼 글상자가 큰 경우 바로 아랫줄을 놓쳐 두 줄로 흘러넘친다.
+            if o is c or o['bbox'][1] <= c['bbox'][1] + 1.0:
                 continue
             if o['bbox'][2] < c['cell'][0] + 1 or o['bbox'][0] > c['cell'][1] - 1:
                 continue
-            lim = min(lim, o['bbox'][1] - 10.0)
+            lim = min(lim, o['bbox'][1] - 4.0)   # 아래 칸과의 안전 간격
         c['limit'] = round(max(lim, c['bbox'][3]), 2)
     return cells
 
 
 def row_bounds(hcuts, bbox, cell):
-    """칸이 든 표 줄의 위·아래 괘선 y."""
+    """칸이 든 표 줄의 위·아래 괘선 y. 위·아래 다 찾았는지도 함께 돌려준다."""
     L, R = cell
-    top, bot = bbox[1] - 5.0, bbox[3] + 5.0
+    t0, b0 = bbox[1] - 5.0, bbox[3] + 5.0
+    top, bot = t0, b0
     for y, a, b in hcuts:
         if b < L + 1 or a > R - 1:
             continue
@@ -193,4 +209,4 @@ def row_bounds(hcuts, bbox, cell):
             top = y
         if y >= bbox[3] - 0.8 and y < bot:
             bot = y
-    return round(top, 2), round(bot, 2)
+    return round(top, 2), round(bot, 2), (top != t0 and bot != b0)
