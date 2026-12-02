@@ -1,0 +1,46 @@
+p4   edge y=545.2   box=[94.67, 540.75, 118.93, 551.55] sz9.0 | born”
+p11  edge y=316.6   box=[325.06, 315.18, 355.43, 324.54] sz7.8 | Campus
+p13  edge y=114.4   box=[47.27, 104.44, 249.99, 127.54] sz19.2 | At Gwangju University,
+p13  edge y=148.8   box=[45.33, 131.91, 249.99, 159.21] sz22.8 | unfold your dream!
+p14  edge y=407.1   box=[150.3, 400.87, 189.14, 410.47] sz8.0 | Screening
+p14  edge y=407.1   box=[332.69, 400.4, 364.84, 408.5] sz6.8 | of Results
+p14  edge y=437.8   box=[56.95, 431.65, 91.87, 441.25] sz8.0 | Payment
+p14  edge y=437.8   box=[151.64, 431.65, 187.8, 441.25] sz8.0 | Standard
+p14  edge y=448.6   box=[136.84, 442.69, 202.6, 452.29] sz8.0 | Admission Letter
+p14  edge y=437.8   box=[241.89, 431.65, 286.44, 441.25] sz8.0 | Application
+p14  edge y=437.8   box=[334.19, 431.65, 363.34, 441.25] sz8.0 | Start of
+p14  edge y=448.6   box=[330.34, 442.69, 367.19, 452.29] sz8.0 | Semester
+p17  edge y=122.3   box=[295.88, 119.0, 318.15, 128.6] sz8.0 | Track
+p19  edge y=205.0   box=[249.18, 198.12, 341.28, 207.72] sz8.0 | immediately after arrival
+p20  edge y=450.5   box=[48.98, 444.27, 88.5, 453.87] sz8.0 | dormitory
+p20  edge y=450.5   box=[272.16, 443.89, 311.63, 452.29] sz7.0 | assignment
+p21  edge y=223.9   box=[52.72, 216.93, 299.08, 225.33] sz7.0 | ○ Inquiries: Dormitory Office +82-62-670-2803 / https:/
+p23  edge y=450.4   box=[232.7, 443.65, 270.45, 453.25] sz8.0 | Countries
+p24  edge y=101.5   box=[74.56, 96.95, 371.6, 107.15] sz8.5 | Learn hospital administration and health information sy
+p24  edge y=188.5   box=[61.65, 184.93, 308.11, 194.53] sz8.0 | Why we recommend this department to international stude
+p26  edge y=97.7    box=[66.8, 95.8, 272.86, 113.8] sz15.0 | “Cooking up my career with
+p27  edge y=101.5   box=[68.79, 97.2, 353.04, 107.1] sz8.2 | “Through theory and practice across the companion-anima
+p31  edge y=434.7   box=[60.94, 427.57, 81.95, 436.93] sz7.8 | China
+p34  edge y=97.7    box=[55.81, 95.8, 284.52, 113.8] sz15.0 | “Learning the feel of the image
+p34  edge y=473.9   box=[60.94, 470.77, 142.65, 480.13] sz7.8 | range through classes,
+p35  edge y=142.1   box=[106.44, 130.37, 242.06, 145.97] sz13.0 | with hands-on skills”
+p39  edge y=347.8   box=[60.94, 342.0, 340.03, 351.36] sz7.8 | Jeonnam Youth Training Institute; Gurye Out-of-School Y
+p40  edge y=108.6   box=[95.08, 101.64, 309.96, 114.84] sz11.0 | “A home of education for the police and
+p41  edge y=109.2   box=[69.15, 99.55, 320.45, 113.05] sz11.2 | “Educating tailored fire-service professionals
+p41  edge y=142.1   box=[81.79, 130.1, 265.79, 148.1] sz15.0 | who will lead the future”
+p42  edge y=101.5   box=[83.53, 95.45, 349.4, 107.45] sz10.0 | “A platform that educates professionals who optimise
+p43  edge y=101.5   box=[54.1, 97.95, 365.27, 106.95] sz7.5 | “Educating creative business professionals to lead the 
+p43  edge y=491.0   box=[229.24, 486.36, 313.69, 495.72] sz7.8 | systematic preparation
+p44  edge y=539.5   box=[171.76, 538.28, 247.76, 546.51] sz6.9 | Visit to the Korean Tax
+p46  edge y=142.1   box=[104.3, 131.83, 221.7, 145.33] sz11.2 | building technology”
+p46  edge y=539.4   box=[63.42, 537.12, 183.46, 546.48] sz7.8 | Grand Prize: Kim Gwon-hui and
+p46  edge y=552.8   box=[96.45, 545.08, 150.44, 554.44] sz7.8 | Kim Geon-hwi
+p48  edge y=463.0   box=[45.66, 458.65, 147.6, 467.41] sz7.3 | Visit to KEPCO headquarters
+p48  edge y=463.0   box=[171.97, 457.32, 247.56, 466.68] sz7.8 | Department retreat
+p49  edge y=142.1   box=[124.92, 131.83, 209.43, 145.33] sz11.2 | infrastructure”
+p49  edge y=463.0   box=[159.74, 459.13, 259.79, 466.99] sz6.6 | Japanese Geotechnical Society
+p49  edge y=545.8   box=[60.83, 540.1, 132.43, 549.46] sz7.8 | Department photo
+p50  edge y=102.0   box=[78.42, 94.06, 320.15, 105.46] sz9.5 | “Educating hands-on engineers who can design and
+p52  edge y=493.1   box=[60.94, 487.36, 85.0, 496.72] sz7.8 | needs.
+p52  edge y=544.1   box=[225.42, 537.12, 278.65, 546.48] sz7.8 | Learning with
+p52  edge y=552.8   box=[224.29, 545.08, 279.78, 554.44] sz7.8 | entrepreneurs

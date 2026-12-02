@@ -166,8 +166,25 @@ def cells_of(page):
             c['align'] = 'L'
         c['centered'] = c['align'] == 'C'
         c['bbox'] = [xs0, c['lines'][0]['bbox'][1], xs1, c['lines'][-1]['bbox'][3]]
-        rb = row_bounds(hcuts, c['bbox'], c['cell'])
+        rb = row_bounds(hcuts, c['bbox'], c['cell'], c['size'])
         c['row'], c['rowfound'] = rb[:2], rb[2]
+    # 띠 안에 다른 글월이 들어 있으면 그 띠는 표 줄이 아니다 — 가름줄로 나눈 목록
+    # (8쪽 국가지원사업)을 표로 보면 세로 가운데 맞춤이 걸려 윗줄을 덮는다.
+    for c in cells:
+        if not c['rowfound']:
+            continue
+        top, bot = c['row']
+        for o in cells:
+            if o is c:
+                continue
+            if o['bbox'][2] < c['cell'][0] + 1 or o['bbox'][0] > c['cell'][1] - 1:
+                continue
+            if o['bbox'][3] > top + 0.5 and o['bbox'][1] < c['bbox'][1] - 0.5:
+                c['rowfound'] = False
+                break
+            if o['bbox'][1] < bot - 0.5 and o['bbox'][3] > c['bbox'][3] + 0.5:
+                c['rowfound'] = False
+                break
     cells.sort(key=lambda c: (round(c['bbox'][1], 1), c['bbox'][0]))
     # 괘선이 없어 칸의 오른끝이 쪽 여백까지 열려 있으면, 옆 단 글월을 덮어쓴다.
     # 세로로 겹치면서 오른쪽에 있는 다른 칸의 왼끝까지로 좁힌다.
@@ -193,20 +210,40 @@ def cells_of(page):
             if o['bbox'][2] < c['cell'][0] + 1 or o['bbox'][0] > c['cell'][1] - 1:
                 continue
             lim = min(lim, o['bbox'][1] - 4.0)   # 아래 칸과의 안전 간격
+        # 글월 아래를 지나는 가로 괘선·띠 모서리도 한계다 — 넘으면 줄을 뚫는다.
+        for y, a, b in hcuts:
+            if y <= c['bbox'][3] - 0.5:
+                continue
+            if b < c['cell'][0] + 1 or a > c['cell'][1] - 1:
+                continue
+            lim = min(lim, y - 1.2)
         c['limit'] = round(max(lim, c['bbox'][3]), 2)
     return cells
 
 
-def row_bounds(hcuts, bbox, cell):
-    """칸이 든 표 줄의 위·아래 괘선 y. 위·아래 다 찾았는지도 함께 돌려준다."""
+def row_bounds(hcuts, bbox, cell, size=8.0):
+    """칸이 든 표 줄의 위·아래 괘선 y. 위·아래 다 찾았는지도 함께 돌려준다.
+
+    글월 바로 위·아래의 가장 가까운 괘선을 찾는다. 예전에는 5pt 안만 뒤져서
+    머리글 띠처럼 글월과 괘선 사이가 조금만 떨어져도 '표가 아니다' 로 보았고,
+    그 바람에 줄 높이를 지키지 못해 글월이 괘선을 뚫고 나갔다.
+    """
     L, R = cell
     t0, b0 = bbox[1] - 5.0, bbox[3] + 5.0
-    top, bot = t0, b0
+    top = bot = None
     for y, a, b in hcuts:
         if b < L + 1 or a > R - 1:
             continue
-        if y <= bbox[1] + 0.8 and y > top:
+        if y <= bbox[1] + 0.8 and (top is None or y > top):
             top = y
-        if y >= bbox[3] - 0.8 and y < bot:
+        if y >= bbox[3] - 0.8 and (bot is None or y < bot):
             bot = y
-    return round(top, 2), round(bot, 2), (top != t0 and bot != b0)
+    if top is None or bot is None:
+        return round(t0, 2), round(b0, 2), False
+    # 너무 높은 띠는 표 줄이 아니다(쪽 전체를 덮은 바탕 네모 따위).
+    # 또 본디 글월이 띠 안에 세로로 가운데 놓여 있을 때만 표 줄로 본다 —
+    # 위로 쏠려 있던 글월을 가운데로 옮기면 디자인이 틀어진다.
+    ok = ((bot - top) <= max((bbox[3] - bbox[1]) + 2.4 * size + 10.0,
+                             (bbox[3] - bbox[1]) * 1.8)
+          and abs((bbox[1] - top) - (bot - bbox[3])) <= max(3.0, 0.5 * size))
+    return round(top, 2), round(bot, 2), ok

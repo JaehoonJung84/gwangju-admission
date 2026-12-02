@@ -1,0 +1,23 @@
+p8   rule y=178.1   box=[203.71, 171.15, 244.97, 184.35] sz11.0 | Station
+p8   rule y=238.4   box=[44.85, 231.48, 186.31, 244.68] sz11.0 | Support Project - Grade A
+p8   rule y=281.7   box=[44.85, 274.14, 135.14, 285.54] sz9.5 | & Education (RISE)
+p8   rule y=338.7   box=[44.85, 332.35, 177.57, 345.55] sz11.0 | participating university
+p8   rule y=450.7   box=[192.95, 443.59, 337.48, 456.38] sz10.7 | Engineering Talent Project
+p8   rule y=494.1   box=[203.71, 487.14, 292.03, 500.27] sz10.9 | Support Project
+p8   rule y=552.5   box=[203.71, 545.54, 286.6, 558.67] sz10.9 | Small Business
+p14  rule y=186.5   box=[70.12, 181.48, 93.72, 189.58] sz6.8 | Results
+p14  rule y=225.2   box=[54.63, 220.19, 109.21, 228.29] sz6.8 | Admission Letter
+p14  rule y=504.3   box=[46.15, 497.85, 78.93, 505.95] sz6.8 | Screening
+p15  rule y=390.1   box=[168.42, 385.41, 185.35, 395.01] sz8.0 | P.E.)
+p15  rule y=489.4   box=[170.02, 484.78, 234.02, 492.58] sz6.5 | higher for Arts & P.E.)
+p16  rule y=164.4   box=[80.06, 157.01, 157.07, 166.61] sz8.0 | two passport photos
+p16  rule y=189.9   box=[79.15, 183.02, 157.98, 192.62] sz8.0 | and parents’ ID cards
+p16  rule y=230.5   box=[187.68, 227.33, 282.2, 236.33] sz7.5 | birth certificate (in English)
+p16  rule y=363.7   box=[186.46, 359.14, 270.14, 366.94] sz6.5 | certificate after graduation)
+p17  rule y=122.3   box=[295.88, 119.0, 318.15, 128.6] sz8.0 | Track
+p19  rule y=205.0   box=[249.18, 198.12, 341.28, 207.72] sz8.0 | immediately after arrival
+p23  rule y=450.4   box=[232.7, 443.65, 270.45, 453.25] sz8.0 | Countries
+p35  rule y=142.3   box=[106.44, 130.37, 242.06, 145.97] sz13.0 | with hands-on skills”
+p41  rule y=142.3   box=[81.79, 130.1, 265.79, 148.1] sz15.0 | who will lead the future”
+p46  rule y=142.3   box=[104.3, 131.83, 221.7, 145.33] sz11.2 | building technology”
+p49  rule y=142.3   box=[124.92, 131.83, 209.43, 145.33] sz11.2 | infrastructure”
