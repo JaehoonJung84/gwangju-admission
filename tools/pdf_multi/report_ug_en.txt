@@ -52,7 +52,7 @@ FIT  p8 lines 1->2 size 11.00->6.75 | National Scholarship participating univers
 FIT  p8 lines 1->1 size 9.00->6.75 | Ministry of Education
 FIT  p8 lines 1->1 size 11.00->7.75 | Advanced Industry Talent Bootcamp
 FIT  p8 lines 1->1 size 9.00->6.75 | Ministry of Trade, Industry and Energy
-FIT  p8 lines 1->2 size 10.66->10.66 | Creative Convergence/Engineering Project
+FIT  p8 lines 1->2 size 10.66->8.66 | Creative Convergence/Engineering Project
 FIT  p8 lines 1->1 size 9.00->6.75 | Ministry of SMEs and Startups
 FIT  p8 lines 1->1 size 10.94->7.69 | Business Incubator Support Project
 FIT  p8 lines 1->1 size 9.00->6.75 | Ministry of SMEs and Startups
@@ -240,24 +240,26 @@ FIT  p23 lines 1->2 size 8.00->8.00 | Mongolian & Other Countries
 FIT  p24 lines 1->1 size 10.00->9.50 | Learn hospital administration and health information systems
 FIT  p24 lines 1->2 size 7.80->6.80 | Contact/Info
 FIT  p24 lines 1->1 size 7.80->6.30 | Dept. office
-FIT  p24 lines 1->1 size 7.80->6.85 | ① A nationally accredited curriculum: awarded the top grade,
+FIT  p24 lines 1->1 size 7.80->6.75 | ① A nationally accredited curriculum: awarded the top grade,
 FIT  p24 lines 1->1 size 7.80->6.85 | Korean Accreditation Board for Health Information Management
 FIT  p24 lines 1->1 size 7.80->6.75 | ② A Korean national licence within reach: graduating student
 FIT  p24 lines 1->1 size 7.80->6.75 | students, may sit the national licensing exam; the departmen
-FIT  p24 lines 1->1 size 7.80->6.85 | ③ Global standards: you learn disease classification and ter
+FIT  p24 lines 1->1 size 7.80->6.75 | ③ Global standards: you learn disease classification and ter
 FIT  p24 lines 1->1 size 7.80->6.85 | international standards such as the WHO ICD and SNOMED CT, s
-FIT  p24 lines 1->1 size 7.80->6.90 | ④ Classes with Korean students: you study alongside Korean s
-FIT  p24 lines 1->1 size 7.80->6.90 | picking up practical hospital Korean and the Korean health-c
-FIT  p24 lines 1->1 size 7.80->7.20 | ⑥ A path to graduate study: after graduation you may continu
-FIT  p24 lines 1->1 size 7.80->7.20 | Management at Gwangju University Graduate School (Korean Tra
+FIT  p24 lines 1->1 size 7.80->6.75 | ④ Classes with Korean students: you study alongside Korean s
+FIT  p24 lines 1->1 size 7.80->6.85 | picking up practical hospital Korean and the Korean health-c
+FIT  p24 lines 1->1 size 7.80->6.05 | ⑤ AI and big-data skills: programming, health statistics and
+FIT  p24 lines 1->1 size 7.80->6.05 | in the era of digital health care.
+FIT  p24 lines 1->1 size 7.80->6.75 | ⑥ A path to graduate study: after graduation you may continu
+FIT  p24 lines 1->1 size 7.80->6.05 | Management at Gwangju University Graduate School (Korean Tra
 FIT  p24 lines 5->5 size 7.80->5.55 | - National licence (open to you): Health Information Manager
 FIT  p24 lines 2->3 size 7.80->6.30 | Medical terminology, Anatomy & physiology, Classification of
 FIT  p24 lines 1->1 size 7.80->6.05 | - In Korea: hospital international clinics and
-FIT  p24 lines 2->2 size 7.80->7.30 | patient coordinators, billing and insurance/review teams, me
+FIT  p24 lines 2->2 size 7.80->6.05 | patient coordinators, billing and insurance/review teams, me
 FIT  p24 lines 1->1 size 7.80->6.05 | - At home: hospital administration and medical
 FIT  p24 lines 3->4 size 7.80->6.05 | records and health information management,/Korean hospitals 
 FIT  p24 lines 1->1 size 7.80->6.05 | - Graduate study: master’s program in Health Care
-FIT  p24 lines 1->2 size 7.80->7.80 | Management, leading to research and teaching
+FIT  p24 lines 1->1 size 7.80->6.05 | Management, leading to research and teaching
 FIT  p25 lines 2->2 size 15.00->12.00 | Educating capable welfare professionals/who lead community w
 FIT  p25 lines 1->2 size 7.80->6.80 | Contact/Info
 FIT  p25 lines 1->1 size 7.80->6.30 | Dept. office
@@ -317,6 +319,8 @@ FIT  p32 lines 1->1 size 21.00->20.50 | Fashion & Jewelry Design
 FIT  p32 lines 2->2 size 15.00->10.75 | “Educating AI fashion-jewellery design creators/built on 3D 
 FIT  p32 lines 1->2 size 7.80->6.80 | Contact/Info
 FIT  p32 lines 1->1 size 7.80->6.30 | Dept. office
+FIT  p32 lines 1->1 size 7.80->6.05 | - Required certificates:
+FIT  p32 lines 1->1 size 7.80->6.05 | GTQ (Photoshop/Illustrator/InDesign)
 FIT  p32 lines 1->1 size 7.80->6.05 | - Recommended certificates:
 FIT  p32 lines 1->1 size 7.80->6.05 | Fashion Technical Design, Gemmologist, Jewelry Master
 FIT  p32 lines 4->4 size 7.80->7.55 | - Visits and placements at global fashion-jewellery companie
@@ -334,11 +338,11 @@ FIT  p33 lines 1->1 size 7.80->6.80 | Competing at beauty festivals
 FIT  p34 lines 1->1 size 21.00->18.00 | Photography, Image & Media
 FIT  p34 lines 1->2 size 7.80->6.80 | Contact/Info
 FIT  p34 lines 1->1 size 7.80->6.30 | Dept. office
-FIT  p34 lines 1->1 size 7.80->7.05 | AI image/video, post-production, virtual production, converg
+FIT  p34 lines 1->1 size 7.80->6.30 | AI image/video, post-production, virtual production, converg
 FIT  p34 lines 2->2 size 7.80->6.30 | Basic Photography Practice, Making a Video Essay,/Frame and 
-FIT  p34 lines 2->2 size 7.80->7.05 | Commercial Photography, Photo Story,/Video Content Creator W
-FIT  p34 lines 2->2 size 7.80->7.05 | Narrative Cinematography, Photographic/Communication, Colour
-FIT  p34 lines 2->2 size 7.80->7.05 | Art and Commercial Project Lab,/Documentary Seminar, Portfol
+FIT  p34 lines 2->2 size 7.80->6.30 | Commercial Photography, Photo Story,/Video Content Creator W
+FIT  p34 lines 2->2 size 7.80->6.30 | Narrative Cinematography, Photographic/Communication, Colour
+FIT  p34 lines 2->2 size 7.80->6.30 | Art and Commercial Project Lab,/Documentary Seminar, Portfol
 FIT  p34 lines 2->2 size 7.80->6.30 | Preparation for GTQ and Adobe Certified Professional (ACP); 
 FIT  p34 lines 2->2 size 7.80->6.05 | Photo studios, broadcasters, media labs, video production ho
 FIT  p34 lines 2->3 size 7.80->6.05 | The department co-curated the Swiss Pavilion exhibition link
@@ -362,7 +366,7 @@ FIT  p36 lines 1->1 size 13.00->9.25 | “Learning the food cultures of the worl
 FIT  p36 lines 2->2 size 13.00->12.75 | culinary skills - educating global hotel,/foodservice and cu
 FIT  p36 lines 1->2 size 7.80->6.80 | Contact/Info
 FIT  p36 lines 1->1 size 7.80->6.30 | Dept. office
-FIT  p36 lines 1->2 size 7.80->6.55 | Korean, Western, Chinese and Japanese cuisine, baking and pa
+FIT  p36 lines 1->2 size 7.80->6.30 | Korean, Western, Chinese and Japanese cuisine, baking and pa
 FIT  p36 lines 4->4 size 7.80->6.05 | - Pastry and Bread Technician/- Culinary Industrial Engineer
 FIT  p36 lines 7->7 size 7.80->6.55 | - Kitchens of five-star and tourist hotels in Korea/- Hotel 
 FIT  p36 lines 7->7 size 7.80->5.80 | - Specialist bakeries and dessert cafés/- Coffee shops and b
@@ -376,12 +380,14 @@ FIT  p38 lines 1->1 size 8.00->6.75 | Dept. office
 FIT  p38 lines 6->6 size 7.80->5.55 | - A convergence of education and psychology, leading to a de
 FIT  p38 lines 3->3 size 7.80->6.05 | - Youth counselling: Personality Psychology, Psychological T
 FIT  p38 lines 1->1 size 7.80->6.05 | Career Coaching Instructor L2, Senior Cognitive Play Instruc
-FIT  p38 lines 3->3 size 7.80->5.80 | - Multicultural family support centres: program planning and
+FIT  p38 lines 3->3 size 7.80->5.55 | - Multicultural family support centres: program planning and
 FIT  p38 lines 1->2 size 7.80->5.55 | - Lifelong education: researchers and officers at national, 
 FIT  p38 lines 9->9 size 7.80->6.80 | - Lee○○, 2017, Samsung Heavy Industries, counsellor, mental 
 FIT  p39 lines 3->3 size 10.00->8.25 | “Educating psychologists who, from a scientific understandin
 FIT  p39 lines 1->2 size 7.80->6.80 | Contact/Info
 FIT  p39 lines 1->1 size 7.80->6.80 | Dept. office
+FIT  p39 lines 2->2 size 7.80->5.45 | Year 1: Intro to Psychology, Personality, Development, Art T
+FIT  p39 lines 1->1 size 7.80->5.45 | Statistics 2, Art Therapy Practice, Stress and Adaptation
 FIT  p39 lines 1->1 size 7.80->5.45 | Year 3: Psychotherapy, Testing, Clinical Psych., Practicum 1
 FIT  p39 lines 1->1 size 7.80->5.45 | Family Counseling, Positive Psychology, Contemporary Counsel
 FIT  p39 lines 1->1 size 7.80->5.45 | Year 4: Cognitive Therapy, Psychological Assessment and Prac
@@ -393,19 +399,20 @@ FIT  p40 lines 1->1 size 7.80->6.80 | Dept. office
 FIT  p40 lines 1->2 size 7.80->5.80 | Introduction to Police Science, Introduction to Law, Martial
 FIT  p40 lines 2->2 size 7.80->5.55 | - Required: Security Instructor, Korean History Proficiency 
 FIT  p40 lines 5->5 size 7.80->7.30 | Ku○○ (’17, Jeonnam PA), Lee○○ (’17, Gyeonggi South PA), Lee○
-FIT  p40 lines 2->2 size 7.80->5.80 | - Experience police work first-hand/- Learn real incident re
+FIT  p40 lines 2->2 size 7.80->5.30 | - Experience police work first-hand/- Learn real incident re
 FIT  p40 lines 6->6 size 7.80->6.05 | *Courses for the police and other civil service exams/  → th
-FIT  p40 lines 2->2 size 7.80->7.05 | - Master arrest and self-defence techniques/- Build the abil
+FIT  p40 lines 2->2 size 7.80->5.30 | - Master arrest and self-defence techniques/- Build the abil
 FIT  p40 lines 3->3 size 7.80->5.30 | - Mock interviews with a professor who served on police/  re
-FIT  p40 lines 2->2 size 7.80->7.30 | *Police officer/  → grow into an officer who keeps people sa
-FIT  p40 lines 4->4 size 7.80->6.30 | *Corrections, prosecution and court officials/  → public ser
+FIT  p40 lines 2->2 size 7.80->6.05 | *Police officer/  → grow into an officer who keeps people sa
+FIT  p40 lines 4->4 size 7.80->6.05 | *Corrections, prosecution and court officials/  → public ser
 FIT  p41 lines 1->1 size 15.00->13.75 | “Educating fire-service professionals
 FIT  p41 lines 1->2 size 7.80->6.80 | Contact/Info
 FIT  p41 lines 1->1 size 7.80->6.80 | Dept. office
 FIT  p41 lines 1->1 size 7.80->6.30 | The curriculum prepares you for national fire-safety certifi
+FIT  p41 lines 1->1 size 7.80->6.80 | - Introduction to Fire Science, Fire Administration, Fire Po
 FIT  p41 lines 1->1 size 7.80->6.80 | - Fire Mechanical Systems, Fire Electrical Systems, Hazardou
 FIT  p41 lines 3->3 size 7.80->5.55 |  - Years 2-3: Fire Equipment Industrial Engineer, Hazardous 
-FIT  p41 lines 2->2 size 7.80->5.80 |  - Fire-service English (TOEIC, G-TELP), Computerised Accoun
+FIT  p41 lines 2->2 size 7.80->5.55 |  - Fire-service English (TOEIC, G-TELP), Computerised Accoun
 FIT  p41 lines 3->3 size 7.80->5.80 | - Safety management at sites handling hazardous materials/- 
 FIT  p41 lines 3->3 size 7.80->7.30 | - Students who want a Korean national certificate/- Students
 FIT  p41 lines 1->1 size 7.64->6.39 | Fire-service fitness test practice
@@ -414,9 +421,9 @@ FIT  p42 lines 1->2 size 7.80->6.80 | Contact/Info
 FIT  p42 lines 1->2 size 7.80->6.30 | Dept. office
 FIT  p42 lines 2->2 size 7.80->6.30 | - Student circles in the field: the Chaekgalpi reading-educa
 FIT  p42 lines 2->2 size 7.80->5.55 | - Library visits: public libraries in Gwangju and Jeonnam/- 
-FIT  p42 lines 3->3 size 7.80->5.55 | Mun○○, Park○○, Hwang○○ (Jeonnam Office of Education, 2022); 
+FIT  p42 lines 3->3 size 7.80->5.30 | Mun○○, Park○○, Hwang○○ (Jeonnam Office of Education, 2022); 
 FIT  p42 lines 3->3 size 7.80->5.30 | Lee○○, Kang○○ (Jeonnam Office of Education, 2025); Lee○○ (So
-FIT  p42 lines 2->2 size 7.80->6.80 | Lee○○ (Jeonnam Science University Library, 2022); Jeong○○ (A
+FIT  p42 lines 2->2 size 7.80->5.30 | Lee○○ (Jeonnam Science University Library, 2022); Jeong○○ (A
 FIT  p42 lines 4->4 size 7.80->6.05 | - 2022: 20 students earned the Book Curator certificate/- 20
 FIT  p42 lines 5->7 size 7.80->7.30 | - Librarian civil servants; the National Library of Korea,/ 
 FIT  p43 lines 1->2 size 7.88->6.88 | Contact/Info
@@ -432,7 +439,7 @@ FIT  p43 lines 6->6 size 7.80->5.30 | # Maximising employment competitiveness/ -
 FIT  p44 lines 2->2 size 13.00->8.75 | “Educating accounting and tax professionals for/AI-ERP infor
 FIT  p44 lines 1->2 size 7.80->6.80 | Contact/Info
 FIT  p44 lines 1->1 size 7.80->6.80 | Dept. office
-FIT  p44 lines 3->4 size 7.80->6.05 | - Professional: Certified Public Accountant, Certified Tax A
+FIT  p44 lines 3->4 size 7.80->5.80 | - Professional: Certified Public Accountant, Certified Tax A
 FIT  p44 lines 1->1 size 7.80->7.05 | ERP Information Manager (accounting, HR, logistics, producti
 FIT  p44 lines 2->2 size 7.80->5.80 | - National technical: Computerised Accounting Operator/- Pri
 FIT  p44 lines 2->2 size 7.80->5.80 | - Textbook support for first-year students/- Support from th
@@ -442,6 +449,7 @@ FIT  p45 lines 1->2 size 7.88->6.88 | Contact/Info
 FIT  p45 lines 1->1 size 7.88->6.88 | Dept. office
 FIT  p45 lines 6->6 size 7.80->7.05 | ① Trade practice: the essentials of import and export, A to 
 FIT  p45 lines 1->1 size 7.80->5.80 | ⑧ Overseas market research: practical marketing and trade sk
+FIT  p45 lines 2->2 size 7.72->7.22 | - Retail: CJ Logistics, Coupang, BGF Retail, GS Retail, Hari
 FIT  p45 lines 2->2 size 7.72->7.22 | - Public bodies and associations: aT, Korea Power Exchange, 
 FIT  p45 lines 3->5 size 7.80->5.05 | - Pyo○○: Minister of Trade, Industry and Energy Award (2019)
 FIT  p45 lines 3->5 size 7.80->5.55 | - Oh○○: Minister of Trade, Industry and Energy Award (2023)/
@@ -458,7 +466,8 @@ FIT  p47 lines 1->2 size 7.80->6.80 | Head of Dept.
 FIT  p47 lines 1->1 size 7.80->7.05 | Dept. office
 FIT  p47 lines 1->2 size 7.80->6.30 | Contact/Info
 FIT  p47 lines 3->3 size 7.80->5.30 | [AI and application software] AI/SW developers at IT firms i
-FIT  p47 lines 3->3 size 7.80->7.55 | - Well-equipped, comfortable labs funded by national project
+FIT  p47 lines 3->3 size 7.80->6.30 | - A curriculum for software and data talent/- Courses centre
+FIT  p47 lines 3->3 size 7.80->6.30 | - Well-equipped, comfortable labs funded by national project
 FIT  p47 lines 4->4 size 7.80->6.30 | - Partners including AWS, NHN Cloud, URP, Daesang ICT, Witch
 FIT  p47 lines 3->3 size 7.80->7.05 | - 2025 Capstone Design Grand Prize [integrated monitoring of
 FIT  p48 lines 1->1 size 15.00->11.00 | “Educating future energy specialists
@@ -489,9 +498,12 @@ FIT  p52 lines 2->2 size 13.00->8.75 | “The first step to challenge and/achiev
 FIT  p52 lines 1->2 size 7.80->6.80 | Contact/Info
 FIT  p52 lines 1->1 size 7.80->6.80 | Dept. office
 FIT  p52 lines 1->1 size 7.80->6.30 | Educating global content talent who find the right major on 
+FIT  p52 lines 1->1 size 7.80->6.30 | Almost any department the student wishes
+FIT  p52 lines 1->1 size 7.80->6.30 | GU KOREAN, A Journey into K-Media, Basic Korean for Understa
 FIT  p52 lines 6->6 size 7.80->6.30 | - K-POP and contemporary Korean society: how popular culture
 FIT  p52 lines 2->2 size 7.80->6.30 | Discussion, presentation and writing classes, together with 
 FIT  p52 lines 2->2 size 7.80->6.30 | Support covers dormitory life, mentoring and career advice, 
-FIT  p52 lines 2->2 size 7.80->6.55 | After exploring several fields, students move on to the depa
+FIT  p52 lines 2->2 size 7.80->6.30 | After exploring several fields, students move on to the depa
+FIT  p52 lines 1->1 size 7.80->6.30 | Courses and activities are experience-based and matched to e
 FIT  p52 lines 1->1 size 6.84->5.84 | Korean culture experience
 FIT  p52 lines 1->1 size 7.80->7.55 | With entrepreneurs

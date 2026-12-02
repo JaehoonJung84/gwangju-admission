@@ -1,7 +1,0 @@
-OVERLAP p2 Bất động sản || Máy tính
-OVERLAP p2 Truyền thông || Xây dựng CT
-OVERLAP p2 thiên tai || Thị giác, Công nghiệp,
-OVERLAP p2 Ngành cà phê || Thời trang
-OVERLAP p2 Bất động sản || QT Khách sạn
-OVERLAP p2 thiên tai || Thị giác, Công
-OVERLAP p2 Hành chính || Quang TT,

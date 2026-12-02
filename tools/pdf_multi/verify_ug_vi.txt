@@ -4,4 +4,3 @@ OUT    p3 [[-23.8, 490.1, 72.3, 564.1]] SITY
 OUT    p3 [[-20.7, 552.9, 170.4, 604.9]] NALAFFAIRS
 OVERLAP p5 Ước mơ và tương lai, || và hình ảnh rạng rỡ của bạn!
 OVERLAP p13 Tại ĐH Gwangju || hãy vẽ ước mơ!
-OVERLAP p41 chiến || - Nhập môn PCCC, Hành chính PCCC, 

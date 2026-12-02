@@ -266,8 +266,9 @@ def layout_lines(c, tx, in_table, F, fixed=None):
             s = size
             while s >= size * floor - 0.001:
                 lines = wrap(tx, font, s, avail)
-                if (len(lines) == nseg and not wide(lines, s)
-                        and (not hard or fits_row(s, nseg))):
+                room = fits_row(s, nseg) if hard else (
+                    (nseg - 1) * s * 1.15 + s * 1.30 <= rowh * 1.25)
+                if len(lines) == nseg and not wide(lines, s) and room:
                     return s, lines, left, avail, w
                 s = round(s - 0.25, 2)
 
@@ -438,17 +439,56 @@ def run(tag, lang, out=None):
                 forced[id(c)] = (sz, row)
         # 같은 크기·글꼴의 짧은 이름표(학과 이름·사진 설명)는 쪽 안에서 크기를 하나로 —
         # 칸 너비에 따라 7.9pt·9.9pt 로 갈리면 같은 줄에 놓인 것끼리도 따로 논다.
-        bysz = {}
+        # ① 같은 단(왼끝이 같고 위아래로 이어지는 칸)은 한 크기로 — 한 덩이 안에서
+        #    줄마다 6pt·7.8pt 로 갈리는 것을 막는다(학과 쪽 '졸업 후 진로' 따위).
+        chain = []
         for c, tx in todo:
-            if tx == '' or id(c) in forced or c['size'] >= 14.0:
-                continue
-            if len(tx) > 80 or len(c['lines']) > 3:
+            if tx == '' or c['size'] >= 14.0:
                 continue
             L0, R0 = c.get('cell0', c['cell'])
             it = ((L0 > lay.PAGE_L + 0.5) or (R0 < lay.PAGE_R - 0.5)) and c.get('rowfound', True)
             if it:
                 continue
-            sz, ln = layout_lines(c, tx, it, F)[:2]
+            fc = forced.get(id(c))
+            sz = fc[0] if fc is not None else layout_lines(c, tx, it, F)[0]
+            chain.append((c, sz))
+        chain.sort(key=lambda t: (t[0]['font'], round(t[0]['size'], 2),
+                                  round(t[0]['bbox'][0], 1), t[0]['bbox'][1]))
+        grp = []
+        for it in chain + [None]:
+            if grp and it is not None:
+                a, b = grp[-1][0], it[0]
+                if (a['font'] == b['font'] and abs(a['size'] - b['size']) < 0.01
+                        and abs(a['bbox'][0] - b['bbox'][0]) < 1.5
+                        and -1.0 <= b['bbox'][1] - a['bbox'][3] <= max(14.0, 2.0 * b['size'])):
+                    grp.append(it)
+                    continue
+            if len(grp) >= 2:
+                sz0 = grp[0][0]['size']
+                m = min(x[1] for x in grp)
+                if sz0 - 0.01 > m >= sz0 * 0.62:
+                    for c, x in grp:
+                        if x > m + 0.01:
+                            o = forced.get(id(c))
+                            forced[id(c)] = (m, o[1] if o else None)
+            grp = [] if it is None else [it]
+        # ② 쪽 안의 짧은 이름표(학과 이름·사진 설명)도 크기를 하나로
+        bysz = {}
+        for c, tx in todo:
+            if tx == '' or c['size'] >= 14.0:
+                continue
+            fc = forced.get(id(c))
+            body = tx if fc is None or fc[1] is None else fc[1]
+            if not body or len(body) > 80 or len(c['lines']) > 3:
+                continue
+            L0, R0 = c.get('cell0', c['cell'])
+            it = ((L0 > lay.PAGE_L + 0.5) or (R0 < lay.PAGE_R - 0.5)) and c.get('rowfound', True)
+            if it:
+                continue
+            if fc is not None:
+                sz, ln = fc[0], [1]
+            else:
+                sz, ln = layout_lines(c, tx, it, F)[:2]
             if len(ln) > 3:
                 continue
             bysz.setdefault((round(c['size'], 2), c['font']), []).append((c, sz))
@@ -461,7 +501,8 @@ def run(tag, lang, out=None):
                 continue
             for c, s in lst:
                 if s > m + 0.01:
-                    forced[id(c)] = (m, None)
+                    old = forced.get(id(c))
+                    forced[id(c)] = (m, old[1] if old else None)
         for c, tx in todo:
             if tx == '':
                 continue

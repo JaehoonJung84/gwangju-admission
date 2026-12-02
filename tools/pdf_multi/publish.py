@@ -10,5 +10,9 @@ for (tag, lang), name in cfg.OUTNAME.items():
         print('SKIP', src)
         continue
     dst = os.path.join(cfg.OUTDIR, name)
-    shutil.copy2(src, dst)
+    try:
+        shutil.copy2(src, dst)
+    except PermissionError:
+        print('LOCKED    %s  (뷰어에서 열려 있어 못 덮었다)' % name)
+        continue
     print('%8.1f MB  %s' % (os.path.getsize(dst) / 1048576.0, name))
