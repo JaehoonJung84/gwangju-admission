@@ -40,10 +40,15 @@ def is_cjk(ch):
     return (0x2e80 <= o <= 0x9fff) or (0xf900 <= o <= 0xfaff) or (0xff00 <= o <= 0xffef)
 
 
+# 영문은 베트남어판과 같은 Noto Sans KR 을 쓴다(로마자가 다 들어 있다)
+FONTLANG = {'en': 'vi'}
+
+
 class Fonts(object):
     def __init__(self, lang):
         self.lang = lang
-        self.full = {w: os.path.join(HERE, 'fonts', 'Noto-%s-%d.ttf' % (lang, w))
+        fl = FONTLANG.get(lang, lang)
+        self.full = {w: os.path.join(HERE, 'fonts', 'Noto-%s-%d.ttf' % (fl, w))
                      for w in WEIGHTS}
         self.file = dict(self.full)
         self.font = {w: fitz.Font(fontfile=p) for w, p in self.full.items()}
@@ -189,11 +194,13 @@ def layout_lines(c, tx, in_table, F):
     # 글머리(•)가 그림으로 박혀 있는 목록은 줄 수가 늘면 글머리와 글줄이 어긋난다.
     # 번역문의 줄 수가 원본과 같으면 글자를 줄여서라도 그 줄 수를 지킨다.
     nseg = len(tx.split(chr(10)))
-    if nseg == n0 and n0 >= 2:
+    if nseg >= 2:
+        # 번역문에 줄나눔을 적어 두었으면 그 줄 수를 지킨다. 더 접히면 글머리(•)와
+        # 어긋나고, 표지 제목은 네 줄로 흘러 배지를 덮는다.
         s = size
-        while s >= size * 0.58 - 0.001:
+        while s >= size * 0.55 - 0.001:
             lines = wrap(tx, font, s, avail)
-            if len(lines) == n0 and not wide(lines, s):
+            if len(lines) == nseg and not wide(lines, s):
                 return s, lines, left, avail, w
             s = round(s - 0.25, 2)
 
@@ -310,7 +317,8 @@ def run(tag, lang, out=None):
                 if HAN.search(c['key']):
                     report.append('MISS p%d.%02d %s' % (pi + 1, ci, c['key'][:80]))
                 continue
-            if not tx:
+            if tx == '':                 # 빈 값은 '지우기' — 지우고 아무것도 안 찍는다
+                todo.append((c, ''))
                 continue
             tx = fix(tx)
             miss = sorted({ch for ch in tx if ch not in chr(10) + ' ' and not F.has(c['font'], ch)})
@@ -327,10 +335,19 @@ def run(tag, lang, out=None):
                                   graphics=fitz.PDF_REDACT_LINE_ART_NONE,
                                   text=fitz.PDF_REDACT_TEXT_REMOVE)
         for c, tx in todo:
+            if tx == '':
+                continue
             n, n0, size = draw_cell(page, c, tx, F)
             if n != n0 or abs(size - c['size']) > 0.01:
                 report.append('FIT  p%d lines %d->%d size %.2f->%.2f | %s'
                               % (pi + 1, n0, n, c['size'], size, tx[:60].replace('\n', '/')))
+    try:
+        post = importlib.import_module('post_' + tag)
+    except ImportError:
+        post = None
+    if post is not None:
+        post.apply(doc, lang)
+
     path = out or ('out_%s_%s.pdf' % (tag, lang))
     doc.save(path, garbage=4, deflate=True)
     io.open('report_%s_%s.txt' % (tag, lang), 'w', encoding='utf-8').write('\n'.join(report))

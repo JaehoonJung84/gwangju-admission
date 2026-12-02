@@ -495,3 +495,8 @@ import vi_ug2
 T.update(vi_ug2.T)
 import vi_ug3
 T.update(vi_ug3.T)
+
+# ── 2026-12-02 보정: 표시·연락처 삭제와 이름 로마자 (fix_ug.py)
+import fix_ug, kname
+T.update(fix_ug.table('vi'))
+T = {k: kname.fix(v) for k, v in T.items()}   # 값에 남은 한글 사람이름만 로마자로

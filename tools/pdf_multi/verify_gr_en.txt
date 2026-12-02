@@ -1,0 +1,6 @@
+OVERLAP p1 (University format) || Copy of passport and
+OVERLAP p1 two passport photos || Copies of the applicant’s
+OVERLAP p5 Payment: print the invoice from th || Students residing abroad submit th
+OVERLAP p5 Failure to pay within the payment  || First-choice room types are assign
+OVERLAP p5 Room assignments and detailed date || First-choice room types are assign
+OVERLAP p7 Special Admission for Internationa || Graduate

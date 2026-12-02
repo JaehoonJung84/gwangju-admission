@@ -1,30 +1,27 @@
 FIT  p3 lines 1->1 size 10.00->9.00 | CHALLENGE Đại học Gwangju
-FIT  p4 lines 1->2 size 8.00->6.25 | Người sáng lập 김인곤
-FIT  p4 lines 1->2 size 8.00->6.25 | Lễ nhậm chức Hiệu trưởng 김혁종
+FIT  p4 lines 1->2 size 8.00->6.25 | Người sáng lập Kim In-gon
+FIT  p4 lines 1->2 size 8.00->6.25 | Lễ nhậm chức Hiệu trưởng Kim Hyeok-jong
 FIT  p4 lines 1->2 size 9.00->9.00 | “Khai giảng Cao đẳng Kinh Thương Gwangju”
-FIT  p4 lines 1->1 size 9.00->7.75 | TS. 김혁종 nhậm chức Hiệu trưởng thứ 5
+FIT  p4 lines 1->1 size 9.00->6.25 | TS. Kim Hyeok-jong nhậm chức Hiệu trưởng thứ 5
 FIT  p4 lines 1->1 size 9.00->6.75 | Vươn lên thành đại học 4 năm!
 FIT  p4 lines 1->3 size 9.00->9.00 | “Vươn lên thành đại học danh tiếng lấy việc làm·khởi nghiệp 
 FIT  p4 lines 1->2 size 9.00->9.00 | “Nâng cấp thành Đại học Mở Gwangju”
 FIT  p4 lines 1->1 size 9.00->6.25 | Vươn lên thành đại học tổng hợp!
 FIT  p4 lines 1->2 size 9.00->9.00 | “Đại học Gwangju ra đời”
-FIT  p5 lines 1->2 size 8.00->6.25 | Lễ nhậm chức Hiệu trưởng 김동진
-FIT  p5 lines 1->2 size 8.00->6.25 | Lễ nhậm chức Chủ tịch HĐQT 송숙남
-FIT  p5 lines 1->1 size 9.00->7.75 | TS. 김동진 nhậm chức Hiệu trưởng thứ 10
+FIT  p5 lines 1->2 size 8.00->6.25 | Lễ nhậm chức Hiệu trưởng Kim Dong-jin
+FIT  p5 lines 1->2 size 8.00->6.25 | Lễ nhậm chức Chủ tịch HĐQT Song Suk-nam
+FIT  p5 lines 1->1 size 9.00->6.50 | TS. Kim Dong-jin nhậm chức Hiệu trưởng thứ 10
 FIT  p5 lines 1->2 size 9.00->9.00 | “Đào tạo nhân tài thay đổi thế giới bằng tinh thần khởi nghi
-FIT  p5 lines 1->2 size 9.00->9.00 | GS. 송숙남 nhậm chức Chủ tịch HĐQT thứ 5
+FIT  p5 lines 1->2 size 9.00->9.00 | GS. Song Suk-nam nhậm chức Chủ tịch HĐQT thứ 5
 FIT  p6 lines 2->2 size 17.00->16.75 | Khoa Y tế/- Phúc lợi
 FIT  p6 lines 2->2 size 17.00->14.50 | Khoa Công/nghiệp VH
-FIT  p6 lines 3->3 size 9.40->6.90 | Thiết kế Thị giác ♣/Thiết kế Nội thất/Thiết kế Thời trang - 
+FIT  p6 lines 3->3 size 9.40->6.90 | Thiết kế Thị giác/Thiết kế Nội thất/Thiết kế Thời trang - Tr
 FIT  p6 lines 1->2 size 9.40->9.40 | Ẩm thực - Bánh Khách sạn
 FIT  p6 lines 2->2 size 17.00->12.25 | Khoa KH/Nhân văn XH
 FIT  p6 lines 2->2 size 9.90->8.15 | Hành chính Cảnh sát/Hành chính PCCC
 FIT  p6 lines 1->2 size 9.90->9.90 | Thương mại - Phân phối
-FIT  p6 lines 4->6 size 7.92->6.92 | ★ Ngành được kiểm định giáo dục/★ Ngành có thể học chương tr
 FIT  p6 lines 1->1 size 6.00->5.75 | Tuyển sinh đặc biệt SV nước ngoài hệ đại học - HK1 năm học 2
 FIT  p7 lines 2->2 size 17.00->14.25 | Khoa/Kỹ thuật
-FIT  p7 lines 1->1 size 6.00->5.75 | Kênh KakaoTalk @광주대학교입학상담
-FIT  p7 lines 1->1 size 6.00->5.75 | Kênh KakaoTalk @광주대학교입학상담
 FIT  p8 lines 1->2 size 10.57->8.57 | Thành tích các dự án nhà nước
 FIT  p8 lines 1->1 size 11.00->9.50 | Dự án Việc làm Đại học PLUS
 FIT  p8 lines 1->1 size 11.00->7.75 | Dự án bồi dưỡng doanh nhân xã hội
@@ -168,7 +165,7 @@ FIT  p25 lines 4->4 size 7.80->6.55 | - Là trường đầu tiên ở Gwangju·
 FIT  p25 lines 5->5 size 7.80->6.05 | - Vận hành chương trình đào tạo Nhân viên công tác xã hội, C
 FIT  p25 lines 2->3 size 7.80->6.80 | Nhập môn phúc lợi xã hội, Phúc lợi người cao tuổi, Phúc lợi 
 FIT  p25 lines 5->6 size 7.80->6.55 | TT Phúc lợi XH Sangdong Mokpo, TT Duam, TT Gakhwa, Hội đồng 
-FIT  p25 lines 2->2 size 7.80->6.80 | - 서은지 nhận Giải Chủ tịch Quỹ Doanh nhân trẻ/   Hàn Quốc và G
+FIT  p25 lines 2->2 size 7.80->6.30 | - Seo Eun-ji nhận Giải Chủ tịch Quỹ Doanh nhân trẻ/   Hàn Qu
 FIT  p25 lines 1->1 size 7.80->6.05 | Tham quan TT Phúc lợi Bitgoeul Noin Health Town
 FIT  p26 lines 1->1 size 7.80->6.80 | Tuyển sinh
 FIT  p26 lines 1->1 size 7.80->6.80 | Chứng chỉ Dinh dưỡng, Vệ sinh, Kỹ sư An toàn thực phẩm, KS c
@@ -193,8 +190,8 @@ FIT  p29 lines 2->2 size 15.00->9.50 | “Đào tạo nhân tài toàn cầu có
 FIT  p29 lines 1->1 size 7.80->6.80 | Tuyển sinh
 FIT  p29 lines 2->2 size 7.80->6.55 | - Nhập môn Taekwondo, Động tác ứng dụng, Huấn luyện, Taekwon
 FIT  p29 lines 2->2 size 7.80->6.80 | - Chứng chỉ đẳng Taekwondo, Chứng chỉ sư phạm quốc tế, Trọng
-FIT  p29 lines 4->4 size 7.64->5.14 | - 조○○, TN 2024, Đội Taekwondo TP Chuncheon Gangwon/- 김○○, TN
-FIT  p29 lines 5->6 size 7.64->5.64 | - 김○○, TN 2026, Đội Taekwondo quận Gwangsan Gwangju/- 오○○, T
+FIT  p29 lines 4->4 size 7.64->4.89 | - Jo○○, TN 2024, Đội Taekwondo TP Chuncheon Gangwon/- Kim○○,
+FIT  p29 lines 5->6 size 7.64->5.64 | - Kim○○, TN 2026, Đội Taekwondo quận Gwangsan Gwangju/- Oh○○
 FIT  p29 lines 5->5 size 7.80->6.30 | - Ký kết·giao lưu với Trường Thể thao Dương Châu (Trung Quốc
 FIT  p29 lines 11->11 size 7.80->5.80 | 2025 Giải Taekwondo toàn quốc Cúp Bộ trưởng Bộ Bình đẳng giớ
 FIT  p30 lines 2->2 size 13.00->9.25 | “Đào tạo nhân lực sáng tạo toàn cầu dẫn dắt xu hướng/K-conte
@@ -214,8 +211,8 @@ FIT  p31 lines 1->1 size 7.80->6.80 | Tuyển sinh
 FIT  p31 lines 2->3 size 7.80->6.80 | Thiết kế không gian nội thất I~VI, Phương pháp luận thiết kế
 FIT  p31 lines 3->3 size 7.80->5.30 | Kỹ sư (công nghiệp) Kiến trúc nội thất, Chuyên viên màu sắc,
 FIT  p31 lines 5->5 size 7.64->5.89 | Trimble SketchUp Certification (chứng chỉ quốc tế), ATC/CAD 
-FIT  p31 lines 7->7 size 7.40->5.90 | 전○○, TN 2026, Dowo E&D, quản lý công trường/노○○, TN 2026, De
-FIT  p31 lines 7->7 size 7.40->6.15 | 임○○, TN 2025, AUBE Design, không gian thương mại/김○○, TN 202
+FIT  p31 lines 7->7 size 7.40->5.65 | Jeon○○, TN 2026, Dowo E&D, quản lý công trường/No○○, TN 2026
+FIT  p31 lines 7->7 size 7.40->5.90 | Im○○, TN 2025, AUBE Design, không gian thương mại/Kim○○, TN 
 FIT  p31 lines 1->2 size 7.80->7.80 | Giao lưu với ngành Thiết kế Môi trường, Học viện Mỹ thuật Hà
 FIT  p31 lines 8->8 size 7.80->5.05 | - Giải Đặc biệt Triển lãm Thiết kế Không gian lần 18 (Intern
 FIT  p31 lines 1->2 size 7.80->5.80 | Hình ảnh giới thiệu tiêu biểu của ngành
@@ -223,14 +220,14 @@ FIT  p32 lines 2->2 size 15.00->9.75 | “Đào tạo nhà sáng tạo thiết k
 FIT  p32 lines 1->1 size 7.80->6.80 | Tuyển sinh
 FIT  p32 lines 3->3 size 7.80->5.05 | Lý thuyết thiết kế, Thiết kế kỹ thuật thời trang, Rhino CAD,
 FIT  p32 lines 4->4 size 7.80->7.05 | - Thăm doanh nghiệp thời trang - trang sức toàn cầu và thực 
-FIT  p32 lines 7->7 size 7.80->5.55 | 양○○, 2025 (HCV - hạng 1 nghề chế tác đá quý, Hội thi tay ngh
+FIT  p32 lines 7->7 size 7.80->5.55 | Yang○○, 2025 (HCV - hạng 1 nghề chế tác đá quý, Hội thi tay 
 FIT  p33 lines 2->2 size 15.00->11.75 | “Đào tạo nhân lực làm đẹp toàn cầu dẫn đầu/sự hội tụ giữa cô
 FIT  p33 lines 1->1 size 7.80->6.80 | Tuyển sinh
 FIT  p33 lines 2->2 size 7.80->5.55 | Hóa trang đặc biệt điện ảnh Hàn, Nail art 3D và sáng tạo, Sá
 FIT  p33 lines 3->3 size 7.80->6.05 | Thợ làm đẹp (tổng hợp, da, trang điểm, nail),/Thợ cắt tóc, Q
 FIT  p33 lines 2->2 size 7.80->5.80 | Chứng chỉ làm đẹp tổng hợp, Giáo viên trung học bậc 2/(dành 
-FIT  p33 lines 5->5 size 7.40->5.65 | - 정○○, 박○○ (TN 2026): ID Hair (Seoul)/- 고○○ (TN 2026): ARTD 
-FIT  p33 lines 5->5 size 7.40->5.65 | - 배○○ (TN 2024): Spa Sobe/- 채○○ (TN 2024): khởi nghiệp The C
+FIT  p33 lines 5->5 size 7.40->5.40 | - Jeong○○, Park○○ (TN 2026): ID Hair (Seoul)/- Ko○○ (TN 2026
+FIT  p33 lines 5->5 size 7.40->5.40 | - Bae○○ (TN 2024): Spa Sobe/- Chae○○ (TN 2024): khởi nghiệp 
 FIT  p33 lines 1->1 size 7.80->6.30 | Chương trình dựa trên thực hành
 FIT  p33 lines 1->1 size 7.80->7.05 | Nhiều hoạt động tình nguyện
 FIT  p33 lines 1->1 size 7.80->5.80 | CLB nâng cao năng lực chuyên môn
@@ -278,7 +275,7 @@ FIT  p38 lines 2->3 size 7.80->6.05 | Chứng chỉ quốc gia bắt buộc: Tư
 FIT  p38 lines 1->2 size 7.80->6.55 | Huấn luyện hướng nghiệp cấp 2, Trò chơi nhận thức người cao 
 FIT  p38 lines 3->3 size 7.80->6.55 | - Lập kế hoạch và thực hiện giáo dục tại TT hỗ trợ gia đình 
 FIT  p38 lines 1->2 size 7.80->6.30 | - Cơ sở GDTX: nghiên cứu viên·công chức GDTX của nhà nước, c
-FIT  p38 lines 9->9 size 7.80->7.55 | - 이○○, TN 2017, Samsung Heavy Industries, tư vấn viên nhóm s
+FIT  p38 lines 9->9 size 7.80->7.55 | - Lee○○, TN 2017, Samsung Heavy Industries, tư vấn viên nhóm
 FIT  p39 lines 3->3 size 10.00->9.25 | “Trên nền tảng hiểu biết khoa học về tâm trí và hành vi/con 
 FIT  p39 lines 1->1 size 7.80->7.30 | Tuyển sinh
 FIT  p39 lines 2->2 size 7.80->5.05 | Năm 1: Nhập môn tâm lý học, Tâm lý nhân cách, Tâm lý phát tr
@@ -289,6 +286,7 @@ FIT  p40 lines 1->1 size 15.00->14.25 | “Thánh địa đào tạo cảnh sát
 FIT  p40 lines 1->1 size 7.80->7.30 | Tuyển sinh
 FIT  p40 lines 1->2 size 7.80->6.55 | Nhập môn cảnh sát học, Nhập môn luật, Võ thuật, Kỹ thuật bắt
 FIT  p40 lines 2->2 size 7.80->5.55 | - Chứng chỉ bắt buộc: Hướng dẫn viên bảo vệ, Kỳ thi Lịch sử 
+FIT  p40 lines 5->5 size 7.80->7.30 | Ku○○ (K17, CA Jeonnam), Lee○○ (K17, CA Nam Gyeonggi), Lee○○ 
 FIT  p40 lines 1->1 size 8.00->7.75 | Chọn ngành của chúng tôi thì sao?
 FIT  p40 lines 2->2 size 7.80->5.55 | - Trực tiếp trải nghiệm công việc cảnh sát qua thực tế/- Học
 FIT  p40 lines 6->6 size 7.80->7.30 | *Mở các môn thi công chức cảnh sát/  → Ôn thi thật kỹ lưỡng!
@@ -312,18 +310,18 @@ FIT  p42 lines 1->2 size 7.80->6.80 | Tuyển sinh
 FIT  p42 lines 1->1 size 7.80->7.55 | VP khoa
 FIT  p42 lines 2->2 size 7.80->7.55 | - Các CLB chuyên môn: CLB giáo dục đọc “Chaekgalpi”, CLB sác
 FIT  p42 lines 2->2 size 7.80->5.80 | - Tham quan thư viện: thư viện công cộng khu vực Gwangju, Je
-FIT  p42 lines 3->3 size 7.80->7.30 | 문○○, 박○○, 황○○ (Sở GD Jeonnam 2022), 정○○, 정○○, 이○○ (Sở GD Jeo
-FIT  p42 lines 3->3 size 7.80->7.30 | 이○○, 강○○ (Sở GD Jeonnam 2025), 이○○ (TV công cộng Sokcho), 홍○
-FIT  p42 lines 2->2 size 7.80->7.55 | 이○○ (TV ĐH KH Jeonnam 2022), 정○○ (TV ĐH Ansan 2021), 양○○ (TV
-FIT  p42 lines 4->4 size 7.80->6.80 | - 2022: 20 SV đạt chứng chỉ Book Curator/- 2022: Giải Nhất c
+FIT  p42 lines 3->3 size 7.80->6.05 | Mun○○, Park○○, Hwang○○ (Sở GD Jeonnam 2022), Jeong○○, Jeong○
+FIT  p42 lines 3->3 size 7.80->6.55 | Lee○○, Kang○○ (Sở GD Jeonnam 2025), Lee○○ (TV công cộng Sokc
+FIT  p42 lines 2->2 size 7.80->6.80 | Lee○○ (TV ĐH KH Jeonnam 2022), Jeong○○ (TV ĐH Ansan 2021), Y
+FIT  p42 lines 4->4 size 7.80->6.30 | - 2022: 20 SV đạt chứng chỉ Book Curator/- 2022: Giải Nhất c
 FIT  p42 lines 5->5 size 7.80->6.30 | - Công chức ngành thư viện; làm việc tại Thư viện Quốc gia,/
 FIT  p42 lines 1->1 size 7.80->7.30 | Ngày hội học thuật năm học 2025
 FIT  p43 lines 1->1 size 10.00->9.75 | “Đào tạo chuyên gia quản trị sáng tạo dẫn đầu thời đại CMCN 
 FIT  p43 lines 1->1 size 7.88->7.38 | Tuyển sinh
 FIT  p43 lines 2->2 size 7.80->5.80 | Quản trị dựa trên phân tích dữ liệu và AI, Nguyên lý marketi
 FIT  p43 lines 2->2 size 7.88->6.38 | Tư vấn quản trị, Quản lý thông tin ERP, Phân tích điều tra x
-FIT  p43 lines 7->7 size 7.72->5.47 | - 김○○, TN 2025, BHYT Quốc dân Hàn Quốc,/   hành chính công/-
-FIT  p43 lines 6->6 size 7.72->6.72 | - 최○○, TN 2026, Youston Academy,/   chuyên viên hoạch định s
+FIT  p43 lines 7->7 size 7.72->5.47 | - Kim○○, TN 2025, BHYT Quốc dân Hàn Quốc,/   hành chính công
+FIT  p43 lines 6->6 size 7.72->6.47 | - Choi○○, TN 2026, Youston Academy,/   chuyên viên hoạch địn
 FIT  p43 lines 3->4 size 7.80->6.80 | Nhiều giải thưởng cuộc thi (marketing·khởi/nghiệp·chiến lược
 FIT  p43 lines 2->3 size 7.80->6.55 | Tập đoàn lớn (Samsung, LG...), tổ chức tài chính,/doanh nghi
 FIT  p43 lines 5->5 size 7.80->4.80 | # Tăng cường hoạt động thế hệ MZ yêu thích/ - CLB khởi nghiệ
@@ -346,15 +344,15 @@ FIT  p45 lines 1->2 size 7.80->6.55 | ⑧ Nghiên cứu thị trường nước 
 FIT  p45 lines 3->3 size 7.80->5.55 | - Chứng chỉ quốc gia: Quản lý logistics, Quản lý phân phối, 
 FIT  p45 lines 2->2 size 7.72->4.97 | - Tập đoàn và công ty phân phối: CJ Logistics, Coupang, BGF 
 FIT  p45 lines 2->2 size 7.72->7.22 | - Cơ quan công và hiệp hội: aT, Sàn Giao dịch Điện lực HQ, K
-FIT  p45 lines 3->3 size 7.80->5.30 | - 표○○ Giải Bộ trưởng Bộ Thương mại - Công nghiệp (2019)/- 전○
-FIT  p45 lines 3->3 size 7.80->5.55 | - 오○○ Giải Bộ trưởng Bộ Thương mại - Công nghiệp (2023)/- 김○
+FIT  p45 lines 3->3 size 7.80->5.05 | - Pyo○○ Giải Bộ trưởng Bộ Thương mại - Công nghiệp (2019)/- 
+FIT  p45 lines 3->3 size 7.80->5.30 | - Oh○○ Giải Bộ trưởng Bộ Thương mại - Công nghiệp (2023)/- K
 FIT  p46 lines 1->1 size 13.00->9.25 | “Đào tạo kỹ sư xây dựng vững lý thuyết và thực hành
 FIT  p46 lines 1->2 size 13.00->11.25 | cùng việc học công nghệ kiến trúc tiên tiến”
 FIT  p46 lines 1->1 size 7.88->7.38 | Tuyển sinh
 FIT  p46 lines 1->1 size 7.80->7.30 | Kết cấu và thiết kế kiến trúc, Thi công và quản lý xây dựng,
 FIT  p46 lines 3->3 size 7.80->7.05 | - Kết cấu và thiết kế: Kết cấu kiến trúc, Thiết kế kết cấu t
 FIT  p46 lines 3->3 size 7.80->6.30 | - Công ty xây dựng: Namhae E&C, Gold Class, Jeil E&C, Taeyou
-FIT  p46 lines 1->2 size 7.80->5.80 | SV 김권희 và 김건휘 ngành Kỹ thuật Kiến trúc đoạt Giải Nhất
+FIT  p46 lines 1->2 size 7.80->5.80 | SV Kim Gwon-hui và Kim Geon-hwi ngành Kỹ thuật Kiến trúc đoạ
 FIT  p47 lines 2->2 size 13.00->8.75 | “Đào tạo lập trình viên thực hành và nhân lực hội tụ AI/dẫn 
 FIT  p47 lines 1->2 size 7.80->6.80 | Trưởng khoa
 FIT  p47 lines 1->1 size 7.80->6.80 | Tuyển sinh
