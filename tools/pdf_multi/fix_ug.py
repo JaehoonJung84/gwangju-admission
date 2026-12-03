@@ -13,6 +13,9 @@ KAKAO = {'카카오플러스친구 @광주대학교입학상담': ''}
 # ── ② 6쪽 표시 삭제
 MARKS_CN = {
     '보건행정학과★': '保健行政系',
+    '뷰티미용학과 사진영상미디어학과': '美容系@摄影影像媒体系',
+    '시각영상디자인학과 인테리어디자인학과 패션주얼리디자인학과':
+        '视觉影像设计系@室内设计系@时尚珠宝设计系',
     '뷰티미용학과★ 사진영상미디어학과 ♣': '美容系\n摄影影像媒体系',
     '시각영상디자인학과 ♣ 인테리어디자인학과 패션주얼리디자인학과':
         '视觉影像设计系\n室内设计系\n时尚珠宝设计系',
@@ -21,6 +24,9 @@ MARKS_CN = {
 }
 MARKS_VI = {
     '보건행정학과★': 'Quản trị Y tế',
+    '뷰티미용학과 사진영상미디어학과': 'Làm đẹp@Nhiếp ảnh - Truyền thông',
+    '시각영상디자인학과 인테리어디자인학과 패션주얼리디자인학과':
+        'Thiết kế Thị giác@Thiết kế Nội thất@Thiết kế Thời trang - Trang sức',
     '뷰티미용학과★ 사진영상미디어학과 ♣': 'Làm đẹp\nNhiếp ảnh - Truyền thông',
     '시각영상디자인학과 ♣ 인테리어디자인학과 패션주얼리디자인학과':
         'Thiết kế Thị giác\nThiết kế Nội thất\nThiết kế Thời trang - Trang sức',
@@ -94,18 +100,22 @@ def profs(lang):
 
 MARKS_EN = {
     '보건행정학과★': 'Health Administration',
+    '뷰티미용학과 사진영상미디어학과': 'Beauty Science@Photography & Media',
+    '시각영상디자인학과 인테리어디자인학과 패션주얼리디자인학과':
+        'Visual & Media Design@Interior Design@Fashion & Jewelry Design',
     '뷰티미용학과★ 사진영상미디어학과 ♣': 'Beauty Science@Photography & Media',
     '시각영상디자인학과 ♣ 인테리어디자인학과 패션주얼리디자인학과':
         'Visual & Media Design@Interior Design@Fashion & Jewelry Design',
     '문헌정보학과★': 'Library & Information Science',
     '★ 표시: 교육인증 학과 ★ 표시: 교직 이수 가능 학과 ♣ 문화예술교육사 취득 가능 학과 AI앙트십대학: 유학생, 제복공무원, 성인학습자 교육대학': '',
 }
+_N = chr(10)
 HEAD_EN = {
-    '김인곤 설립자': 'Founder Kim In-gon',
-    '김혁종 총장님 취임식': 'Inauguration of President Kim Hyeok-jong',
+    '김인곤 설립자': 'Founder' + _N + 'Kim In-gon',
+    '김혁종 총장님 취임식': 'Inauguration of President' + _N + 'Kim Hyeok-jong',
     '제5대 총장 김혁종 박사 취임': '5th President Kim Hyeok-jong',
-    '김동진 총장님 취임식': 'Inauguration of President Kim Dong-jin',
-    '송숙남 이사장님 취임식': 'Inauguration of Chair Song Suk-nam',
+    '김동진 총장님 취임식': 'Inauguration of President' + _N + 'Kim Dong-jin',
+    '송숙남 이사장님 취임식': 'Inauguration of' + _N + 'Chair Song Suk-nam',
     '제10대 총장 김동진 박사 취임': '10th President Kim Dong-jin',
     '제5대 이사장 송숙남 교수 취임': '5th Chair Song Suk-nam',
 }

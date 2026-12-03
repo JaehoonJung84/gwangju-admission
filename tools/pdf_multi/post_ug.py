@@ -167,8 +167,36 @@ def kakao(doc):
     return n
 
 
+# 23쪽 '캠퍼스 안내' — 사진 아래가 휑하게 비어 글이 위로만 쏠려 보인다.
+# 문의처 상자를 통째로 내려 남은 자리 한가운데에 앉힌다(크기는 그대로 — 늘이면
+# 글자까지 늘어난다). 띠 안에는 그 상자 말고 다른 것이 없다.
+# 위끝은 주소 줄의 내려긋는 획(g·p·y)보다 아래라야 한다 — 357.5 쯤에서 끝난다
+CONTACT_BAND = fitz.Rect(40.0, 359.5, 380.0, 456.0)
+CONTACT_DOWN = 47.0
+
+
+def campus(doc):
+    if len(doc) < 23:
+        return 0
+    p = doc[22]
+    if not p.get_drawings():
+        return 0
+    src = fitz.open()
+    src.insert_pdf(doc, from_page=22, to_page=22)
+    p.add_redact_annot(CONTACT_BAND, fill=None, cross_out=False)
+    p.apply_redactions(images=fitz.PDF_REDACT_IMAGE_NONE,
+                       graphics=fitz.PDF_REDACT_LINE_ART_REMOVE_IF_COVERED,
+                       text=fitz.PDF_REDACT_TEXT_REMOVE)
+    tgt = fitz.Rect(CONTACT_BAND.x0, CONTACT_BAND.y0 + CONTACT_DOWN,
+                    CONTACT_BAND.x1, CONTACT_BAND.y1 + CONTACT_DOWN)
+    p.show_pdf_page(tgt, src, 0, clip=CONTACT_BAND)
+    src.close()
+    return 1
+
+
 def apply(doc, lang):
     front(doc, lang)
     back(doc, lang)
     n = kakao(doc)
-    print('   post_ug: 표지 2쪽 + 카카오 아이콘 %d쪽' % n)
+    c = campus(doc)
+    print('   post_ug: 표지 2쪽 + 카카오 아이콘 %d쪽 + 캠퍼스 %d쪽' % (n, c))

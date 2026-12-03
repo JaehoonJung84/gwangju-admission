@@ -1,125 +1,172 @@
 FIT  p1 lines 3->4 size 7.84->6.84 | ○ Only holders of a registered nurse (RN) licence may apply;
-FIT  p1 lines 3->4 size 7.84->6.59 | ○ TOPIK Level 3 or higher (TOPIK IBT included), or an equiva
-FIT  p1 lines 2->3 size 8.00->7.00 | Korean Track/(Qualified Applicants)
+FIT  p1 lines 3->4 size 7.84->6.34 | ○ TOPIK Level 3 or higher (TOPIK IBT included), or an equiva
+FIT  p1 lines 2->3 size 8.00->8.00 | Korean Track/(Qualified Applicants)
 FIT  p1 lines 1->2 size 8.00->8.00 | Language Proficiency
 FIT  p1 lines 4->4 size 7.84->6.84 | ○ Applicants not meeting the Korean requirement may apply fo
-FIT  p1 lines 2->4 size 8.00->8.00 | Korean Track/(Bilingual Program)
-FIT  p1 lines 1->2 size 8.00->5.50 | Graduation Requirement
+FIT  p1 lines 2->3 size 8.00->8.00 | Korean Track/(Bilingual Program)
+FIT  p1 lines 1->2 size 8.00->5.00 | Graduation Requirement
 FIT  p1 lines 3->3 size 7.50->6.50 | ※ Only language test scores valid as of the application clos
 FIT  p1 lines 2->2 size 8.00->6.25 | ○ Application, study and research plan, self-introduction/○ 
 FIT  p1 lines 1->1 size 8.00->7.75 | ○ Passport valid for at least six months from the date of ad
+FIT  p1 lines 1->1 size 8.00->7.75 | ○ National ID card or certificate of citizenship
 FIT  p1 lines 3->3 size 8.00->5.75 | ○ China: copy of the household register (if two or more, a n
-FIT  p1 lines 1->2 size 8.00->8.00 | Family relationship docs
-FIT  p1 lines 1->1 size 8.00->7.00 | Alien Registration Card
+FIT  p1 lines 1->1 size 8.00->7.75 | ○ Only for applicants residing in Korea
 FIT  p1 lines 6->8 size 8.00->6.25 | ○ (Master’s applicants) University graduation (or expected g
 FIT  p1 lines 3->3 size 8.00->6.00 | ○ (Master’s applicants) University transcripts for all years
 FIT  p1 lines 1->2 size 8.00->8.00 | Previous university/transcript
+FIT  p1 lines 1->1 size 8.00->7.75 | ○ Only for applicable doctoral applicants (within three A4 p
 FIT  p1 lines 7->5 size 8.00->8.00 | ○ Applicants in Korea: Korean bank balance certificate of KR
 FIT  p1 lines 3->3 size 8.00->6.25 | ○ Employment: issued by the employer (self-employed: busines
 FIT  p1 lines 2->2 size 8.00->7.00 | ○ Korean Track (qualified applicants): one TOPIK score repor
 FIT  p1 lines 3->3 size 7.50->6.50 | ※ All documents must have been issued within the last three 
+FIT  p2 lines 1->1 size 8.00->7.75 | College
 FIT  p2 lines 1->2 size 8.00->8.00 | Tuition (KRW)
-FIT  p2 lines 1->1 size 8.00->7.25 | Business Admin.
-FIT  p2 lines 1->1 size 8.00->6.75 | Business Administration
+FIT  p2 lines 1->1 size 8.00->6.75 | Business Admin.
+FIT  p2 lines 1->1 size 8.00->6.50 | Business Administration
+FIT  p2 lines 1->1 size 8.00->6.75 | Accounting & Tax
+FIT  p2 lines 1->1 size 8.00->6.50 | Accounting, Tax
+FIT  p2 lines 1->1 size 8.00->6.75 | Logistics Mgmt.
+FIT  p2 lines 1->1 size 8.00->6.50 | Logistics
+FIT  p2 lines 1->1 size 8.00->6.75 | Hotel & Tourism
+FIT  p2 lines 1->1 size 8.00->6.50 | Hotel Tourism
+FIT  p2 lines 1->1 size 8.00->6.75 | Hotel Culinary Arts
+FIT  p2 lines 1->1 size 8.00->6.50 | Hotel Culinary
 FIT  p2 lines 1->1 size 8.00->6.00 | Hum.·Soc.
-FIT  p2 lines 1->1 size 8.00->7.25 | Early Childhood
-FIT  p2 lines 1->1 size 8.00->6.00 | Computer Engineering
-FIT  p2 lines 1->2 size 8.00->5.00 | Computer Engineering
-FIT  p2 lines 1->1 size 8.00->7.50 | Civil Engineering
-FIT  p2 lines 1->1 size 8.00->6.00 | Civil Engineering
-FIT  p2 lines 1->1 size 8.00->5.00 | Architectural Engineering
-FIT  p2 lines 1->2 size 8.00->5.00 | Architectural Engineering
+FIT  p2 lines 1->1 size 8.00->6.75 | Police Science
+FIT  p2 lines 1->1 size 8.00->6.50 | Police Science
+FIT  p2 lines 1->1 size 8.00->6.75 | Early Childhood
+FIT  p2 lines 1->1 size 8.00->6.50 | Early Childhood
+FIT  p2 lines 1->1 size 8.00->6.75 | Library & Info.
+FIT  p2 lines 1->1 size 8.00->6.50 | Library Info.
+FIT  p2 lines 1->1 size 8.00->6.75 | Urban & Real Estate
+FIT  p2 lines 1->1 size 8.00->6.50 | Urban, Realty
+FIT  p2 lines 1->1 size 8.00->6.75 | Computer Engineering
+FIT  p2 lines 1->1 size 8.00->6.50 | Computer Engineering
+FIT  p2 lines 1->1 size 8.00->6.75 | Info. & Comm. Eng.
+FIT  p2 lines 1->1 size 8.00->6.50 | Info. & Comm.
+FIT  p2 lines 1->1 size 8.00->6.75 | Civil Engineering
+FIT  p2 lines 1->1 size 8.00->6.50 | Civil Engineering
+FIT  p2 lines 1->1 size 8.00->6.75 | Architectural Engineering
+FIT  p2 lines 1->1 size 8.00->6.50 | Architectural Engineering
 FIT  p2 lines 1->1 size 8.00->6.00 | Engineering
-FIT  p2 lines 2->3 size 8.00->5.75 | Visual & Media, Industrial, Jewelry, Interior
+FIT  p2 lines 1->1 size 8.00->6.75 | Architecture
+FIT  p2 lines 1->1 size 8.00->6.50 | Architecture
+FIT  p2 lines 1->1 size 8.00->6.75 | Future Conv. Tech.
+FIT  p2 lines 1->1 size 8.00->6.75 | Disaster Safety Eng.
+FIT  p2 lines 1->1 size 8.00->6.50 | Disaster Safety
+FIT  p2 lines 2->3 size 8.00->5.50 | Visual & Media, Industrial, Jewelry, Interior
+FIT  p2 lines 1->1 size 8.00->6.75 | Design
+FIT  p2 lines 1->1 size 8.00->6.75 | Photography
+FIT  p2 lines 1->1 size 8.00->6.50 | Photography
 FIT  p2 lines 1->1 size 8.00->6.00 | Arts & P.E.
 FIT  p2 lines 2->2 size 8.00->7.00 | Hair Care, Skin Care, Makeup, Nail Art
-FIT  p2 lines 1->1 size 8.00->5.50 | Food Science & Nutrition
-FIT  p2 lines 1->1 size 8.00->7.00 | Food & Nutrition, Coffee
+FIT  p2 lines 1->1 size 8.00->6.75 | Beauty Science
+FIT  p2 lines 1->1 size 8.00->6.75 | Cultural Contents
+FIT  p2 lines 1->1 size 8.00->6.50 | Cultural Contents
+FIT  p2 lines 1->1 size 8.00->6.75 | Food Science & Nutrition
+FIT  p2 lines 1->1 size 8.00->6.50 | Food & Nutrition, Coffee
 FIT  p2 lines 1->2 size 8.00->8.00 | Nat. Science
+FIT  p2 lines 1->1 size 8.00->6.75 | Fashion Design
+FIT  p2 lines 1->1 size 8.00->6.50 | Fashion
+FIT  p2 lines 1->1 size 8.00->7.75 | Category
 FIT  p2 lines 1->2 size 8.00->8.00 | Tuition (KRW)
-FIT  p2 lines 1->1 size 8.00->7.50 | Business Admin.
 FIT  p2 lines 1->1 size 8.00->5.00 | Business Administration
 FIT  p2 lines 1->1 size 8.00->7.50 | Accounting, Tax
-FIT  p2 lines 1->1 size 8.00->7.50 | Hotel Tourism
-FIT  p2 lines 1->1 size 8.00->7.50 | Lifelong Education
-FIT  p2 lines 1->2 size 8.00->5.00 | Lifelong Education
-FIT  p2 lines 1->1 size 8.00->5.75 | Early Childhood
+FIT  p2 lines 1->1 size 8.00->6.50 | Lifelong Education
+FIT  p2 lines 1->1 size 8.00->7.50 | Early Childhood
 FIT  p2 lines 1->1 size 8.00->6.75 | Entrepreneurship
 FIT  p2 lines 1->2 size 8.00->6.00 | Single Dept.
 FIT  p2 lines 1->1 size 8.00->7.25 | Civil Engineering
 FIT  p2 lines 2->2 size 8.00->5.75 | Energy Conv.,/Mech.·Auto Conv.
-FIT  p2 lines 2->3 size 8.00->5.75 | Visual & Media, Industrial, Jewelry, Interior
+FIT  p2 lines 2->3 size 8.00->5.50 | Visual & Media, Industrial, Jewelry, Interior
 FIT  p2 lines 2->2 size 8.00->5.75 | Hair Care, Skin Care, Makeup, Nail Art
-FIT  p2 lines 1->2 size 8.00->5.00 | Police, Law,/Administration
-FIT  p2 lines 1->1 size 8.00->7.00 | Inter-disc.
-FIT  p2 lines 1->1 size 8.00->7.50 | Photonics & ICT Eng.
-FIT  p3 lines 1->2 size 7.80->6.05 | Youth Education & Counseling
-FIT  p3 lines 1->2 size 7.80->6.05 | Clinical & Counseling Psychology
-FIT  p3 lines 1->2 size 8.00->6.25 | Clinical Psychology, Counseling Psychology
+FIT  p2 lines 1->2 size 8.00->8.00 | Police, Law,/Administration
+FIT  p2 lines 1->1 size 8.00->7.75 | Inter-disc.
+FIT  p3 lines 1->1 size 7.80->6.80 | Lifelong Education
+FIT  p3 lines 1->1 size 8.00->6.25 | Lifelong Education
+FIT  p3 lines 1->2 size 7.80->5.55 | Youth Education & Counseling
+FIT  p3 lines 1->1 size 8.00->6.25 | Education
+FIT  p3 lines 1->2 size 7.80->5.55 | Clinical & Counseling Psychology
+FIT  p3 lines 1->2 size 8.00->5.50 | Clinical Psychology, Counseling Psychology
 FIT  p3 lines 2->1 size 7.80->6.30 | Hum.·Social
 FIT  p3 lines 1->2 size 7.80->7.80 | Health Care Management
 FIT  p3 lines 1->2 size 8.00->8.00 | Health Care Mgmt.,/Medical Management
-FIT  p3 lines 1->2 size 7.80->6.80 | Korean Language Education
-FIT  p3 lines 1->1 size 8.00->6.75 | Korean Language Education
-FIT  p3 lines 1->2 size 8.00->6.75 | Entrepreneurship, Franchising
-FIT  p3 lines 1->2 size 8.00->6.75 | Clinical Speech-Language Therapy
+FIT  p3 lines 1->2 size 7.80->6.05 | Korean Language Education
+FIT  p3 lines 1->1 size 8.00->6.25 | Korean Language Education
+FIT  p3 lines 1->1 size 7.80->6.80 | Entrepreneurship
+FIT  p3 lines 1->1 size 8.00->6.25 | Entrepreneurship, Franchising
+FIT  p3 lines 1->1 size 7.80->6.80 | Law
+FIT  p3 lines 1->1 size 8.00->6.25 | Law
+FIT  p3 lines 1->2 size 8.00->6.00 | Clinical Speech-Language Therapy
+FIT  p3 lines 1->1 size 7.80->6.80 | Speech Therapy
 FIT  p3 lines 2->2 size 7.80->6.30 | Nat./Science
+FIT  p3 lines 1->1 size 7.80->6.80 | Nursing
+FIT  p3 lines 1->1 size 8.00->6.25 | Nursing
 FIT  p3 lines 1->1 size 7.80->6.80 | Occupational Therapy
-FIT  p3 lines 1->2 size 7.80->6.80 | Arts & P.E.
-FIT  p3 lines 1->1 size 8.00->7.00 | Korean Track
+FIT  p3 lines 1->1 size 8.00->6.25 | Occupational Therapy
+FIT  p3 lines 1->1 size 7.80->6.80 | Sports Coaching
+FIT  p3 lines 1->2 size 7.80->6.05 | Arts & P.E.
+FIT  p3 lines 1->1 size 8.00->6.25 | Sports Ethics
+FIT  p3 lines 1->1 size 8.00->7.50 | Korean Track
 FIT  p3 lines 1->1 size 8.00->4.50 | Program
 FIT  p3 lines 1->2 size 7.80->6.30 | Tuition (KRW)
-FIT  p3 lines 2->1 size 8.00->6.75 | Bilingual
+FIT  p3 lines 2->1 size 8.00->7.50 | Bilingual
 FIT  p3 lines 1->2 size 7.80->7.80 | Social Welfare Policy,/Social Work Practice
-FIT  p3 lines 3->5 size 7.80->6.30 | Social Welfare Policy & Administration, Mental Health & Medi
-FIT  p3 lines 1->2 size 8.00->6.50 | Where to Apply
-FIT  p3 lines 1->2 size 8.00->6.50 | Type of Application
-FIT  p3 lines 1->2 size 8.00->6.50 | When to Apply
+FIT  p3 lines 3->5 size 7.80->6.05 | Social Welfare Policy & Administration, Mental Health & Medi
+FIT  p3 lines 1->1 size 8.00->5.75 | Category
+FIT  p3 lines 1->1 size 8.00->5.75 | Where to Apply
+FIT  p3 lines 1->2 size 8.00->5.75 | Type of Application
+FIT  p3 lines 1->1 size 8.00->5.75 | When to Apply
 FIT  p3 lines 2->3 size 8.00->8.00 | ○ Attend the OIA briefing on change of status/○ Prepare the 
-FIT  p3 lines 2->4 size 8.00->6.50 | ○ After tuition payment and verification of the originals, t
-FIT  p3 lines 1->1 size 8.00->7.50 | Procedure
+FIT  p3 lines 2->4 size 8.00->6.00 | ○ After tuition payment and verification of the originals, t
 FIT  p3 lines 2->2 size 8.00->6.00 | ○ Apply before the stay expires and the semester begins/○ Re
 FIT  p3 lines 1->2 size 8.00->8.00 | ○ Complete alien registration immediately after arrival
-FIT  p3 lines 1->2 size 8.00->7.00 | Important Notes
+FIT  p3 lines 1->2 size 8.00->8.00 | Important Notes
 FIT  p4 lines 1->2 size 7.50->6.50 | ※ Only the single internal scholarship most favourable to th
-FIT  p4 lines 1->1 size 8.00->7.75 | Scholarship
-FIT  p4 lines 1->2 size 8.00->7.00 | TOPIK Scholarship
+FIT  p4 lines 1->2 size 8.00->8.00 | TOPIK Scholarship
 FIT  p4 lines 1->1 size 7.50->6.50 | ※ For students admitted to the Bilingual Program, the schola
 FIT  p4 lines 1->2 size 8.00->5.75 | Hosim Special/Scholarship
-FIT  p4 lines 1->2 size 8.00->5.75 | Those who have contributed to the development of the Univers
+FIT  p4 lines 1->2 size 8.00->5.00 | Those who have contributed to the development of the Univers
 FIT  p4 lines 1->1 size 8.00->6.50 | As specified in the special recommendation
 FIT  p4 lines 1->2 size 8.00->8.00 | Hosim Scholarship
 FIT  p4 lines 1->2 size 8.00->8.00 | Holders of a bachelor’s or master’s degree from this Univers
-FIT  p4 lines 1->2 size 8.00->5.75 | Special Scholarship
+FIT  p4 lines 1->1 size 8.00->7.25 | Special Scholarship
 FIT  p4 lines 2->3 size 8.00->7.00 | Faculty and staff of the University and its foundation who a
 FIT  p4 lines 1->3 size 8.00->8.00 | Faculty & Staff/Welfare Scholarship
-FIT  p4 lines 1->2 size 8.00->5.50 | Graduate Alumni/Association Scholarship
+FIT  p4 lines 1->2 size 8.00->6.00 | Graduate Alumni/Association Scholarship
 FIT  p4 lines 1->2 size 8.00->6.75 | Other external/scholarships
 FIT  p4 lines 4->4 size 8.00->5.75 | Entering students may choose between the dormitory and off-c
 FIT  p4 lines 5->6 size 7.50->7.50 | ※ Double and triple rooms may be applied for only within the
 FIT  p5 lines 2->2 size 8.00->7.75 | Duration: Master’s 2 years (24 credits), Doctoral 2 years (3
-FIT  p5 lines 1->2 size 8.00->5.75 | Graduate School of Health, Counseling & Policy
+FIT  p5 lines 1->2 size 8.00->5.00 | Graduate School of Health, Counseling & Policy
 FIT  p5 lines 2->2 size 8.00->7.50 | Advising: register for courses after consulting the chair of
 FIT  p6 lines 26->36 size 8.00->7.00 | 1. Applicants may not apply to more than one program/2. All 
 FIT  p6 lines 2->3 size 7.50->6.25 | ※ Building locations and interior VR tour: https://www.gwang
 FIT  p7 lines 1->1 size 19.49->18.24 | 2027 Spring Semester, Gwangju University
 FIT  p7 lines 1->2 size 24.57->17.57 | Special Admission for International/Freshmen and Transfer St
 FIT  p7 lines 1->1 size 15.41->8.41 | Graduate
-FIT  p8 lines 1->2 size 7.84->5.09 | 2026. 11. 16.(Mon) 10:00 ~/12. 4.(Fri) 17:00
-FIT  p8 lines 1->2 size 7.84->5.09 | 2026. 12. 14.(Mon) 10:00 ~/12. 31.(Thu) 17:00
+FIT  p8 lines 1->1 size 7.84->6.84 | Application
+FIT  p8 lines 1->2 size 7.84->4.34 | 2026. 11. 16.(Mon) 10:00 ~/12. 4.(Fri) 17:00
+FIT  p8 lines 1->2 size 7.84->4.34 | 2026. 12. 14.(Mon) 10:00 ~/12. 31.(Thu) 17:00
+FIT  p8 lines 1->1 size 7.84->6.84 | Screening
+FIT  p8 lines 1->1 size 7.84->6.84 | Interview
+FIT  p8 lines 1->1 size 7.84->6.84 | Results
 FIT  p8 lines 1->1 size 7.84->6.84 | Tuition Payment
+FIT  p8 lines 1->1 size 7.84->6.84 | Admission Letter
 FIT  p8 lines 1->1 size 7.84->7.09 | Issued after tuition payment and verification of submitted d
+FIT  p8 lines 1->1 size 7.84->7.09 | 2027. Jan. ~ Feb.
 FIT  p8 lines 1->1 size 7.84->6.84 | Visa Application
 FIT  p8 lines 1->1 size 7.84->6.84 | Classes Begin
+FIT  p8 lines 1->1 size 7.84->7.09 | 2027. 3. 2.(Tue)
 FIT  p8 lines 1->1 size 7.80->7.55 | Tuition Payment
 FIT  p8 lines 1->1 size 7.80->6.80 | Visa Application
-FIT  p8 lines 1->2 size 7.80->6.55 | Arrival · Start of Semester
+FIT  p8 lines 1->2 size 7.80->5.80 | Arrival · Start of Semester
 FIT  p8 lines 2->2 size 8.00->6.25 | ○ Verification of eligibility, previous academic records, la
 FIT  p8 lines 1->1 size 8.00->7.75 | Screening
-FIT  p8 lines 1->2 size 8.00->5.50 | ○ Comprehensive assessment of aptitude for the major, langua
+FIT  p8 lines 1->2 size 8.00->4.75 | ○ Comprehensive assessment of aptitude for the major, langua
 FIT  p8 lines 2->2 size 8.00->6.25 | ○ Applicants who pass the document screening and score 70 or
 FIT  p8 lines 1->2 size 8.00->8.00 | Selection Criteria
-FIT  p8 lines 2->3 size 8.00->7.00 | ○ Holders of a bachelor’s degree from a university in Korea 
+FIT  p8 lines 2->3 size 8.00->6.75 | ○ Holders of a bachelor’s degree from a university in Korea 
 FIT  p8 lines 2->2 size 8.00->5.25 | ○ Holders of a master’s degree from a university in Korea or
 FIT  p8 lines 1->2 size 8.00->8.00 | ○ Applicants majoring in the same field who have completed a
 FIT  p8 lines 1->2 size 8.00->8.00 | ○ Applicants majoring in the same field who have completed a

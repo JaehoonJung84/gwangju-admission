@@ -477,6 +477,8 @@ import cn_ug3
 T.update(cn_ug3.T)
 import cn_ug4
 T.update(cn_ug4.T)
+import cn_ug5
+T.update(cn_ug5.T)
 
 # ── 2026-12-02 보정: 표시·연락처 삭제와 이름 로마자 (fix_ug.py)
 import fix_ug, kname

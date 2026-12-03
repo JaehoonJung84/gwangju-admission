@@ -11,6 +11,12 @@ from fontTools import merge
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 HAN = re.compile(r'[가-힣]')
+# 해외에서 거는 번호라 국가번호를 붙인다 — 062-670-2650 → +82-62-670-2650
+PHONE = re.compile(r'(?<![\d+\-–])0(\d{1,2})[-–](\d{3,4})[-–](\d{4})(?![\d\-–])')
+
+
+def intl(t):
+    return PHONE.sub(lambda m: '+82-%s-%s-%s' % m.groups(), t)
 
 # 원본 글꼴 → 대체 글꼴 굵기. 원본은 자소를 뺀 부분집합이라 다른 말을 찍을 수 없다.
 FONTMAP = {
@@ -141,27 +147,46 @@ def chunks(seg):
 def wrap(text, font, size, width):
     """'\\n' 을 지키며 width 안에서 접는다. 넘어간 줄은 글머리 폭만큼 내어쓴다."""
     out = []
+    hang = 0.0          # 바로 앞 글머리의 폭 — 적어 둔 줄나눔에도 내어쓰기를 잇는다
     for seg in text.split('\n'):
         seg = seg.rstrip()
         if not seg:
             out.append(('', 0.0))
+            hang = 0.0
             continue
         m = BULLET.match(seg)
-        ind = font.text_length(m.group(1), size) if m else 0.0
-        rows, cur = [], ''
-        for piece in chunks(seg):
-            if piece == ' ':
-                cur = cur + ' ' if cur else cur
-                continue
-            cand = cur + piece
-            lim = width if not rows else width - ind
-            if font.text_length(cand.rstrip(), size) <= lim or not cur.strip():
-                cur = cand
-            else:
-                rows.append(cur.rstrip())
-                cur = piece
-        rows.append(cur.rstrip())
-        out.extend((t, 0.0 if i == 0 else ind) for i, t in enumerate(rows))
+        if m:
+            ind = font.text_length(m.group(1), size)
+            base = 0.0
+            hang = ind
+        else:
+            # 글머리 없는 줄은 앞 항목이 이어지는 줄이다 — hwp 의 Shift+Tab(내어쓰기)
+            ind = base = hang
+
+        def fold(base, ind):
+            rows, cur = [], ''
+            for piece in chunks(seg):
+                if piece == ' ':
+                    cur = cur + ' ' if cur else cur
+                    continue
+                cand = cur + piece
+                lim = width - (base if not rows else ind)
+                if font.text_length(cand.rstrip(), size) <= lim or not cur.strip():
+                    cur = cand
+                else:
+                    rows.append(cur.rstrip())
+                    cur = piece
+            rows.append(cur.rstrip())
+            return rows
+
+        rows = fold(base, ind)
+        # 적어 둔 줄이 내어쓰기 때문에 한 줄 더 접히면 내어쓰기를 포기한다 —
+        # 글자 하나만 다음 줄로 넘어가는 꼴이 앞단 맞추기보다 더 보기 싫다.
+        if base > 0.0 and len(rows) > 1:
+            flat = fold(0.0, 0.0)
+            if len(flat) < len(rows):
+                rows, base, ind = flat, 0.0, 0.0
+        out.extend((t, base if i == 0 else ind) for i, t in enumerate(rows))
     return out
 
 
@@ -219,7 +244,9 @@ def layout_lines(c, tx, in_table, F, fixed=None):
     w = F.w(c['font'])
     font = F.font[w]
     n0 = len(c['lines'])
-    PAD = 3.0
+    # 좁은 표 열에서 3pt 씩 띄우면 쓸 수 있는 폭이 1/5 쯤 날아간다 — 원본 디자인도
+    # '인문사회' 를 1.7pt 여백으로 앉혀 놓았다. 열이 좁으면 여백을 줄인다.
+    PAD = 1.5 if (in_table and (R - L) < 60.0) else 3.0
     if c['align'] == 'C':
         avail = (R - L) - 2 * PAD
         left = None
@@ -291,9 +318,14 @@ def layout_lines(c, tx, in_table, F, fixed=None):
         if not wide(lines, s):
             if len(lines) <= n0:
                 return s, lines, left, avail, w
-            if s <= size * 0.88 + 0.001 and fits_row(s, len(lines)):
+            # 표 칸에서 줄이 늘면 1.5pt 쯤 여유가 있어야 한다 — 아슬아슬하게 넣으면
+            # 한자처럼 글자 상자가 큰 글꼴에서 윗 괘선을 물고 올라간다
+            room = fits_row(s, len(lines)) and (
+                not in_table
+                or (len(lines) - 1) * s * 1.15 + s * 1.30 <= rowh - 1.5)
+            if s <= size * 0.88 + 0.001 and room:
                 return s, lines, left, avail, w
-            if s == size and fits_row(s, len(lines)):
+            if s == size and room:
                 return s, lines, left, avail, w
         if s <= size * 0.58 + 0.001:
             break
@@ -372,13 +404,19 @@ def run(tag, lang, out=None):
     F = Fonts(lang)
     lay.set_margin(cfg.DOCS[tag]['margin'])
     tmp = tempfile.mkdtemp(prefix='pdfmulti')
-    used = {w: set() for w in WEIGHTS}
+    # 숫자·기호는 어느 굵기에서든 쓸 수 있게 미리 넣는다(전화번호를 +82- 꼴로 고쳐
+    # 넣으면 그 굵기에 '+' 나 '8' 이 없어 ⌧ 로 찍히는 일이 있었다)
+    used = {w: set('0123456789+-.,()·~:/ ') for w in WEIGHTS}
     pre = fitz.open(cfg.src(tag))
     for pi, page in enumerate(pre):
         for ci, c in enumerate(lay.cells_of(page)):
             tx = OVER.get((tag, pi + 1, ci), TRANS.get(c['key']))
+            if tx is None:
+                tx = intl(c['key'])
+                if tx == c['key']:
+                    continue
             if tx:
-                used[F.w(c['font'])] |= set(fix(tx))
+                used[F.w(c['font'])] |= set(fix(intl(tx)))
     pre.close()
     F.shrink(used, tmp)
 
@@ -390,9 +428,17 @@ def run(tag, lang, out=None):
         for ci, c in enumerate(cells):
             tx = OVER.get((tag, pi + 1, ci), TRANS.get(c['key']))
             if tx is None:
-                if HAN.search(c['key']):
+                # 대역이 없어도 전화번호는 국제전화 꼴로 바꿔 준다(학과실 번호 따위)
+                ph = intl(c['key'])
+                if ph != c['key']:
+                    tx = ph
+                elif HAN.search(c['key']):
                     report.append('MISS p%d.%02d %s' % (pi + 1, ci, c['key'][:80]))
-                continue
+                    continue
+                else:
+                    continue
+            elif tx:
+                tx = intl(tx)
             if tx == '':                 # 빈 값은 '지우기' — 지우고 아무것도 안 찍는다
                 todo.append((c, ''))
                 continue
@@ -472,6 +518,33 @@ def run(tag, lang, out=None):
                             o = forced.get(id(c))
                             forced[id(c)] = (m, o[1] if o else None)
             grp = [] if it is None else [it]
+        # ①-2 표의 한 열도 크기를 하나로 — '사회복지학부' 는 8pt 인데 바로 아래
+        #     '식품영양학과' 만 6.5pt 로 쪼그라들면 열이 들쭉날쭉해 보인다.
+        bycol = {}
+        for c, tx in todo:
+            if tx == '' or chr(10) in tx or c['size'] >= 14.0:
+                continue
+            L0, R0 = c.get('cell0', c['cell'])
+            it = ((L0 > lay.PAGE_L + 0.5) or (R0 < lay.PAGE_R - 0.5)) and c.get('rowfound', True)
+            if not it or len(c['lines']) != 1:
+                continue
+            sz, ln = layout_lines(c, tx, it, F)[:2]
+            if len(ln) != 1:
+                continue
+            key = (round(c['cell'][0], 1), round(c['cell'][1], 1),
+                   c['font'], round(c['size'], 2))
+            bycol.setdefault(key, []).append((c, sz))
+        for key, lst in bycol.items():
+            if len(lst) < 3:
+                continue
+            sz0 = lst[0][0]['size']
+            m = min(s for _c, s in lst)
+            if m >= sz0 - 0.01 or m < sz0 * 0.70:
+                continue
+            for c, s in lst:
+                if s > m + 0.01:
+                    o = forced.get(id(c))
+                    forced[id(c)] = (m, o[1] if o else None)
         # ② 쪽 안의 짧은 이름표(학과 이름·사진 설명)도 크기를 하나로
         bysz = {}
         for c, tx in todo:

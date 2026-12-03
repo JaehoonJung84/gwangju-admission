@@ -233,6 +233,31 @@ def cells_of(page):
                 c['align'] = 'L'
                 c['centered'] = False
                 break
+    # 표의 한 열은 맞춤이 같아야 한다 — 열 안의 글월이 모두 좌우 여백이 고른데도
+    # 길이가 같다는 이유로 몇 칸만 왼쪽 맞춤으로 떨어지면 그 열만 들쭉날쭉해진다.
+    # (17·18쪽 '학부(과)'·'계열' 열) 열 전체가 가운데에 놓여 있을 때만 통째로 올린다.
+    col = {}
+    for c in cells:
+        if not c['rowfound'] or len(c['lines']) != 1:
+            continue
+        L, R = c['cell']
+        if L <= PAGE_L + 0.5 and R >= PAGE_R - 0.5:
+            continue
+        col.setdefault((round(L, 1), round(R, 1)), []).append(c)
+    for (L, R), lst in col.items():
+        if len(lst) < 3 or all(c['align'] == 'C' for c in lst):
+            continue
+        tol = max(3.0, 0.06 * (R - L))
+        ok = True
+        for c in lst:
+            gl, gr = c['bbox'][0] - L, R - c['bbox'][2]
+            if gl < 2.0 or gr < 2.0 or abs(gl - gr) > tol:
+                ok = False
+                break
+        if ok:
+            for c in lst:
+                c['align'] = 'C'
+                c['centered'] = True
     cells.sort(key=lambda c: (round(c['bbox'][1], 1), c['bbox'][0]))
     flow(cells, hcuts)
     # 괘선이 없어 칸의 오른끝이 쪽 여백까지 열려 있으면, 옆 단 글월을 덮어쓴다.

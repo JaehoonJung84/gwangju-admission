@@ -1,3 +1,5 @@
 p5   over  30.5>29.3 sz25.00 n1->1 | Your dream,
 p5   over  30.5>29.3 sz25.00 n1->1 | your finest self!
+p8   over  20.5>17.3 sz8.66 n1->2 | Creative Convergence / Engineering Project
+p36  over  14.9>12.8 sz6.30 n1->2 | Korean, Western, Chinese and Japanese cuisine, baking and pastry, dess
 p49  over   9.5>8.5 sz7.80 n1->1 | Prof. Kang Gyeong-o

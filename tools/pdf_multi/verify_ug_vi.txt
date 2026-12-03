@@ -1,6 +1,6 @@
-OUT    p2 [[-2.1, 490.1, 423.5, 564.1]] GWANGJU UNIVERS
-OUT    p2 [[64.5, 552.9, 421.2, 604.9]] OFFICE OF INTERNATION
-OUT    p3 [[-23.8, 490.1, 72.3, 564.1]] SITY
-OUT    p3 [[-20.7, 552.9, 170.4, 604.9]] NALAFFAIRS
+OUT    p2 [[-2.1, 488.0, 423.5, 562.0]] GWANGJU UNIVERS
+OUT    p2 [[64.5, 551.4, 421.2, 603.4]] OFFICE OF INTERNATION
+OUT    p3 [[-23.8, 488.0, 72.3, 562.0]] SITY
+OUT    p3 [[-20.7, 551.4, 170.4, 603.4]] NALAFFAIRS
 OVERLAP p5 Ước mơ và tương lai, || và hình ảnh rạng rỡ của bạn!
 OVERLAP p13 Tại ĐH Gwangju || hãy vẽ ước mơ!

@@ -10,10 +10,15 @@ import importlib
 import en_ug_base, fix_ug, kname
 
 T = dict(en_ug_base.T)
-for _m in ('en_ug2', 'en_ug3', 'en_ug4', 'en_ug5', 'en_ug6'):
+for _m in ('en_ug2', 'en_ug3', 'en_ug4', 'en_ug5', 'en_ug6', 'en_ug7'):
     try:
         T.update(importlib.import_module(_m).T)
     except ImportError:
         pass
 T.update(fix_ug.table('en'))
 T = {k: kname.fix(v) for k, v in T.items()}
+# 광주은행의 영문 이름은 Kwangju Bank 다 (Gwangju 가 아니다)
+T = {k: v.replace('Gwangju Bank', 'Kwangju Bank') for k, v in T.items()}
+
+import en_ug7
+OVER = en_ug7.OVER
