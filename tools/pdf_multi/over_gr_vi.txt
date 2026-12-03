@@ -1,9 +1,4 @@
 p2   over  11.8>11.0 sz5.00 n1->2 | Tái thiết ĐT, / Bất động sản
 p2   over  11.8>11.0 sz5.00 n1->2 | Thông tin, / Truyền thông
-p2   over  11.8>11.0 sz5.00 n1->2 | Phòng chống / thiên tai
 p2   over  11.8>11.0 sz5.00 n1->2 | Dinh dưỡng TP, / Ngành cà phê
 p2   over  11.8>9.6 sz5.00 n1->2 | Tái thiết ĐT, / Bất động sản
-p2   over  11.8>11.0 sz5.00 n1->2 | Phòng chống / thiên tai
-p2   over  20.2>19.8 sz5.75 n2->3 | Thị giác, Công nghiệp, / Trang sức, Nội thất
-p2   over  11.8>11.0 sz5.00 n1->2 | Cảnh sát, Luật, / Hành chính
-p2   over  11.8>11.0 sz5.00 n1->2 | Quang TT, / Thông tin TT

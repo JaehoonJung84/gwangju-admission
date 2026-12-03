@@ -80,7 +80,7 @@ FIT  p2 lines 1->1 size 8.00->7.25 | Civil Engineering
 FIT  p2 lines 2->2 size 8.00->5.75 | Energy Conv.,/Mech.·Auto Conv.
 FIT  p2 lines 2->3 size 8.00->5.50 | Visual & Media, Industrial, Jewelry, Interior
 FIT  p2 lines 2->2 size 8.00->5.75 | Hair Care, Skin Care, Makeup, Nail Art
-FIT  p2 lines 1->2 size 8.00->8.00 | Police, Law,/Administration
+FIT  p2 lines 1->1 size 8.00->6.75 | Police, Law, Adm.
 FIT  p2 lines 1->1 size 8.00->7.75 | Inter-disc.
 FIT  p3 lines 1->1 size 7.80->6.80 | Lifelong Education
 FIT  p3 lines 1->1 size 8.00->6.25 | Lifelong Education

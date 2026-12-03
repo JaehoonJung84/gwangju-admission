@@ -26,73 +26,81 @@ FIT  p2 lines 1->2 size 8.00->8.00 | Hệ tiếng Anh
 FIT  p2 lines 1->2 size 8.00->8.00 | Chuyên ngành cấp bằng
 FIT  p2 lines 1->2 size 8.00->8.00 | Học phí (KRW)
 FIT  p2 lines 1->1 size 8.00->6.00 | Quản trị kinh doanh
+FIT  p2 lines 1->1 size 8.00->7.50 | Quản trị KD
 FIT  p2 lines 1->1 size 8.00->6.00 | Kế toán - Thuế
+FIT  p2 lines 1->1 size 8.00->7.50 | Kế toán, Thuế
 FIT  p2 lines 1->1 size 8.00->6.00 | Quản trị Logistics
+FIT  p2 lines 1->1 size 8.00->7.50 | Quản trị Logistics
 FIT  p2 lines 1->1 size 8.00->6.00 | Quản trị Khách sạn - Du lịch
+FIT  p2 lines 1->1 size 8.00->7.50 | QT Khách sạn
 FIT  p2 lines 1->1 size 8.00->6.00 | Ẩm thực Khách sạn
+FIT  p2 lines 1->1 size 8.00->7.50 | Ẩm thực Khách sạn
 FIT  p2 lines 1->2 size 8.00->6.50 | Nhân văn/Xã hội
 FIT  p2 lines 1->1 size 8.00->6.00 | Cảnh sát học
+FIT  p2 lines 1->1 size 8.00->7.50 | Cảnh sát
 FIT  p2 lines 1->1 size 8.00->6.00 | Giáo dục Mầm non
+FIT  p2 lines 1->1 size 8.00->7.50 | GD Mầm non
 FIT  p2 lines 1->1 size 8.00->6.00 | Thông tin - Thư viện
+FIT  p2 lines 1->1 size 8.00->7.50 | Thông tin - Thư viện
 FIT  p2 lines 1->1 size 8.00->6.00 | Tái thiết ĐT · BĐS
-FIT  p2 lines 1->2 size 8.00->8.00 | Tái thiết ĐT,/Bất động sản
+FIT  p2 lines 1->2 size 8.00->5.00 | Tái thiết ĐT,/Bất động sản
 FIT  p2 lines 1->1 size 8.00->6.00 | Kỹ thuật Máy tính
+FIT  p2 lines 1->1 size 8.00->7.50 | Máy tính
 FIT  p2 lines 1->1 size 8.00->6.00 | KT Thông tin - Truyền thông
-FIT  p2 lines 1->2 size 8.00->8.00 | Thông tin,/Truyền thông
+FIT  p2 lines 1->2 size 8.00->5.00 | Thông tin,/Truyền thông
 FIT  p2 lines 1->1 size 8.00->6.00 | Kỹ thuật Xây dựng công trình
+FIT  p2 lines 1->1 size 8.00->7.50 | Xây dựng CT
 FIT  p2 lines 1->1 size 8.00->6.00 | Kỹ thuật Kiến trúc
+FIT  p2 lines 1->1 size 8.00->7.50 | KT Kiến trúc
 FIT  p2 lines 1->1 size 8.00->6.50 | Kỹ thuật
 FIT  p2 lines 1->1 size 8.00->6.00 | Kiến trúc
+FIT  p2 lines 1->1 size 8.00->7.50 | Kiến trúc
 FIT  p2 lines 1->2 size 8.00->7.00 | Công nghệ hội tụ tương lai
 FIT  p2 lines 1->1 size 8.00->6.00 | KT Phòng chống thiên tai
-FIT  p2 lines 1->2 size 8.00->8.00 | Phòng chống/thiên tai
+FIT  p2 lines 1->1 size 8.00->7.50 | Phòng chống thiên tai
 FIT  p2 lines 2->2 size 8.00->6.25 | Thị giác, Công nghiệp,/Trang sức, Nội thất
 FIT  p2 lines 1->1 size 8.00->6.00 | Thiết kế
 FIT  p2 lines 1->1 size 8.00->6.00 | Nhiếp ảnh
+FIT  p2 lines 1->1 size 8.00->7.50 | Nhiếp ảnh
 FIT  p2 lines 1->2 size 8.00->6.50 | Nghệ thuật/Thể dục
 FIT  p2 lines 1->1 size 8.00->6.00 | Làm đẹp
 FIT  p2 lines 1->1 size 8.00->6.00 | Nội dung văn hóa
+FIT  p2 lines 1->1 size 8.00->7.50 | Nội dung văn hóa
 FIT  p2 lines 1->1 size 8.00->6.00 | Dinh dưỡng thực phẩm
-FIT  p2 lines 1->2 size 8.00->8.00 | Dinh dưỡng TP,/Ngành cà phê
+FIT  p2 lines 1->2 size 8.00->5.00 | Dinh dưỡng TP,/Ngành cà phê
 FIT  p2 lines 1->2 size 8.00->8.00 | Khoa học/tự nhiên
 FIT  p2 lines 1->1 size 8.00->6.00 | Thời trang
+FIT  p2 lines 1->1 size 8.00->7.50 | Thời trang
 FIT  p2 lines 1->2 size 8.00->8.00 | Học phí (KRW)
 FIT  p2 lines 1->1 size 8.00->6.25 | Quản trị kinh doanh
-FIT  p2 lines 1->1 size 8.00->7.00 | Quản trị KD
 FIT  p2 lines 1->1 size 8.00->6.25 | Kế toán - Thuế
-FIT  p2 lines 1->1 size 8.00->7.00 | Kế toán, Thuế
 FIT  p2 lines 1->1 size 8.00->6.25 | Quản trị Logistics
 FIT  p2 lines 1->1 size 8.00->7.00 | Quản trị Logistics
 FIT  p2 lines 1->1 size 8.00->6.25 | Tái thiết ĐT · BĐS
-FIT  p2 lines 1->2 size 8.00->8.00 | Tái thiết ĐT,/Bất động sản
+FIT  p2 lines 1->2 size 8.00->5.00 | Tái thiết ĐT,/Bất động sản
 FIT  p2 lines 1->1 size 8.00->6.25 | Quản trị Khách sạn - Du lịch
-FIT  p2 lines 1->1 size 8.00->7.00 | QT Khách sạn
 FIT  p2 lines 1->1 size 8.00->6.25 | Giáo dục thường xuyên
 FIT  p2 lines 1->1 size 8.00->7.00 | GD thường xuyên
 FIT  p2 lines 1->1 size 8.00->6.25 | Giáo dục Mầm non
-FIT  p2 lines 1->1 size 8.00->7.00 | GD Mầm non
 FIT  p2 lines 1->1 size 8.00->6.25 | Khởi nghiệp
-FIT  p2 lines 1->1 size 8.00->7.00 | Khởi nghiệp
 FIT  p2 lines 2->2 size 8.00->5.50 | GD ngôn ngữ-VH Hàn,/Nội dung GD văn hóa
 FIT  p2 lines 1->2 size 8.00->8.00 | Nội dung GD Ngôn ngữ - Văn hóa Hàn
 FIT  p2 lines 1->2 size 8.00->6.50 | Đơn ngành
 FIT  p2 lines 1->1 size 8.00->6.25 | Kỹ thuật Xây dựng công trình
-FIT  p2 lines 1->1 size 8.00->7.00 | Xây dựng CT
 FIT  p2 lines 2->2 size 8.00->5.50 | Hội tụ năng lượng,/Cơ khí ô tô
 FIT  p2 lines 1->1 size 8.00->6.25 | Công nghệ hội tụ tương lai
 FIT  p2 lines 1->1 size 8.00->6.25 | KT Phòng chống thiên tai
-FIT  p2 lines 1->2 size 8.00->8.00 | Phòng chống/thiên tai
+FIT  p2 lines 1->1 size 8.00->5.50 | Phòng chống thiên tai
 FIT  p2 lines 2->3 size 8.00->5.50 | Thị giác, Công nghiệp,/Trang sức, Nội thất
 FIT  p2 lines 1->1 size 8.00->6.25 | Thiết kế
 FIT  p2 lines 2->2 size 8.00->7.25 | Tóc, Da liễu,/Trang điểm, Nail
 FIT  p2 lines 1->1 size 8.00->6.25 | Làm đẹp
 FIT  p2 lines 1->1 size 8.00->6.25 | Ngành Điều dưỡng
-FIT  p2 lines 1->1 size 8.00->7.00 | Điều dưỡng
 FIT  p2 lines 1->1 size 8.00->6.25 | Cảnh sát · Tư pháp · HC
-FIT  p2 lines 1->2 size 8.00->8.00 | Cảnh sát, Luật,/Hành chính
+FIT  p2 lines 1->1 size 8.00->6.50 | Cảnh sát, Luật, HC
 FIT  p2 lines 1->2 size 8.00->8.00 | Liên ngành
 FIT  p2 lines 1->1 size 8.00->6.25 | KT Quang · Thông tin TT
-FIT  p2 lines 1->2 size 8.00->8.00 | Quang TT,/Thông tin TT
+FIT  p2 lines 1->1 size 8.00->5.50 | Quang · Thông tin TT
 FIT  p3 lines 1->2 size 8.00->8.00 | Chuyên ngành cấp bằng
 FIT  p3 lines 1->1 size 7.80->6.55 | Giáo dục thường xuyên
 FIT  p3 lines 1->2 size 7.80->5.55 | GD · Tư vấn thanh thiếu niên

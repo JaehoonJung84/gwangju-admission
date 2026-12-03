@@ -184,4 +184,7 @@ T.update({
  '단독과정': 'Single Dept.',
 })
 
+# 2026-12-03: 한 줄짜리 칸에 두 줄로 들어가 괘선을 넘던 것 (대학원 2쪽)
+T['경찰, 법, 행정'] = 'Police, Law, Adm.'
+
 T = {k: kname.fix(v) for k, v in T.items()}

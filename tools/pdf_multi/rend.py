@@ -333,10 +333,13 @@ def layout_lines(c, tx, in_table, F, fixed=None):
     good = [(s, l) for s, l in cand if not wide(l, s)]
     pool = good or cand
     nmin = min(len(l) for _, l in pool)
-    for s, lines in pool:
-        if len(lines) == nmin:
+    best = [(s, l) for s, l in pool if len(l) == nmin]
+    # 큰 것부터 담겨 있다 — 줄 높이에 들어가는 가장 큰 크기를 고르고,
+    # 그런 게 없으면 가장 작은 것(덜 넘치는 쪽)을 고른다.
+    for s, lines in best:
+        if fits_row(s, len(lines)):
             return s, lines, left, avail, w
-    return pool[-1][0], pool[-1][1], left, avail, w
+    return best[-1][0], best[-1][1], left, avail, w
 
 
 def draw_cell(page, c, tx, F, force=None):

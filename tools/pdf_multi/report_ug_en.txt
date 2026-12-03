@@ -41,18 +41,18 @@ FIT  p8 lines 1->1 size 20.00->16.75 | Gwangju University
 FIT  p8 lines 1->1 size 9.00->6.75 | Ministry of Employment and Labor
 FIT  p8 lines 1->1 size 11.00->9.75 | Gwangju Youth Job Station
 FIT  p8 lines 1->1 size 9.00->6.75 | Ministry of Education
-FIT  p8 lines 1->2 size 11.00->7.00 | University Innovation Support Project - Grade A
+FIT  p8 lines 1->1 size 11.00->8.25 | Univ. Innovation Support - Grade A
 FIT  p8 lines 1->1 size 18.00->10.70 | A university growing
 FIT  p8 lines 1->1 size 18.00->10.70 | with national support!
 FIT  p8 lines 1->1 size 9.00->6.75 | Ministry of Education
-FIT  p8 lines 1->2 size 11.00->7.00 | Regional Innovation System & Education (RISE)
+FIT  p8 lines 1->1 size 11.00->7.75 | Regional Innovation Support (RISE)
 FIT  p8 lines 1->1 size 9.00->6.75 | Ministry of Education
 FIT  p8 lines 1->1 size 11.00->7.75 | Institutionally accredited university
-FIT  p8 lines 1->2 size 11.00->6.75 | National Scholarship participating university
+FIT  p8 lines 1->1 size 11.00->7.75 | National Scholarship university
 FIT  p8 lines 1->1 size 9.00->6.75 | Ministry of Education
 FIT  p8 lines 1->1 size 11.00->7.75 | Advanced Industry Talent Bootcamp
 FIT  p8 lines 1->1 size 9.00->6.75 | Ministry of Trade, Industry and Energy
-FIT  p8 lines 1->2 size 10.66->8.66 | Creative Convergence/Engineering Project
+FIT  p8 lines 1->1 size 10.66->7.66 | Creative Convergence Eng. Project
 FIT  p8 lines 1->1 size 9.00->6.75 | Ministry of SMEs and Startups
 FIT  p8 lines 1->1 size 10.94->7.69 | Business Incubator Support Project
 FIT  p8 lines 1->1 size 9.00->6.75 | Ministry of SMEs and Startups

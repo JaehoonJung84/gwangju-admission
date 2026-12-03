@@ -82,6 +82,12 @@ T = {
  '2026 전남 기업 탐방 및 지역 사회공헌 플로깅 봉사활동':
    '2026 Jeonnam company visit' + NL + 'and plogging volunteer activity',
 
+ # ══ 8쪽 국가지원사업 — 두 줄로 흘러 가름줄을 물던 것을 한 줄로 줄인다
+ '대학혁신지원사업 A등급': 'Univ. Innovation Support - Grade A',
+ '지역혁신중심대학 지원사업': 'Regional Innovation Support (RISE)',
+ '국가장학금지원대학': 'National Scholarship university',
+ '창의융합형공학인재 양성사업': 'Creative Convergence Eng. Project',
+
  # ══ 학과 쪽 연락처 이름표
  '입학담당': 'Head of' + NL + 'Dept.',
 }
