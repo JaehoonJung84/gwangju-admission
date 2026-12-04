@@ -1,0 +1,61 @@
+FIT  p1 lines 1->1 size 29.99->26.99 | Admission Guide
+FIT  p1 lines 1->1 size 15.41->11.66 | Korean Language
+FIT  p2 lines 3->3 size 9.00->8.50 | The Korean Language Program of Gwangju University is taught 
+FIT  p3 lines 1->1 size 8.50->7.75 | Application period
+FIT  p3 lines 1->1 size 8.50->7.75 | Screening & interview
+FIT  p3 lines 1->1 size 8.50->7.75 | Announcement of Results
+FIT  p3 lines 1->1 size 8.50->7.50 | Individual notice
+FIT  p3 lines 1->1 size 8.50->7.75 | Tuition payment
+FIT  p3 lines 1->1 size 8.50->7.75 | Standard Admission Letter
+FIT  p3 lines 1->1 size 8.50->7.75 | Application period
+FIT  p3 lines 1->1 size 8.50->7.75 | Screening & interview
+FIT  p3 lines 1->1 size 8.50->7.50 | Individual notice
+FIT  p3 lines 1->1 size 8.50->7.75 | Announcement of Results
+FIT  p3 lines 1->1 size 8.50->7.75 | Tuition payment
+FIT  p3 lines 1->1 size 8.50->7.75 | Standard Admission Letter
+FIT  p3 lines 1->1 size 8.50->7.75 | Application period
+FIT  p3 lines 1->1 size 8.50->7.75 | Screening & interview
+FIT  p3 lines 1->1 size 8.50->7.50 | Individual notice
+FIT  p3 lines 1->1 size 8.50->7.75 | Announcement of Results
+FIT  p3 lines 1->1 size 8.50->7.75 | Tuition payment
+FIT  p3 lines 1->1 size 8.50->7.75 | Standard Admission Letter
+FIT  p3 lines 1->1 size 8.50->7.75 | Application period
+FIT  p3 lines 1->1 size 8.50->7.75 | Screening & interview
+FIT  p3 lines 1->1 size 8.50->7.75 | Announcement of Results
+FIT  p3 lines 1->1 size 8.50->7.50 | Individual notice
+FIT  p3 lines 1->1 size 8.50->7.75 | Tuition payment
+FIT  p3 lines 1->1 size 8.50->7.75 | Standard Admission Letter
+FIT  p3 lines 1->1 size 8.77->8.02 | Document Screening
+FIT  p3 lines 2->2 size 8.50->7.75 | ○ Check of eligibility, academic record and financial capabi
+FIT  p3 lines 1->2 size 8.50->8.50 | Document Screening
+FIT  p3 lines 2->2 size 8.50->8.25 | ○ Selection on the combined results of the document screenin
+FIT  p3 lines 1->2 size 8.50->8.50 | Selection Criteria
+FIT  p4 lines 1->1 size 8.50->8.25 | General
+FIT  p4 lines 1->1 size 8.50->8.25 | School
+FIT  p4 lines 1->1 size 8.50->8.25 | Status
+FIT  p4 lines 1->1 size 8.50->8.25 | Terms
+FIT  p4 lines 1->2 size 8.28->8.28 | Application form/(University format)
+FIT  p4 lines 1->2 size 8.28->8.28 | Copy of passport and/5 passport photos
+FIT  p4 lines 1->2 size 8.28->8.28 | Copies of the applicant’s/and parents’ ID cards
+FIT  p4 lines 1->2 size 8.28->8.28 | Copy of Alien/Registration Card
+FIT  p4 lines 1->2 size 8.28->8.28 | Graduation certificate and/transcript (last school)
+FIT  p4 lines 1->2 size 8.28->8.28 | Financial guarantee/documents
+FIT  p4 lines 1->2 size 8.28->8.28 | Parents’ employment and/income certificates
+FIT  p4 lines 2->1 size 8.28->8.28 | TOPIK score report
+FIT  p5 lines 2->2 size 8.50->6.75 | Kyrgyzstan · Kazakhstan ·/Uzbekistan · Ukraine · Thailand
+FIT  p5 lines 1->1 size 8.50->8.25 | Korean mission in the home country
+FIT  p5 lines 1->1 size 8.50->8.25 | Korean language training (D-4) visa
+FIT  p5 lines 2->3 size 8.50->8.50 | ○ Prepare the documents as advised/○ Apply at the immigratio
+FIT  p5 lines 1->1 size 9.00->8.75 | Procedure
+FIT  p5 lines 1->1 size 8.50->8.25 | ○ Alien registration within 90 days of entry
+FIT  p6 lines 1->1 size 9.00->8.75 | Double room
+FIT  p6 lines 1->2 size 9.00->9.00 | 1 meal/a day
+FIT  p6 lines 1->1 size 9.00->8.75 | Triple room
+FIT  p6 lines 1->2 size 9.00->9.00 | 2 meals/a day
+FIT  p6 lines 1->1 size 9.00->8.75 | Quad room
+FIT  p6 lines 1->2 size 9.00->9.00 | 3 meals/a day
+FIT  p6 lines 5->7 size 8.00->8.00 | ※ Double and triple rooms may be applied for only within the
+FIT  p7 lines 5->5 size 9.00->8.75 | What to bring: ID, bedding, toiletries, personal items/Prohi
+FIT  p7 lines 20->24 size 8.50->7.25 | ① All documents must be submitted as originals; those applyi
+FIT  p7 lines 3->3 size 8.50->7.50 | ⑯ Where the Korean text of this guide and a translation diff
+FIT  p8 lines 2->3 size 8.00->8.00 | ※ Building locations and interior VR tour: https://www.gwang
