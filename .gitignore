@@ -34,3 +34,6 @@ work-notes/
 tools/autosave-config.json
 tools/autosave.log
 tools/*.flag
+
+# 별도 프로젝트 (독립 git 저장소) — 유학생 현황 사이트 oiastats
+guoia/
