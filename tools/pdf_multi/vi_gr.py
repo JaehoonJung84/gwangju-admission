@@ -51,11 +51,11 @@ T = {
    '○ Xác minh tính xác thực của hồ sơ',
  '적격 / 부적격': 'Đạt /\nKhông đạt',
  '○ 전공 수학능력, 어학능력, 연구계획, 학업의지, 유학여건 등 종합 평가':
-   '○ Đánh giá tổng hợp năng lực học chuyên ngành, năng lực ngôn ngữ, kế hoạch nghiên cứu, ý chí học tập, điều kiện du học',
+   '○ Đánh giá tổng hợp chuyên môn, ngôn ngữ, kế hoạch nghiên cứu, ý chí học tập, điều kiện du học',
  '100점': '100 điểm',
  '○ 서류심사 적격자 중 면접심사 70점 이상 득점자를 고득점자 순으로 선발 ○ 동점자는 전적 대학(원) 성적 환산점수, 동일계 전공자 순으로 선발':
-   '○ Chọn trong số người đạt vòng hồ sơ và có điểm phỏng vấn từ 70 trở lên, theo thứ tự điểm cao\n'
-   '○ Nếu bằng điểm thì ưu tiên theo điểm quy đổi của trường cũ, rồi đến người học đúng ngành',
+   '○ Ứng viên đạt yêu cầu ở vòng xét hồ sơ và đạt từ 70 điểm trở lên trong vòng phỏng vấn sẽ được xét tuyển theo thứ tự điểm từ cao xuống thấp.\n'
+   '○ Trường hợp bằng điểm, ưu tiên ứng viên có điểm học tập quy đổi cao hơn và có chuyên ngành phù hợp với ngành đăng ký.',
  '선발기준': 'Tiêu chuẩn\ntuyển chọn',
  '※ 최소 수강인원에 미달하는 모집단위는 선발하지 않을 수 있음':
    '※ Ngành không đạt số lượng tối thiểu có thể không tuyển',
@@ -71,12 +71,12 @@ T = {
  '공통': 'Chung',
  '○ 국내·외 대학에서 학사학위를 취득한 자 (2027년 2월 학사학위 취득예정자 포함) ○ 기타 법령에 의하여 위와 동등 이상의 학력이 있다고 인정된 자':
    '○ Người đã có bằng cử nhân tại Hàn Quốc hoặc nước ngoài (gồm người dự kiến nhận bằng vào tháng 2/2027)\n'
-   '○ Người được công nhận có học lực tương đương trở lên theo quy định pháp luật khác',
+   '○ Người được pháp luật công nhận có trình độ học vấn tương đương hoặc cao hơn.',
  '석사': 'Thạc sĩ', '박사': 'Tiến sĩ',
  '신입학': 'Nhập học mới', '편입학': 'Chuyển tiếp',
  '○ 국내·외 대학에서 석사학위를 취득한 자 (2027년 2월 석사학위 취득예정자 포함) ○ 기타 법령에 의하여 위와 동등 이상의 학력이 있다고 인정된 자':
    '○ Người đã có bằng thạc sĩ tại Hàn Quốc hoặc nước ngoài (gồm người dự kiến nhận bằng vào tháng 2/2027)\n'
-   '○ Người được công nhận có học lực tương đương trở lên theo quy định pháp luật khác',
+   '○ Người được pháp luật công nhận có trình độ học vấn tương đương hoặc cao hơn.',
  '○ 동일계열 학과 전공자로서 국내·외 대학원에서 석사과정 2학기 이상 이수한 자':
    '○ Người học đúng nhóm ngành và đã hoàn thành từ 2 học kỳ trở lên chương trình thạc sĩ tại Hàn Quốc hoặc nước ngoài',
  '○ 동일계열 학과 전공자로서 국내·외 대학원에서 박사과정 2학기 이상 이수한 자':
@@ -100,7 +100,8 @@ T = {
  '※ 어학 성적은 원서접수 마감일 기준 유효한 것만 인정 ※ 출신학과에 관계없이 지원이 가능하나, 지원학과에서 정한 선수과목을 이수하여야 함 ※ 상세한 자격 요건은 본교 대학원 학칙 및 관련 규정에 따름':
    '※ Chỉ công nhận chứng chỉ ngôn ngữ còn hiệu lực tính đến hạn chót nhận hồ sơ\n'
    '※ Có thể dự tuyển bất kể ngành đã học, nhưng phải học các môn tiên quyết do ngành dự tuyển quy định\n'
-   '※ Điều kiện chi tiết theo học quy và quy định liên quan của Sau đại học',
+   '※ Điều kiện dự tuyển chi tiết được thực hiện theo quy chế đào tạo sau đại học và\n'
+   '   các quy định liên quan của Trường',
 
  # ── 04 제출서류
  '제출서류': 'Hồ sơ dự tuyển',
@@ -122,8 +123,9 @@ T = {
  '○ 국내 체류자에 한함': '○ Chỉ áp dụng với người đang cư trú tại Hàn Quốc',
  '외국인등록증 사본': 'Bản sao thẻ cư trú (ARC)',
  '○ (석사 지원) 대학 졸업(예정)증명서 ○ (박사 지원) 대학 졸업증명서 및 석사 학위(예정)증명서 ○ (편입학) 석사·박사과정 재학(수료·제적)증명서 추가 제출 ○ 중국: 학력인증보고서(CHSI 발급) 별도 제출 필수 ○ 중국 외 국가: 아포스티유 또는 재외공관 영사확인 원본 ○ 접수 시 사본 제출, 원본은 등록기간까지 제출 가능':
-   '○ (Thạc sĩ) Bằng (hoặc giấy chứng nhận dự kiến) tốt nghiệp đại học\n'
-   '○ (Tiến sĩ) Bằng tốt nghiệp đại học và bằng (hoặc giấy chứng nhận dự kiến) thạc sĩ\n'
+   '○ Thạc sĩ: Giấy chứng nhận tốt nghiệp (hoặc dự kiến tốt nghiệp) đại học.\n'
+   '○ Tiến sĩ: Giấy chứng nhận tốt nghiệp đại học và giấy chứng nhận tốt nghiệp\n'
+   '  (hoặc dự kiến tốt nghiệp) thạc sĩ.\n'
    '○ (Chuyển tiếp) Nộp thêm giấy xác nhận đang học (hoàn thành · thôi học) chương trình thạc sĩ · tiến sĩ\n'
    '○ Trung Quốc: bắt buộc nộp thêm báo cáo xác minh học lực (CHSI)\n'
    '○ Nước ngoài khác: bản gốc có Apostille hoặc chứng nhận lãnh sự\n'
@@ -139,7 +141,7 @@ T = {
  '○ 국내 체류자: 국내은행 잔고증명서 16,000,000원 이상 ○ 국외 체류자: 외국은행 6개월 이상 정기예금 잔고증명서 ○ 발급일로부터 30일 이내 발급분 ○ 지도예정교수 재정지원확인서로 대체 가능(본교 소정양식) - 지도예정교수가 작성하여 국제협력처로 직접 제출 - 지원액 16,000,000원 미만 시 차액 잔고증명서 추가 제출 ※ 입학전형 심사용 서류로, 비자 신청 시에는 별도 준비 필요':
    '○ Đang ở Hàn Quốc: giấy xác nhận số dư ngân hàng Hàn Quốc từ 16.000.000 KRW\n'
    '○ Đang ở nước ngoài: giấy xác nhận tiền gửi có kỳ hạn từ 6 tháng tại ngân hàng nước ngoài\n'
-   '○ Cấp trong vòng 30 ngày\n'
+   '○ Chỉ chấp nhận giấy tờ được cấp trong vòng 30 ngày kể từ ngày cấp.\n'
    '○ Có thể thay bằng giấy xác nhận hỗ trợ tài chính của giáo sư hướng dẫn dự kiến (mẫu của Nhà trường)\n'
    '   - Do giáo sư hướng dẫn dự kiến lập và nộp trực tiếp cho Phòng Hợp tác Quốc tế\n'
    '   - Nếu mức hỗ trợ dưới 16.000.000 KRW thì nộp thêm giấy xác nhận số dư phần chênh lệch\n'
@@ -163,7 +165,8 @@ T = {
  '모집단위': 'Ngành tuyển sinh',
  '1. 일반대학원 석사과정': '1. Sau đại học - Chương trình Thạc sĩ',
  '2. 일반대학원 박사과정': '2. Sau đại học - Chương trình Tiến sĩ',
- '3. 보건상담정책대학원 석사과정': '3. Sau ĐH Y tế - Tư vấn - Chính sách (Thạc sĩ)',
+ '3. 보건상담정책대학원 석사과정':
+     '3. Chương trình thạc sĩ - Cao học Chính sách và Tư vấn Y tế',
  '한국어트랙': 'Hệ tiếng Hàn',
  '영어트랙': 'Hệ tiếng Anh',
  '이중언어과정': 'Hệ song ngữ',
@@ -183,14 +186,14 @@ T = {
  '경영학과': 'Quản trị kinh doanh', '경영': 'Quản trị KD',
  '회계세무학과': 'Kế toán - Thuế', '회계, 세무': 'Kế toán, Thuế',
  '물류유통경영학과': 'Quản trị Logistics', '물류유통경영': 'Quản trị Logistics',
- '호텔관광경영학과': 'Quản trị Khách sạn - Du lịch', '호텔관광경영': 'QT Khách sạn',
+ '호텔관광경영학과': 'Quản trị Khách sạn - Du lịch', '호텔관광경영': 'Quản trị Khách sạn và Du lịch',
  '호텔외식조리학과': 'Ẩm thực Khách sạn', '호텔외식조리': 'Ẩm thực Khách sạn',
  '경찰학과': 'Cảnh sát học', '경찰': 'Cảnh sát',
  '유아교육학과': 'Giáo dục Mầm non', '유아교육': 'GD Mầm non',
  '문헌정보학과': 'Thông tin - Thư viện', '문헌정보': 'Thông tin - Thư viện',
  '도시재생·부동산학과': 'Tái thiết ĐT · BĐS',
  '도시재생, 부동산': 'Tái thiết ĐT,\nBất động sản',
- '컴퓨터공학과': 'Kỹ thuật Máy tính', '컴퓨터': 'Máy tính',
+ '컴퓨터공학과': 'Khoa học Máy tính', '컴퓨터': 'Khoa học Máy tính',
  '정보통신공학과': 'KT Thông tin - Truyền thông',
  '정보통신': 'Thông tin,\nTruyền thông',
  '토목공학과': 'Kỹ thuật Xây dựng công trình', '토목': 'Xây dựng CT',
@@ -198,7 +201,7 @@ T = {
  '건축학과': 'Kiến trúc', '건축': 'Kiến trúc',
  '미래융합기술공학과': 'Công nghệ hội tụ tương lai',
  '에너지융합, 기계자동차융합': 'Hội tụ năng lượng,\nCơ khí ô tô',
- '방재안전공학과': 'KT Phòng chống thiên tai',
+ '방재안전공학과': 'Kỹ thuật An toàn và\nPhòng chống Thiên tai',
  '방재안전공학': 'Phòng chống\nthiên tai',
  '디자인학과': 'Thiết kế',
  '시각영상, 산업, 주얼리, 인테리어': 'Thị giác, Công nghiệp,\nTrang sức, Nội thất',
@@ -220,12 +223,13 @@ T = {
  '광·정보통신공학과': 'KT Quang · Thông tin TT',
  '광통신, 정보통신': 'Quang TT,\nThông tin TT',
  '청소년교육·상담학과': 'GD · Tư vấn thanh thiếu niên', '교육학': 'Giáo dục học',
- '임상상담심리학과': 'Tâm lý lâm sàng',
+ '임상상담심리학과': 'Khoa Tâm lý học\nTham vấn Lâm sàng',
  '임상심리, 상담심리': 'Tâm lý lâm sàng,\nTâm lý tư vấn',
  '보건의료관리학과': 'Quản lý Y tế', '보건의료관리, 의료경영': 'Quản lý y tế,\nQuản trị y tế',
  '한국어교육과': 'Giáo dục tiếng Hàn', '한국어교육': 'GD tiếng Hàn',
  '법학과': 'Luật', '법학': 'Luật học',
- '임상언어치료학과': 'Trị liệu ngôn ngữ LS', '임상언어치료': 'Trị liệu ngôn ngữ',
+ '임상언어치료학과': 'Trị liệu ngôn ngữ lâm sàng',
+ '임상언어치료': 'Trị liệu ngôn ngữ lâm sàng',
  '작업치료학과': 'Hoạt động trị liệu', '작업치료': 'Hoạt động trị liệu',
  '스포츠지도학과': 'Huấn luyện thể thao', '스포츠윤리': 'Đạo đức thể thao',
  '※ 수업연한: 석사학위과정 2년(24학점), 박사학위과정 2년(36학점) ※ 수업방법: 학과별 주·야간 전일제 운영 ※ 등록금은 2026학년도 기준이며, 매 학년도 등록금 조정에 따라 변동 가능':
@@ -328,20 +332,20 @@ T = {
  '기숙사 선택': 'Chọn KTX', '입사 신청': 'Đăng ký ở', '기숙사비 납부': 'Nộp phí KTX',
  '호실 발표': 'Công bố phòng', '입사': 'Vào ở',
  '입사 신청: 기숙사 홈페이지 → 신·편입생 입사신청(생년월일 로그인) → 신청서 작성(결핵검사확인서 첨부)':
-   'Đăng ký ở: trang web KTX → Đăng ký cho SV mới · chuyển tiếp (đăng nhập bằng ngày sinh) → Điền đơn (kèm giấy xác nhận xét nghiệm lao)',
+   'Đăng ký ở: trang web KTX → SV mới · chuyển tiếp (đăng nhập bằng ngày sinh) → điền đơn kèm giấy xét nghiệm lao',
  '국외 체류 유학생은 국제협력처를 통하여 입사신청서를 작성·제출 1지망 인실 우선 배정, 미배정 시 잔여 객실에 한하여 2·3·4지망 순으로 배정 기숙사비 납부: 홈페이지에서 고지서 출력(우편 미발송) 후 광주은행 또는 가상계좌 입금 납부기간 내 미납 시 불합격 처리, 납부 후 인실 변경 불가 호실 발표 및 세부 일정은 기숙사 홈페이지 공지 및 합격자 개별 안내':
    'Du học sinh đang ở nước ngoài điền · nộp đơn qua Phòng Hợp tác Quốc tế\n'
-   'Ưu tiên xếp theo nguyện vọng 1; nếu chưa được xếp thì xếp theo nguyện vọng 2 · 3 · 4 trong số phòng còn trống\n'
-   'Nộp phí KTX: in phiếu thu từ trang web (không gửi bưu điện) rồi nộp qua Ngân hàng Gwangju hoặc tài khoản ảo\n'
+   'Ưu tiên xếp phòng theo nguyện vọng 1; nếu hết phòng sẽ xét tiếp nguyện vọng 2, 3, 4 theo số phòng còn trống\n'
+   'Nộp phí KTX: in phiếu thu từ trang web (không gửi bưu điện), nộp qua Ngân hàng Gwangju hoặc tài khoản ảo\n'
    'Không nộp trong thời hạn sẽ bị loại; sau khi nộp không được đổi loại phòng\n'
-   'Kết quả phòng và lịch chi tiết đăng trên trang web KTX và thông báo riêng cho người được chọn',
+   'Số phòng và lịch chi tiết đăng trên trang web KTX, đồng thời thông báo riêng cho từng người được nhận',
  '4. 생활 안내': '4. Hướng dẫn sinh hoạt',
  '준비물: 신분증, 침구류, 세면도구, 개인 생활용품 반입 금지: TV, 전열 취사도구, 인화성 물질, 애완동물, 도박성 오락기구, 과도 등 생활수칙: 건물 내 흡연(전자담배 포함) 엄금, 22시 이후 정숙, 01:00 ∼ 05:00 출입 전면 폐쇄 중도퇴사: 퇴사 3일 전까지 포털시스템에서 퇴사신청서 작성 후 사감 확인 환불: 관리비는 기숙사 규정에 따라 차등 정산, 식비는 잔여일수 중 5일을 제외한 일수 기준 환불':
    'Cần mang theo: giấy tờ tùy thân, chăn gối, đồ vệ sinh cá nhân, đồ dùng cá nhân\n'
    'Cấm mang vào: TV, dụng cụ nấu ăn bằng điện, vật dễ cháy, thú cưng, dụng cụ cờ bạc, dao gọt...\n'
-   'Nội quy: nghiêm cấm hút thuốc (kể cả thuốc lá điện tử) trong tòa nhà, giữ yên lặng sau 22 giờ, đóng cửa hoàn toàn từ 01:00~05:00\n'
-   'Rời KTX giữa chừng: điền đơn trên hệ thống cổng thông tin trước 3 ngày và được quản lý KTX xác nhận\n'
-   'Hoàn tiền: phí quản lý quyết toán theo quy định KTX; tiền ăn hoàn theo số ngày còn lại trừ đi 5 ngày',
+   'Nội quy: cấm hút thuốc (cả thuốc lá điện tử) trong tòa nhà, giữ yên lặng sau 22 giờ, đóng cửa 01:00~05:00\n'
+   'Rời KTX giữa chừng: điền đơn trên cổng thông tin trường trước 3 ngày, được quản lý KTX xác nhận\n'
+   'Hoàn tiền: phí quản lý quyết toán theo quy định KTX; tiền ăn hoàn theo số ngày còn lại trừ 5 ngày',
  '중도퇴사자는 해당 학기 및 계절학기 재입사 불가 공동생활 에티켓 준수 (생활관 홈페이지 참조) 객실 내 누전차단기 멀티콘센트 사용, 문어발식 콘센트 연결 금지 유학생 조리실 사용 후 정리정돈 및 위생·청결 유지':
    'Người rời KTX giữa chừng không được vào lại trong học kỳ đó và học kỳ hè/đông\n'
    'Tuân thủ phép ứng xử trong sinh hoạt tập thể (xem trang web KTX)\n'
@@ -432,4 +436,4 @@ T = {
 # 2026-12-03: 한 줄짜리 칸에 두 줄로 들어가 괘선을 넘던 것 (대학원 2쪽)
 T['경찰, 법, 행정'] = 'Cảnh sát, Luật, HC'
 T['광통신, 정보통신'] = 'Quang · Thông tin TT'
-T['방재안전공학'] = 'Phòng chống thiên tai'
+T['방재안전공학'] = 'Kỹ thuật An toàn và\nPhòng chống Thiên tai'

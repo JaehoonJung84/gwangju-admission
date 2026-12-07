@@ -219,8 +219,8 @@ def avail_of(c):
     if c['align'] == 'C':
         return (R - L) - 6.0
     if c['align'] == 'R':
-        return max(c['bbox'][2] - L - 3.0, 20.0)
-    return max(R - 3.0 - c['bbox'][0], 20.0)
+        return max(c['bbox'][2] - L - 3.0, min(20.0, R - L - 6.0))
+    return max(R - 3.0 - c['bbox'][0], min(20.0, R - L - 6.0))
 
 
 def balance(grp, texts, F):
@@ -255,7 +255,8 @@ def layout_lines(c, tx, in_table, F, fixed=None):
         left = c['bbox'][2]
     else:
         left = first['bbox'][0]
-        avail = max(R - PAD - left, 20.0)
+        # 20pt 바닥이 칸보다 넓으면 글월이 열 밖으로 삐져나간다(폭 22pt 짜리 '석사' 열)
+        avail = max(R - PAD - left, min(20.0, R - L - 2 * PAD))
     size = c['size']
     if fixed is not None:
         return fixed, wrap(tx, font, fixed, avail), left, avail, w
@@ -356,12 +357,19 @@ def draw_cell(page, c, tx, F, force=None):
     page.insert_font(fontname=fname, fontfile=F.file[w])
     font = F.font[w]
 
-    if n == n0 and abs(size - c['size']) < 0.001:
+    # 줄 수가 원본과 같으면 글자가 작아졌더라도 원래 줄 자리에 그대로 앉힌다 —
+    # 디자인의 글머리 점(•)은 그림이라 제자리에 박혀 있다. 줄 사이를 글자크기에
+    # 맞춰 좁히면 점과 글줄이 어긋나 마지막 점 하나가 허공에 뜬다.
+    if n == n0:
         ys = [l['origin'][1] for l in c['lines']]
     else:
         if n0 >= 2:
-            lead = (c['lines'][-1]['origin'][1] - c['lines'][0]['origin'][1]) / (n0 - 1)
-            lead *= size / c['size']
+            lead0 = (c['lines'][-1]['origin'][1] - c['lines'][0]['origin'][1]) / (n0 - 1)
+            lead = lead0 * size / c['size']
+            # 줄이 늘어난 본문 덩이는 원래 줄 사이를 지킨다 — 글자가 작아졌다고 줄
+            # 사이까지 좁히면 덩이가 위로 뭉쳐 상자 아래가 휑하게 빈다(유의사항 상자).
+            if not in_table and n > n0:
+                lead = max(lead, lead0)
         else:
             lead = size * 1.38
         if not in_table and n > 1:
@@ -501,13 +509,15 @@ def run(tag, lang, out=None):
             fc = forced.get(id(c))
             sz = fc[0] if fc is not None else layout_lines(c, tx, it, F)[0]
             chain.append((c, sz))
-        chain.sort(key=lambda t: (t[0]['font'], round(t[0]['size'], 2),
+        # 굵기는 따지지 않는다 — 글머리 목록의 첫 줄만 굵게 쓴 자리가 많은데,
+        # 굵은 줄만 따로 재면 그 줄 하나가 5pt 로 떨어져 덩이가 들쭉날쭉해진다.
+        chain.sort(key=lambda t: (round(t[0]['size'], 2),
                                   round(t[0]['bbox'][0], 1), t[0]['bbox'][1]))
         grp = []
         for it in chain + [None]:
             if grp and it is not None:
                 a, b = grp[-1][0], it[0]
-                if (a['font'] == b['font'] and abs(a['size'] - b['size']) < 0.01
+                if (abs(a['size'] - b['size']) < 0.01
                         and abs(a['bbox'][0] - b['bbox'][0]) < 1.5
                         and -1.0 <= b['bbox'][1] - a['bbox'][3] <= max(14.0, 2.0 * b['size'])):
                     grp.append(it)
@@ -521,33 +531,69 @@ def run(tag, lang, out=None):
                             o = forced.get(id(c))
                             forced[id(c)] = (m, o[1] if o else None)
             grp = [] if it is None else [it]
-        # ①-2 표의 한 열도 크기를 하나로 — '사회복지학부' 는 8pt 인데 바로 아래
-        #     '식품영양학과' 만 6.5pt 로 쪼그라들면 열이 들쭉날쭉해 보인다.
-        bycol = {}
+        # ①-2 표는 한 열(세로)·한 줄(가로)끼리 글자크기를 하나로 — '사회복지학부' 는
+        #     8pt 인데 바로 아래 '식품영양학과' 만 6.5pt 로 쪼그라들면 열이 들쭉날쭉하다.
+        #     여러 줄짜리 칸도 함께 센다(제출서류 '비고' 열처럼 줄 수가 저마다 다른 열).
+        #     가장 작은 칸에 맞추되 바닥(0.68배)보다 더 내려가지는 않는다 — 그 아래로
+        #     떨어지는 칸은 글월을 줄여야 할 칸이지 열 전체를 끌어내릴 칸이 아니다.
+        COLFLOOR = 0.68
+        tcells = []
         for c, tx in todo:
-            if tx == '' or chr(10) in tx or c['size'] >= 14.0:
+            if tx == '' or c['size'] >= 14.0:
                 continue
             L0, R0 = c.get('cell0', c['cell'])
-            it = ((L0 > lay.PAGE_L + 0.5) or (R0 < lay.PAGE_R - 0.5)) and c.get('rowfound', True)
-            if not it or len(c['lines']) != 1:
+            incol = (L0 > lay.PAGE_L + 0.5) or (R0 < lay.PAGE_R - 0.5)
+            if not incol:
                 continue
-            sz, ln = layout_lines(c, tx, it, F)[:2]
-            if len(ln) != 1:
-                continue
-            key = (round(c['cell'][0], 1), round(c['cell'][1], 1),
-                   c['font'], round(c['size'], 2))
-            bycol.setdefault(key, []).append((c, sz))
-        for key, lst in bycol.items():
-            if len(lst) < 3:
-                continue
-            sz0 = lst[0][0]['size']
-            m = min(s for _c, s in lst)
-            if m >= sz0 - 0.01 or m < sz0 * 0.70:
-                continue
+            # 세로로 길게 병합된 칸은 '줄' 을 못 잡지만(rowfound=False) 열은 분명하다 —
+            # 열 맞추기에는 넣고, 줄 맞추기에서만 뺀다.
+            tcells.append((c, tx, incol and c.get('rowfound', True)))
+
+        def nat(c, tx, it):
+            fc = forced.get(id(c))
+            return fc[0] if fc is not None else layout_lines(c, tx, it, F)[0]
+
+        def unify(lst):
+            if len(lst) < 2:
+                return
+            sz0 = min(c['size'] for c, _s in lst)
+            tgt = max(min(s for _c, s in lst), round(sz0 * COLFLOOR, 2))
+            if tgt >= sz0 - 0.01:
+                return
             for c, s in lst:
-                if s > m + 0.01:
+                if s > tgt + 0.01:
                     o = forced.get(id(c))
-                    forced[id(c)] = (m, o[1] if o else None)
+                    forced[id(c)] = (tgt, o[1] if o else None)
+
+        # 한 열은 '왼끝이 같은 칸' 으로 묶는다 — 아래 칸이 옆 열까지 합쳐져 있어도
+        # (전형 '선발기준' 줄처럼) 보기에는 같은 열이므로 크기를 맞춰야 한다.
+        # 디자인 자체가 7.8pt·8.0pt 로 섞여 있는 자리가 있다(전형절차 상자) —
+        # 0.5pt 단위로 뭉뚱그려 한 묶음으로 본다.
+        for keyf, need_row in (
+                (lambda c: (round(c['cell'][0] / 2.0),), False),                  # 한 열
+                (lambda c: (round(c['row'][0], 1), round(c['row'][1], 1)), True)):  # 한 줄
+            grp = {}
+            for c, tx, it in tcells:
+                if need_row and not it:
+                    continue
+                # 굵기는 키에 넣지 않는다 — 표의 머리글·첫 열만 굵게 쓴 자리가 많은데,
+                # 굵은 칸을 따로 재면 그 열만 9pt 로 남아 표가 두 크기로 갈린다.
+                grp.setdefault(keyf(c) + (round(c['size'] * 2) / 2,), [])                    .append((c, nat(c, tx, it)))
+            for lst in grp.values():
+                if need_row:
+                    unify(lst)
+                    continue
+                # 한 쪽에 표가 둘 있으면 왼끝이 같아도 다른 표다 — 위아래로 이어지는
+                # 덩이끼리만 묶는다(전형일정 표와 전형기준 표가 한 크기로 엮이던 것).
+                lst.sort(key=lambda t: t[0]['bbox'][1])
+                run = [lst[0]]
+                for cur in lst[1:]:
+                    prev = run[-1][0]
+                    if cur[0]['bbox'][1] - prev['bbox'][3] > max(30.0, 3.0 * prev['size']):
+                        unify(run)
+                        run = []
+                    run.append(cur)
+                unify(run)
         # ② 쪽 안의 짧은 이름표(학과 이름·사진 설명)도 크기를 하나로
         bysz = {}
         for c, tx in todo:
@@ -591,21 +637,4 @@ def run(tag, lang, out=None):
             else:
                 n, n0, size = draw_cell(page, c, tx, F)
             if n != n0 or abs(size - c['size']) > 0.01:
-                report.append('FIT  p%d lines %d->%d size %.2f->%.2f | %s'
-                              % (pi + 1, n0, n, c['size'], size, tx[:60].replace('\n', '/')))
-    try:
-        post = importlib.import_module('post_' + tag)
-    except ImportError:
-        post = None
-    if post is not None:
-        post.apply(doc, lang)
-
-    path = out or ('out_%s_%s.pdf' % (tag, lang))
-    doc.save(path, garbage=4, deflate=True)
-    io.open('report_%s_%s.txt' % (tag, lang), 'w', encoding='utf-8').write('\n'.join(report))
-    print('saved', path, 'issues', len(report),
-          'miss', sum(1 for r in report if r.startswith('MISS')))
-
-
-if __name__ == '__main__':
-    run(sys.argv[1], sys.argv[2])
+                report.appen

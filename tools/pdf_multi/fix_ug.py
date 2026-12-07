@@ -3,9 +3,11 @@
 
 ① 쪽마다 있는 카카오플러스친구 줄 삭제(빈 값 = 지우기)
 ② 6쪽 학과명 옆 ★·♣ 표시와 그 범례 상자 삭제
-③ 학과 쪽 교수 연락처 — 이름은 로마자, 전화번호는 뺀다(해외에서 교수에게 직접 전화할 일이 없음)
+③ 학과 쪽 교수 연락처 — 이름은 로마자, 전화번호는 교수가 낸 그대로 두되
+   국가번호를 붙인다(2026-12-07 사용자 지시: 010 이든 062 든 +82- 꼴로 살린다)
 ④ 설립자·총장·이사장 이름도 로마자 (한자 표기를 확인할 수 없어 지어내지 않는다)
 """
+import re
 
 # ── ① 카카오 줄 삭제 (아이콘은 post_ug.py 가 지운다)
 KAKAO = {'카카오플러스친구 @광주대학교입학상담': ''}
@@ -36,7 +38,8 @@ MARKS_VI = {
 
 # ── ③ 교수 연락처: (열쇠, 로마자 이름 묶음, 뒤에 남길 것)
 PROF = [
-    ('백재성 교수 | 062-670-2282 | baekis@gwangju.ac.kr', ['Baek Jae-seong'], ' | baekis@gwangju.ac.kr'),
+    # 전화번호를 살리면서부터 열쇠에 적힌 이메일도 그대로 따라온다 — 뒤에 또 붙이지 않는다
+    ('백재성 교수 | 062-670-2282 | baekis@gwangju.ac.kr', ['Baek Jae-seong'], ''),
     ('김소정 교수 | 010-4271-2189', ['Kim So-jeong'], ''),
     ('서동주 교수 | 010-9533-2473', ['Seo Dong-ju'], ''),
     ('박지성 교수 | 062-670-2325 / 최혁 교수ㅣ 062-670-2634', ['Park Ji-seong', 'Choi Hyeok'], ''),
@@ -90,11 +93,23 @@ HEAD_VI = {
 TITLE = {'cn': '%s 教授', 'vi': 'GS. %s', 'en': 'Prof. %s'}
 
 
+# 이름 자리 — 열쇠에 적힌 '백재성 교수' 를 'GS. Baek Jae-seong' 으로 갈아끼운다.
+# 뒤에 붙는 전화번호·이메일은 적힌 차례 그대로 둔다.
+_NAME = re.compile(r'[가-힣]{2,4}\s*교수님|[가-힣]{2,4}\s*교수|[가-힣]{2,4}')
+# 010 9483 5948 처럼 빈칸으로 띄어 적은 것도 함께 잡는다.
+_TEL = re.compile(r'(?<![\d+\-])0(\d{1,2})[-\s](\d{3,4})[-\s](\d{4})(?![\d\-])')
+
+
 def profs(lang):
     out = {}
     for key, names, tail in PROF:
-        body = ' / '.join(TITLE[lang] % n for n in names)
-        out[key] = body + tail
+        s = _TEL.sub(lambda m: '+82-%s-%s-%s' % m.groups(), key)
+        it = iter(names)
+        s = _NAME.sub(lambda m: TITLE[lang] % next(it), s)
+        s = s.replace('ㅣ', ' | ')            # 한글 'ㅣ' 로 적은 가름줄
+        s = re.sub(r'\s+l\s+', ' | ', s)          # 알파벳 l 로 적은 가름줄
+        s = re.sub(r'\s*\|\s*', ' | ', s)
+        out[key] = re.sub(r'\s{2,}', ' ', s).strip() + tail
     return out
 
 

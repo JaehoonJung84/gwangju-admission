@@ -1,0 +1,8 @@
+p13  rule x=239.9   box=[46.53, 125.66, 249.99, 160.46] sz29.0 | hãy vẽ ước mơ!
+p25  rule x=78.8    box=[46.81, 95.8, 285.31, 113.8] sz15.0 | Đào tạo chuyên gia phúc lợi giỏi,
+p31  rule x=308.2   box=[104.03, 108.7, 321.64, 120.4] sz9.8 | chuyên môn để tạo giá trị mới cho không gian
+p34  rule x=78.8    box=[59.73, 95.8, 280.6, 113.8] sz15.0 | “Cùng học cảm quan hình ảnh
+p38  rule x=323.2   box=[68.77, 97.04, 335.46, 110.24] sz11.0 | “Đào tạo chuyên gia giáo dục - tư vấn cho thời đại
+p40  rule x=301.8   box=[95.08, 96.55, 311.45, 113.65] sz14.2 | “Thánh địa đào tạo cảnh sát và
+p41  rule x=306.1   box=[69.15, 97.05, 321.16, 113.55] sz13.8 | “Đào tạo nhân lực PCCC theo nhu cầu
+p50  rule x=288.2   box=[78.42, 92.81, 316.45, 105.71] sz10.8 | “Đào tạo kỹ sư thực hành có năng lực thiết kế

@@ -228,6 +228,10 @@ def cells_of(page):
                 continue
             if abs(o['bbox'][0] - c['bbox'][0]) > 1.5:
                 continue
+            # 글월 길이가 똑같으면 왼끝이 같은 것은 당연하다 — 증거가 못 된다.
+            # ('석사'·'박사' 처럼 두 글자씩 가운데 놓인 열이 왼쪽으로 쏠렸다)
+            if c['align'] == 'C' and abs(o['bbox'][2] - c['bbox'][2]) <= 1.5:
+                continue
             dy = max(o['bbox'][1] - c['bbox'][3], c['bbox'][1] - o['bbox'][3])
             if dy < 4.0 * c['size']:
                 c['align'] = 'L'

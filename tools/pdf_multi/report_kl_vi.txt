@@ -1,73 +1,208 @@
 FIT  p1 lines 1->1 size 29.99->21.49 | Tuyển sinh tiếng Hàn
 FIT  p1 lines 1->1 size 15.41->13.41 | Khóa tiếng Hàn
 FIT  p2 lines 3->3 size 9.00->8.25 | Khóa đào tạo tiếng Hàn của Trường Đại học Gwangju do đội ngũ
+FIT  p2 lines 4->4 size 9.00->8.25 | 4 học kỳ/năm (Xuân · Hạ · Thu · Đông), mỗi học kỳ 10 tuần - 
 FIT  p2 lines 4->4 size 9.00->8.25 | Đội ngũ giảng viên tiếng Hàn giàu kinh nghiệm (có chứng chỉ 
+FIT  p2 lines 1->1 size 9.00->8.25 | Trung cấp · Cao cấp
+FIT  p2 lines 1->1 size 9.00->6.12 | Tiết
+FIT  p2 lines 1->1 size 9.00->6.12 | Giờ học
+FIT  p2 lines 1->1 size 9.00->6.12 | Thứ 2
+FIT  p2 lines 1->1 size 9.00->6.12 | Thứ 3
+FIT  p2 lines 1->1 size 9.00->6.12 | Thứ 4
+FIT  p2 lines 1->1 size 9.00->6.12 | Thứ 5
+FIT  p2 lines 1->1 size 9.00->6.12 | Thứ 6
 FIT  p2 lines 1->2 size 9.00->6.00 | Từ vựng/Ngữ pháp
+FIT  p2 lines 1->1 size 9.00->6.12 | Nghe
+FIT  p2 lines 1->1 size 9.00->6.12 | Nghe
 FIT  p2 lines 1->2 size 9.00->6.00 | Từ vựng/Ngữ pháp
+FIT  p2 lines 1->1 size 9.00->6.12 | Nghe
+FIT  p2 lines 1->1 size 9.00->6.12 | Tiết 1
+FIT  p2 lines 1->1 size 9.00->6.12 | Tiết 2
 FIT  p2 lines 1->2 size 9.00->6.00 | Từ vựng/Ngữ pháp
+FIT  p2 lines 1->1 size 9.00->6.12 | Nghe
+FIT  p2 lines 1->1 size 9.00->6.12 | Nghe
 FIT  p2 lines 1->2 size 9.00->6.00 | Từ vựng/Ngữ pháp
+FIT  p2 lines 1->1 size 9.00->6.12 | Nghe
+FIT  p2 lines 1->1 size 9.00->6.12 | Hội thoại
+FIT  p2 lines 1->1 size 9.00->6.12 | Đọc
+FIT  p2 lines 1->1 size 9.00->6.12 | Hội thoại
+FIT  p2 lines 1->1 size 9.00->6.12 | Viết
+FIT  p2 lines 1->1 size 9.00->6.12 | Đọc
+FIT  p2 lines 1->1 size 9.00->6.12 | Tiết 3
+FIT  p2 lines 1->1 size 9.00->6.12 | Hội thoại
+FIT  p2 lines 1->1 size 9.00->6.12 | Đọc
+FIT  p2 lines 1->1 size 9.00->6.12 | Tư vấn
+FIT  p2 lines 1->1 size 9.00->6.12 | Viết
+FIT  p2 lines 1->1 size 9.00->6.12 | Đọc
+FIT  p2 lines 1->1 size 9.00->6.12 | Tiết 4
+FIT  p2 lines 1->1 size 9.00->8.25 | Sơ cấp
+FIT  p2 lines 1->1 size 9.00->6.12 | Tiết
+FIT  p2 lines 1->1 size 9.00->6.12 | Giờ học
+FIT  p2 lines 1->1 size 9.00->6.12 | Thứ 2
+FIT  p2 lines 1->1 size 9.00->6.12 | Thứ 3
+FIT  p2 lines 1->1 size 9.00->6.12 | Thứ 4
+FIT  p2 lines 1->1 size 9.00->6.12 | Thứ 5
+FIT  p2 lines 1->1 size 9.00->6.12 | Thứ 6
 FIT  p2 lines 1->2 size 9.00->6.00 | Từ vựng/Ngữ pháp
+FIT  p2 lines 1->1 size 9.00->6.12 | Nghe
+FIT  p2 lines 1->1 size 9.00->6.12 | Nghe
 FIT  p2 lines 1->2 size 9.00->6.00 | Từ vựng/Ngữ pháp
+FIT  p2 lines 1->1 size 9.00->6.12 | Nghe
+FIT  p2 lines 1->1 size 9.00->6.12 | Tiết 1
 FIT  p2 lines 1->2 size 9.00->6.00 | Từ vựng/Ngữ pháp
+FIT  p2 lines 1->1 size 9.00->6.12 | Nghe
+FIT  p2 lines 1->1 size 9.00->6.12 | Nghe
 FIT  p2 lines 1->2 size 9.00->6.00 | Từ vựng/Ngữ pháp
+FIT  p2 lines 1->1 size 9.00->6.12 | Nghe
+FIT  p2 lines 1->1 size 9.00->6.12 | Tiết 2
+FIT  p2 lines 1->1 size 9.00->6.12 | Tiết 3
+FIT  p2 lines 1->1 size 9.00->6.12 | Hội thoại
+FIT  p2 lines 1->1 size 9.00->6.12 | Đọc
+FIT  p2 lines 1->1 size 9.00->6.12 | Hội thoại
+FIT  p2 lines 1->1 size 9.00->6.12 | Viết
+FIT  p2 lines 1->1 size 9.00->6.12 | Đọc
+FIT  p2 lines 1->1 size 9.00->6.12 | Hội thoại
+FIT  p2 lines 1->1 size 9.00->6.12 | Đọc
+FIT  p2 lines 1->1 size 9.00->6.12 | Tư vấn
+FIT  p2 lines 1->1 size 9.00->6.12 | Viết
+FIT  p2 lines 1->1 size 9.00->6.12 | Đọc
+FIT  p2 lines 1->1 size 9.00->6.12 | Tiết 4
+FIT  p2 lines 1->1 size 9.00->8.25 | 02/3/2027 (T3) ~ 11/5/2027 (T3)
+FIT  p2 lines 1->1 size 9.00->8.25 | 10 tuần (200 tiết)
+FIT  p2 lines 1->1 size 9.00->8.25 | Học kỳ Xuân
+FIT  p2 lines 1->1 size 9.00->8.25 | 25/5/2027 (T3) ~ 03/8/2027 (T3)
+FIT  p2 lines 1->1 size 9.00->8.25 | 10 tuần (200 tiết)
+FIT  p2 lines 1->1 size 9.00->8.25 | Học kỳ Hạ
+FIT  p2 lines 1->1 size 9.00->8.25 | Học kỳ Thu
+FIT  p2 lines 1->1 size 9.00->8.25 | 01/9/2027 (T4) ~ 12/11/2027 (T6)
+FIT  p2 lines 1->1 size 9.00->8.25 | 10 tuần (200 tiết)
+FIT  p2 lines 1->1 size 9.00->8.25 | 22/11/2027 (T2) ~ 01/02/2028 (T3)
+FIT  p2 lines 1->1 size 9.00->8.25 | 10 tuần (200 tiết)
+FIT  p2 lines 1->1 size 9.00->8.25 | Học kỳ Đông
 FIT  p3 lines 1->2 size 8.50->8.50 | Học kỳ Xuân
+FIT  p3 lines 1->1 size 8.50->7.75 | Công bố kết quả
+FIT  p3 lines 1->1 size 8.50->7.75 | 28/12/2026 (T2)
 FIT  p3 lines 1->1 size 8.50->7.75 | Thông báo riêng
+FIT  p3 lines 1->1 size 8.50->7.75 | 22/3/2027 (T2)
 FIT  p3 lines 1->1 size 8.50->7.75 | Thông báo riêng
+FIT  p3 lines 1->1 size 8.50->7.75 | Công bố kết quả
+FIT  p3 lines 1->1 size 8.50->7.75 | 28/6/2027 (T2)
 FIT  p3 lines 1->1 size 8.50->7.75 | Thông báo riêng
 FIT  p3 lines 1->2 size 8.50->8.50 | Học kỳ Thu
+FIT  p3 lines 1->1 size 8.50->7.75 | Công bố kết quả
 FIT  p3 lines 1->2 size 8.50->8.50 | Học kỳ Đông
+FIT  p3 lines 1->1 size 8.50->7.75 | Công bố kết quả
+FIT  p3 lines 1->1 size 8.50->7.75 | 20/9/2027 (T2)
 FIT  p3 lines 1->1 size 8.50->7.75 | Thông báo riêng
-FIT  p3 lines 1->2 size 8.77->7.77 | Nhận mẫu/hồ sơ
-FIT  p3 lines 1->1 size 8.77->7.52 | Công bố kết quả
+FIT  p3 lines 1->2 size 8.77->7.27 | Nhận mẫu/hồ sơ
+FIT  p3 lines 1->1 size 9.00->7.27 | Nộp hồ sơ
+FIT  p3 lines 1->1 size 8.77->7.27 | Xét hồ sơ
+FIT  p3 lines 1->1 size 8.77->7.27 | Phỏng vấn
+FIT  p3 lines 1->1 size 8.77->7.27 | Công bố kết quả
+FIT  p3 lines 1->1 size 8.77->7.27 | Nộp học phí
 FIT  p3 lines 1->2 size 8.77->7.27 | Cấp Giấy phép nhập học
-FIT  p3 lines 1->2 size 8.77->7.77 | Xin visa ·/Nhập cảnh
-FIT  p3 lines 2->2 size 8.50->7.25 | ○ Kiểm tra điều kiện dự tuyển, học lực · điểm số, năng lực t
+FIT  p3 lines 1->2 size 8.77->7.27 | Xin visa ·/Nhập cảnh
+FIT  p3 lines 1->1 size 9.00->7.52 | Hạng mục
+FIT  p3 lines 1->1 size 9.00->7.52 | Nội dung đánh giá
+FIT  p3 lines 1->1 size 9.00->7.52 | Kết quả
+FIT  p3 lines 2->2 size 8.50->5.78 | ○ Kiểm tra điều kiện dự tuyển, học lực · điểm số, năng lực t
+FIT  p3 lines 1->1 size 8.50->5.78 | Xét hồ sơ
+FIT  p3 lines 1->1 size 8.50->5.78 | Đạt / Không đạt
 FIT  p3 lines 2->2 size 8.50->5.75 | ○ Đánh giá tổng hợp ý chí học tiếng Hàn, kế hoạch học tập, t
-FIT  p3 lines 1->2 size 8.50->8.50 | Tiêu chuẩn/tuyển chọn
+FIT  p3 lines 1->1 size 8.50->5.78 | Phỏng vấn
+FIT  p3 lines 1->1 size 8.50->5.78 | Đạt / Không đạt
+FIT  p3 lines 2->2 size 8.50->5.78 | ○ Tuyển chọn trên cơ sở tổng hợp kết quả xét hồ sơ và phỏng 
+FIT  p3 lines 1->2 size 8.50->5.78 | Tiêu chuẩn/tuyển chọn
 FIT  p4 lines 2->3 size 8.50->8.50 | ○ Người nước ngoài có cả cha và mẹ đều là người nước ngoài/○
 FIT  p4 lines 2->3 size 8.50->8.50 | ○ Người đã tốt nghiệp THPT trở lên tại Hàn Quốc hoặc nước ng
 FIT  p4 lines 1->2 size 8.50->8.50 | Tư cách lưu trú
 FIT  p4 lines 1->2 size 8.50->8.50 | Thời gian đăng ký
-FIT  p4 lines 2->2 size 8.50->6.50 | ○ Đơn dự tuyển, kế hoạch du học, bản giới thiệu bản thân, ca
-FIT  p4 lines 1->2 size 8.28->8.28 | Đơn xin nhập học (theo mẫu của Nhà trường)
-FIT  p4 lines 1->2 size 8.28->8.28 | Bản sao hộ chiếu và 5 ảnh thẻ
-FIT  p4 lines 1->2 size 8.28->8.28 | Bản sao CMND/CCCD của bản thân và cha mẹ
-FIT  p4 lines 2->3 size 8.50->6.75 | ○ Trung Quốc: bản sao sổ hộ khẩu (từ 2 sổ trở lên: thêm giấy
-FIT  p4 lines 1->2 size 8.28->8.28 | Giấy tờ chứng minh quan hệ gia đình
-FIT  p4 lines 1->2 size 8.28->8.28 | Bản sao thẻ đăng ký người nước ngoài
-FIT  p4 lines 3->3 size 8.50->6.50 | ○ Bằng (hoặc giấy chứng nhận dự kiến) tốt nghiệp THPT trở lê
+FIT  p4 lines 2->2 size 8.50->6.25 | ○ Đơn dự tuyển, kế hoạch du học, bản giới thiệu bản thân, ca
+FIT  p4 lines 1->2 size 8.28->6.25 | Đơn xin nhập học (theo mẫu của Nhà trường)
+FIT  p4 lines 1->1 size 8.28->6.25 | Bản sao hộ chiếu và 5 ảnh thẻ
+FIT  p4 lines 1->1 size 8.50->6.25 | ○ Hộ chiếu còn hạn từ 6 tháng trở lên tính từ ngày nhập học
+FIT  p4 lines 1->2 size 8.28->6.25 | Bản sao CMND/CCCD của bản thân và cha mẹ
+FIT  p4 lines 1->1 size 8.50->6.25 | ○ Giấy tờ tùy thân hoặc giấy chứng nhận quốc tịch của nước s
+FIT  p4 lines 2->3 size 8.50->6.25 | ○ Trung Quốc: bản sao sổ hộ khẩu (từ 2 sổ trở lên: thêm giấy
+FIT  p4 lines 1->1 size 8.28->6.25 | Giấy tờ chứng minh quan hệ gia đình
+FIT  p4 lines 1->2 size 8.28->6.25 | Bản sao thẻ đăng ký người nước ngoài
+FIT  p4 lines 1->1 size 8.50->6.25 | ○ Chỉ áp dụng với người đang cư trú tại Hàn Quốc
+FIT  p4 lines 3->3 size 8.50->6.25 | ○ Bằng (hoặc giấy chứng nhận dự kiến) tốt nghiệp THPT trở lê
 FIT  p4 lines 1->2 size 8.28->8.28 | Bằng tốt nghiệp và bảng điểm cấp học cao nhất
 FIT  p4 lines 2->2 size 8.50->6.25 | ○ Số dư bảo đảm từ 8.000.000 KRW trở lên/○ Giấy xác nhận số 
-FIT  p4 lines 1->2 size 8.28->8.28 | Giấy tờ chứng minh tài chính
-FIT  p4 lines 3->4 size 8.50->7.25 | ○ Giấy xác nhận công tác: do nơi làm việc cấp (hộ kinh doanh
+FIT  p4 lines 1->1 size 8.28->6.25 | Giấy tờ chứng minh tài chính
+FIT  p4 lines 3->4 size 8.50->6.25 | ○ Giấy xác nhận công tác: do nơi làm việc cấp (hộ kinh doanh
 FIT  p4 lines 1->2 size 8.28->8.28 | Giấy xác nhận công tác và thu nhập của cha mẹ
+FIT  p4 lines 2->2 size 8.28->6.25 | Chứng chỉ năng lực tiếng Hàn (TOPIK)
+FIT  p4 lines 1->1 size 8.50->6.25 | ○ Chỉ áp dụng với người có
+FIT  p5 lines 1->1 size 8.50->6.75 | Sổ hộ khẩu
+FIT  p5 lines 1->1 size 8.50->6.75 | Trung Quốc
+FIT  p5 lines 1->1 size 8.50->6.75 | Sổ hộ khẩu hoặc Giấy khai sinh
+FIT  p5 lines 1->1 size 8.50->6.75 | Việt Nam
+FIT  p5 lines 1->1 size 8.50->6.75 | Mông Cổ
+FIT  p5 lines 1->1 size 8.50->6.75 | Giấy chứng nhận quan hệ thân tộc
+FIT  p5 lines 1->1 size 8.50->6.75 | Philippines
+FIT  p5 lines 1->1 size 8.50->6.75 | Pakistan
+FIT  p5 lines 1->1 size 8.50->6.75 | Nepal
+FIT  p5 lines 1->1 size 8.50->6.75 | Sri Lanka
+FIT  p5 lines 1->1 size 8.50->6.75 | Giấy chứng nhận quan hệ gia đình (Ein Thaung Su Sayin)
+FIT  p5 lines 1->1 size 8.50->6.75 | Myanmar
+FIT  p5 lines 1->1 size 8.50->6.75 | Giấy chứng nhận quan hệ gia đình (KARTU KELUARGA)
+FIT  p5 lines 1->1 size 8.50->6.75 | Indonesia
+FIT  p5 lines 1->1 size 8.50->6.75 | Jonmo Kagoj hoặc Jonmo Sheet Ticket
+FIT  p5 lines 1->1 size 8.50->6.75 | Bangladesh
 FIT  p5 lines 2->2 size 8.50->6.75 | Kyrgyzstan · Kazakhstan · Uzbekistan ·Ukraine · Thái Lan
-FIT  p5 lines 1->1 size 8.50->8.00 | Học phí
+FIT  p5 lines 1->1 size 8.50->6.75 | Giấy khai sinh
+FIT  p5 lines 1->1 size 8.50->6.75 | Học phí
+FIT  p5 lines 1->1 size 8.50->6.75 | 1.200.000 KRW (1 học kỳ)
 FIT  p5 lines 1->1 size 8.50->6.75 | Tính 4 học kỳ/năm: 4.800.000 KRW
+FIT  p5 lines 1->1 size 8.50->6.75 | Khoảng 200.000 KRW (1 năm)
 FIT  p5 lines 1->1 size 8.50->6.75 | Bảo hiểm tư nhân trước khi có BHYT quốc dân
-FIT  p5 lines 1->1 size 8.50->8.00 | Phí bảo hiểm
+FIT  p5 lines 1->1 size 8.50->6.75 | Phí bảo hiểm
+FIT  p5 lines 1->1 size 8.50->6.75 | Khoảng 5.000.000 KRW (1 năm)
 FIT  p5 lines 1->1 size 8.50->6.75 | Chưa gồm chi phí ký túc xá
-FIT  p5 lines 1->1 size 8.50->8.00 | Tổng cộng
+FIT  p5 lines 1->1 size 8.50->6.75 | Tổng cộng
+FIT  p5 lines 1->1 size 9.00->6.75 | Cách nộp: sau khi công bố kết quả, nộp vào tài khoản do Nhà 
 FIT  p5 lines 5->5 size 9.00->6.75 | Hủy kết quả trúng tuyển nếu không nộp trong thời hạn/Chỉ cấp
-FIT  p5 lines 3->4 size 8.50->7.25 | ○ Sau khi nộp học phí · xác minh bản gốc, Nhà trường gửi Giấ
+FIT  p5 lines 1->1 size 8.50->6.00 | Phòng Hợp tác Quốc tế, ĐH Gwangju
+FIT  p5 lines 1->1 size 8.50->6.00 | ĐSQ/LSQ Hàn Quốc tại nước sở tại
+FIT  p5 lines 1->1 size 8.50->6.00 | Chuyển đổi tư cách lưu trú (D-4)
+FIT  p5 lines 1->1 size 8.50->6.00 | Cấp visa du học tiếng Hàn (D-4)
+FIT  p5 lines 3->4 size 8.50->6.00 | ○ Sau khi nộp học phí · xác minh bản gốc, Nhà trường gửi Giấ
 FIT  p5 lines 2->2 size 8.50->6.00 | ○ Chuẩn bị hồ sơ theo hướng dẫn của Phòng HTQT/○ Nộp tại Cục
-FIT  p5 lines 2->2 size 8.50->6.25 | ○ Nộp trước khi hết hạn lưu trú · trước khai giảng/○ Ở lại H
-FIT  p5 lines 1->2 size 8.50->8.50 | ○ Đăng ký người nước ngoài trong vòng 90 ngày sau khi nhập c
-FIT  p6 lines 3->4 size 9.00->7.75 | Cơ hội tham gia hoạt động kèm cặp cùng sinh viên Hàn Quốc (L
-FIT  p6 lines 2->3 size 9.00->7.75 | Hỗ trợ ổn định cuộc sống sau khi nhập cảnh (vào ký túc xá, đ
-FIT  p6 lines 2->2 size 9.00->7.50 | Có thể cấp học bổng theo tiêu chuẩn của Nhà trường như chuyê
+FIT  p5 lines 2->2 size 8.50->6.00 | ○ Nộp trước khi hết hạn lưu trú · trước khai giảng/○ Ở lại H
+FIT  p5 lines 1->2 size 8.50->6.00 | ○ Đăng ký người nước ngoài trong vòng 90 ngày sau khi nhập c
+FIT  p6 lines 3->4 size 9.00->6.75 | Cơ hội tham gia hoạt động kèm cặp cùng sinh viên Hàn Quốc (L
+FIT  p6 lines 2->2 size 9.00->6.75 | Tổ chức giáo dục an toàn định kỳ (hồi sức tim phổi, an toàn 
+FIT  p6 lines 2->3 size 9.00->6.75 | Hỗ trợ ổn định cuộc sống sau khi nhập cảnh (vào ký túc xá, đ
+FIT  p6 lines 2->2 size 9.00->6.75 | Có thể cấp học bổng theo tiêu chuẩn của Nhà trường như chuyê
+FIT  p6 lines 3->3 size 9.00->6.75 | Học viên có thể chọn ở ký túc xá hoặc ở ngoài/Khi đăng ký ở 
 FIT  p6 lines 3->2 size 9.00->6.75 | Trừ trường hợp có gia đình hoặc họ hàng tại Hàn Quốc, phải đ
-FIT  p6 lines 1->1 size 9.00->8.00 | Phòng 2 người
-FIT  p6 lines 1->1 size 9.00->8.00 | Phòng 3 người
-FIT  p6 lines 1->1 size 9.00->8.00 | Phòng 4 người
+FIT  p6 lines 1->1 size 9.00->6.75 | 1.306.800 KRW
+FIT  p6 lines 1->1 size 9.00->6.75 | 585.000 KRW
+FIT  p6 lines 1->1 size 9.00->6.75 | Phòng 2 người
+FIT  p6 lines 1->1 size 9.00->6.75 | 1 bữa/ngày
+FIT  p6 lines 1->1 size 9.00->6.75 | Phòng 3 người
+FIT  p6 lines 1->1 size 9.00->6.75 | 1.119.600 KRW
+FIT  p6 lines 1->1 size 9.00->6.75 | 2 bữa/ngày
+FIT  p6 lines 1->1 size 9.00->6.75 | 1.170.000 KRW
+FIT  p6 lines 1->1 size 9.00->6.75 | 889.200 KRW
+FIT  p6 lines 1->1 size 9.00->6.75 | 1.755.000 KRW
+FIT  p6 lines 1->1 size 9.00->6.75 | Phòng 4 người
+FIT  p6 lines 1->1 size 9.00->6.75 | 3 bữa/ngày
 FIT  p6 lines 5->5 size 8.00->7.25 | ※ Phòng 2 · 3 người chỉ đăng ký được trong phạm vi phòng còn
-FIT  p7 lines 1->1 size 8.77->8.52 | Chọn ký túc xá
+FIT  p7 lines 1->1 size 8.77->8.27 | Chọn ký túc xá
+FIT  p7 lines 1->1 size 8.77->8.27 | Đăng ký ở
+FIT  p7 lines 1->1 size 8.77->8.27 | Nộp phí KTX
 FIT  p7 lines 1->1 size 8.77->8.27 | Công bố phòng
-FIT  p7 lines 1->1 size 9.00->6.50 | Đăng ký ở: trang web ký túc xá → Đăng ký ở (đăng nhập bằng n
-FIT  p7 lines 2->2 size 9.00->7.25 | Du học sinh đang ở nước ngoài điền · nộp đơn đăng ký qua Phò
-FIT  p7 lines 1->1 size 9.00->6.75 | Nộp phí ký túc xá: in phiếu thu từ trang web (không gửi bưu 
-FIT  p7 lines 2->2 size 9.00->8.50 | Không nộp trong thời hạn sẽ bị loại; sau khi nộp không được 
+FIT  p7 lines 1->1 size 8.77->8.27 | Vào ở
+FIT  p7 lines 1->1 size 9.00->6.12 | Đăng ký ở: trang web ký túc xá → Đăng ký ở (đăng nhập bằng n
+FIT  p7 lines 2->2 size 9.00->6.12 | Du học sinh đang ở nước ngoài điền · nộp đơn đăng ký qua Phò
+FIT  p7 lines 1->1 size 9.00->6.12 | Nộp phí ký túc xá: in phiếu thu từ trang web (không gửi bưu 
+FIT  p7 lines 2->2 size 9.00->6.12 | Không nộp trong thời hạn sẽ bị loại; sau khi nộp không được 
 FIT  p7 lines 5->5 size 9.00->6.00 | Cần mang theo: giấy tờ tùy thân, chăn gối, đồ vệ sinh cá nhâ
-FIT  p7 lines 20->24 size 8.50->7.25 | ① Mọi giấy tờ dự tuyển phải nộp bản gốc; ngay cả khi nộp qua
+FIT  p7 lines 4->4 size 9.00->6.00 | Người rời ký túc xá giữa chừng không được vào lại trong học 
+FIT  p7 lines 1->1 size 9.00->6.00 | Liên hệ: Văn phòng ký túc xá +82-62-670-2803 / https://dorm.
+FIT  p7 lines 20->21 size 8.50->6.50 | ① Mọi giấy tờ dự tuyển phải nộp bản gốc; ngay cả khi nộp qua
 FIT  p7 lines 3->3 size 8.50->6.50 | ⑯ Nếu bản tiếng Hàn và bản dịch các ngôn ngữ khác có nội dun
 FIT  p8 lines 2->2 size 8.00->7.50 | ※ Vị trí tòa nhà và xem VR bên trong: https://www.gwangju.ac
