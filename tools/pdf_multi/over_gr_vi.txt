@@ -1,4 +1,4 @@
-p2   over  11.8>11.0 sz5.00 n1->2 | Tái thiết ĐT, / Bất động sản
-p2   over  11.8>11.0 sz5.00 n1->2 | Thông tin, / Truyền thông
-p2   over  11.8>11.0 sz5.00 n1->2 | Dinh dưỡng TP, / Ngành cà phê
-p2   over  11.8>9.6 sz5.00 n1->2 | Tái thiết ĐT, / Bất động sản
+p4   over  11.8>11.0 sz5.00 n1->2 | Tái thiết ĐT, / Bất động sản
+p4   over  11.8>11.0 sz5.00 n1->2 | Thông tin, / Truyền thông
+p4   over  11.8>11.0 sz5.00 n1->2 | Dinh dưỡng TP, / Ngành cà phê
+p4   over  11.8>9.6 sz5.00 n1->2 | Tái thiết ĐT, / Bất động sản
