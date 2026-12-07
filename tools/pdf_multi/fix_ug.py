@@ -99,11 +99,18 @@ _NAME = re.compile(r'[가-힣]{2,4}\s*교수님|[가-힣]{2,4}\s*교수|[가-힣
 # 010 9483 5948 처럼 빈칸으로 띄어 적은 것도 함께 잡는다.
 _TEL = re.compile(r'(?<![\d+\-])0(\d{1,2})[-\s](\d{3,4})[-\s](\d{4})(?![\d\-])')
 
+# 국문 원본에 자릿수가 틀리게 적힌 번호 — 사용자가 알려 준 바른 번호로 갈아끼운다.
+# (2026-12-07 지시: 박창규 교수 010-7535-7019)
+TELFIX = {'010-7535-7091-0007': '010-7535-7019'}
+
 
 def profs(lang):
     out = {}
     for key, names, tail in PROF:
-        s = _TEL.sub(lambda m: '+82-%s-%s-%s' % m.groups(), key)
+        s = key
+        for bad, good in TELFIX.items():
+            s = s.replace(bad, good)
+        s = _TEL.sub(lambda m: '+82-%s-%s-%s' % m.groups(), s)
         it = iter(names)
         s = _NAME.sub(lambda m: TITLE[lang] % next(it), s)
         s = s.replace('ㅣ', ' | ')            # 한글 'ㅣ' 로 적은 가름줄

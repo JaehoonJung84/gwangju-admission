@@ -617,7 +617,7 @@ FIT  p49 lines 1->1 size 7.80->7.55 | Kỹ thuật Xây dựng - Giải (2)
 FIT  p49 lines 1->1 size 7.80->7.55 | Buổi học tham quan thực tế
 FIT  p50 lines 1->1 size 13.00->9.25 | “Đào tạo kỹ sư thực hành có năng lực thiết kế
 FIT  p50 lines 2->2 size 13.00->9.25 | và điều khiển hệ thống cơ khí/và phương tiện di chuyển”
-FIT  p50 lines 1->1 size 7.80->7.55 | GS. Park Chang-gyu | 010-7535-7091-0007
+FIT  p50 lines 1->1 size 7.80->7.55 | GS. Park Chang-gyu | +82-10-7535-7019
 FIT  p50 lines 1->1 size 7.80->7.55 | Tuyển sinh
 FIT  p50 lines 1->1 size 7.80->7.55 | VP khoa
 FIT  p50 lines 7->7 size 7.80->5.55 | - Năm 1: Toán đại cương, Toán kỹ thuật, Thực hành cơ khí - ô

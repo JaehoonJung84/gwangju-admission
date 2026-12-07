@@ -3,12 +3,13 @@ FIT  p3 lines 1->1 size 10.00->8.20 | CHALLENGE Gwangju University
 FIT  p3 lines 1->1 size 10.00->8.20 | HAPPY Gwangju University
 FIT  p4 lines 1->2 size 8.00->5.75 | Founder/Kim In-gon
 FIT  p4 lines 1->2 size 8.00->5.75 | Inauguration of President/Kim Hyeok-jong
-FIT  p4 lines 1->2 size 9.00->7.50 | “Gwangju Business College opens”
-FIT  p4 lines 1->1 size 9.00->6.50 | A leap to a four-year university!
-FIT  p4 lines 1->2 size 9.00->7.50 | “A leap to a leading university centred on employment and st
-FIT  p4 lines 1->2 size 9.00->7.50 | “Promoted to Gwangju Open University”
+FIT  p4 lines 1->1 size 9.00->6.25 | A full university!
+FIT  p4 lines 1->1 size 9.00->6.25 | “Gwangju Business College opens”
+FIT  p4 lines 1->1 size 9.00->6.25 | A leap to a four-year university!
+FIT  p4 lines 1->3 size 9.00->9.00 | “A leap to a leading university centred on employment and st
+FIT  p4 lines 1->2 size 9.00->6.25 | “Promoted to Gwangju Open University”
 FIT  p4 lines 1->1 size 9.00->6.25 | Now a comprehensive university!
-FIT  p4 lines 1->1 size 9.00->7.50 | “Gwangju University is born”
+FIT  p4 lines 1->1 size 9.00->6.25 | “Gwangju University is born”
 FIT  p5 lines 1->2 size 8.00->5.75 | Inauguration of President/Kim Dong-jin
 FIT  p5 lines 1->2 size 8.00->5.75 | Inauguration of/Chair Song Suk-nam
 FIT  p5 lines 1->3 size 9.00->9.00 | “Educating people who will change the world with an entrepre
@@ -39,9 +40,9 @@ FIT  p8 lines 1->1 size 9.00->6.75 | Ministry of Employment and Labor
 FIT  p8 lines 1->1 size 11.00->6.75 | Social Entrepreneur Incubating Project
 FIT  p8 lines 1->1 size 20.00->16.75 | Gwangju University
 FIT  p8 lines 1->1 size 9.00->6.75 | Ministry of Employment and Labor
-FIT  p8 lines 1->1 size 11.00->9.75 | Gwangju Youth Job Station
+FIT  p8 lines 1->1 size 11.00->7.48 | Gwangju Youth Job Station
 FIT  p8 lines 1->1 size 9.00->6.75 | Ministry of Education
-FIT  p8 lines 1->1 size 11.00->8.25 | Univ. Innovation Support - Grade A
+FIT  p8 lines 1->1 size 11.00->7.75 | Univ. Innovation Support - Grade A
 FIT  p8 lines 1->1 size 18.00->10.70 | A university growing
 FIT  p8 lines 1->1 size 18.00->10.70 | with national support!
 FIT  p8 lines 1->1 size 9.00->6.75 | Ministry of Education
@@ -56,7 +57,7 @@ FIT  p8 lines 1->1 size 10.66->7.66 | Creative Convergence Eng. Project
 FIT  p8 lines 1->1 size 9.00->6.75 | Ministry of SMEs and Startups
 FIT  p8 lines 1->1 size 10.94->7.69 | Business Incubator Support Project
 FIT  p8 lines 1->1 size 9.00->6.75 | Ministry of SMEs and Startups
-FIT  p8 lines 2->2 size 10.94->8.44 | Digital Specialization University Project for Small Business
+FIT  p8 lines 2->2 size 10.94->7.69 | Digital Specialization University Project for Small Business
 FIT  p9 lines 1->2 size 7.80->5.55 | Gangjin 2025 Hyanggyo & Seowon National Heritage Program
 FIT  p9 lines 1->2 size 7.80->5.55 | 2025 Jeju Island cultural tour for international students
 FIT  p10 lines 2->2 size 22.00->21.50 | Our/Global Campus Life
@@ -67,59 +68,85 @@ FIT  p12 lines 1->2 size 7.80->5.55 | Sunchang 2026 fermentation camp for intern
 FIT  p12 lines 1->2 size 7.80->5.55 | 2025 Taekwondo festival for international students
 FIT  p13 lines 1->1 size 30.00->19.25 | At Gwangju University,
 FIT  p13 lines 1->1 size 30.00->22.75 | unfold your dream!
-FIT  p14 lines 1->1 size 8.00->7.25 | Application
-FIT  p14 lines 1->1 size 8.00->7.25 | Document Screening
-FIT  p14 lines 1->1 size 8.00->7.25 | Interview
+FIT  p14 lines 1->1 size 8.00->7.00 | Category
+FIT  p14 lines 1->1 size 8.00->7.50 | Round 1
+FIT  p14 lines 2->2 size 8.00->7.50 | 2026. 11. 11.(Wed) 10:00 ~/12. 4.(Fri) 17:00
+FIT  p14 lines 1->1 size 8.00->7.00 | Application
+FIT  p14 lines 1->1 size 8.00->7.00 | Document Screening
+FIT  p14 lines 1->1 size 8.00->7.25 | 2026. 12. 7.(Mon) ~ 12. 10.(Thu)
+FIT  p14 lines 1->1 size 8.00->7.25 | 2027. 1. 4.(Mon) ~ 1. 7.(Thu)
+FIT  p14 lines 1->1 size 8.00->7.50 | 2026. 12. 15.(Tue) ~ 12. 18.(Fri)
+FIT  p14 lines 1->1 size 8.00->7.00 | Interview
 FIT  p14 lines 1->2 size 8.00->7.00 | Announcement of Results
-FIT  p14 lines 1->1 size 8.00->7.25 | Tuition Payment
+FIT  p14 lines 1->1 size 8.00->7.00 | 2026. 12. 23.(Wed)
+FIT  p14 lines 1->1 size 8.00->7.00 | 2027. 1. 21.(Thu)
+FIT  p14 lines 1->1 size 8.00->7.00 | Tuition Payment
+FIT  p14 lines 1->1 size 8.00->7.50 | 2027. 1. 4.(Mon) ~ 1. 8.(Fri)
 FIT  p14 lines 1->2 size 8.00->7.00 | Issuance of Standard Admission Letter
-FIT  p14 lines 1->1 size 8.00->7.50 | Issued after tuition payment and verification of submitted d
-FIT  p14 lines 1->1 size 8.00->7.25 | Visa Application
+FIT  p14 lines 1->1 size 8.00->7.00 | Issued after tuition payment and verification of submitted d
+FIT  p14 lines 1->1 size 8.00->7.00 | Visa Application
 FIT  p14 lines 1->1 size 8.00->7.50 | 2027. Jan. ~ Feb.
 FIT  p14 lines 1->1 size 8.00->7.50 | 2027. 3. 2.(Tue)
-FIT  p14 lines 1->1 size 8.00->7.25 | Start of Semester
-FIT  p14 lines 1->2 size 8.00->8.00 | Document Screening
+FIT  p14 lines 1->1 size 8.00->7.00 | Start of Semester
+FIT  p14 lines 1->1 size 8.00->7.00 | Document Screening
 FIT  p14 lines 1->2 size 8.00->7.00 | Announcement of Results
-FIT  p14 lines 1->2 size 8.00->8.00 | Tuition Payment
+FIT  p14 lines 1->1 size 8.00->7.00 | Tuition Payment
 FIT  p14 lines 1->2 size 8.00->7.00 | Issuance of Standard Admission Letter
 FIT  p14 lines 1->2 size 8.00->7.00 | Visa Application
 FIT  p14 lines 1->2 size 8.00->7.00 | Arrival · Start of Semester
+FIT  p14 lines 1->1 size 8.00->7.00 | Category
+FIT  p14 lines 1->1 size 8.00->6.00 | Evaluation Content
 FIT  p14 lines 2->2 size 8.00->6.00 | ○ Verification of eligibility, academic records, language pr
-FIT  p14 lines 1->2 size 8.00->7.00 | Document Screening
+FIT  p14 lines 1->1 size 8.00->6.00 | Pass / Fail
+FIT  p14 lines 1->2 size 8.00->6.00 | Document Screening
+FIT  p14 lines 1->1 size 8.00->6.00 | Interview
 FIT  p14 lines 1->2 size 8.00->6.00 | ○ Comprehensive assessment of language proficiency, academic
+FIT  p14 lines 1->1 size 8.00->6.00 | 100 points
 FIT  p14 lines 1->1 size 8.00->6.00 | ○ Applicants who pass the document screening and score 70 or
 FIT  p14 lines 1->2 size 8.00->6.00 | Selection Criteria
-FIT  p14 lines 1->2 size 8.00->8.00 | ※ Application fee: KRW 50,000 (Kwangju Bank 1127-020-252652,
+FIT  p14 lines 1->1 size 8.00->7.75 | ※ Application fee: KRW 50,000 (Kwangju Bank 1127-020-252652,
+FIT  p15 lines 1->1 size 8.00->7.00 | Requirements
 FIT  p15 lines 2->2 size 8.00->5.75 | ○ Foreign nationals whose parents are both foreign nationals
+FIT  p15 lines 1->1 size 8.00->5.75 | Common
 FIT  p15 lines 2->3 size 8.00->7.00 | ○ Graduates or prospective graduates who completed, in Korea
+FIT  p15 lines 1->1 size 8.00->7.00 | Freshman
+FIT  p15 lines 2->2 size 8.00->7.00 | ○ Completed 2+ years at a 4-year university/○ Junior college
+FIT  p15 lines 2->2 size 8.00->7.00 | ○ Completed 3+ years at a 4-year university/○ Graduate of a 
 FIT  p15 lines 6->7 size 8.00->7.00 | ○ TOPIK Level 3 or higher (TOPIK IBT included), or an equiva
 FIT  p15 lines 2->4 size 8.00->8.00 | Korean Track/(Qualified Applicants)
-FIT  p15 lines 7->9 size 8.00->8.00 | ○ Applicants who do not meet the Korean proficiency requirem
+FIT  p15 lines 7->7 size 8.00->7.00 | ○ Applicants who do not meet the Korean proficiency requirem
 FIT  p15 lines 2->2 size 8.00->5.25 | Korean Track/(Bilingual Program)
 FIT  p15 lines 1->2 size 8.00->8.00 | Language Proficiency
-FIT  p15 lines 6->7 size 8.00->8.00 | ○ Holders of TOEFL PBT 530·CBT 210·iBT 80, IELTS 5.5, TEPS 6
-FIT  p15 lines 1->2 size 8.00->8.00 | English Track
+FIT  p15 lines 6->7 size 8.00->7.00 | ○ Holders of TOEFL PBT 530·CBT 210·iBT 80, IELTS 5.5, TEPS 6
+FIT  p15 lines 1->1 size 8.00->7.50 | English Track
+FIT  p15 lines 1->1 size 8.00->7.00 | Korean Track
 FIT  p15 lines 1->2 size 8.00->7.00 | ○ TOPIK Level 4 or higher, or an equivalent qualification (L
 FIT  p15 lines 1->2 size 8.00->8.00 | Graduation Requirement
+FIT  p15 lines 1->1 size 8.00->7.00 | ○ No separate language requirement for graduation
 FIT  p15 lines 4->5 size 7.50->7.50 | ※ Only language test scores valid as of the application clos
 FIT  p16 lines 2->2 size 7.50->6.75 | ○ Application, study plan, self-introduction, financial affi
 FIT  p16 lines 1->2 size 8.00->8.00 | Application form/(University format)
 FIT  p16 lines 1->2 size 8.00->8.00 | Copy of passport and/two passport photos
-FIT  p16 lines 1->2 size 7.50->7.50 | ○ Passport valid for at least six months from the date of ad
+FIT  p16 lines 1->2 size 7.50->6.75 | ○ Passport valid for at least six months from the date of ad
 FIT  p16 lines 1->2 size 8.00->8.00 | Copies of the applicant’s/and parents’ ID cards
-FIT  p16 lines 3->4 size 7.50->7.50 | ○ China: copy of the household register (if two or more, a n
-FIT  p16 lines 1->2 size 8.00->7.75 | Proof of family relationship
+FIT  p16 lines 1->1 size 7.50->6.75 | ○ National ID card or certificate of citizenship
+FIT  p16 lines 3->4 size 7.50->6.75 | ○ China: copy of the household register (if two or more, a n
+FIT  p16 lines 1->1 size 8.00->7.75 | Proof of family relationship
 FIT  p16 lines 1->2 size 8.00->8.00 | Copy of Alien/Registration Card
+FIT  p16 lines 1->1 size 7.50->6.75 | ○ Only for applicants residing in Korea
 FIT  p16 lines 8->12 size 7.50->6.50 | ○ (Freshman) High school graduation (or expected) certificat
 FIT  p16 lines 1->2 size 8.00->7.75 | Graduation certificate and/transcript (last school)
 FIT  p16 lines 1->2 size 8.00->7.75 | Financial guarantee/documents
 FIT  p16 lines 4->5 size 7.50->7.50 | ○ Employment: issued by the employer (self-employed: copy of
 FIT  p16 lines 1->3 size 8.00->7.75 | Parents’ certificate of/employment and proof of/income
 FIT  p16 lines 3->2 size 7.50->5.00 | ○ Only for applicable applicants (e.g. TOPIK score report)/※
-FIT  p16 lines 1->2 size 8.00->8.00 | Language proficiency/certificate
+FIT  p16 lines 1->2 size 8.00->7.25 | Language proficiency/certificate
 FIT  p16 lines 1->2 size 8.00->7.25 | Consent to academic records/verification (University format)
 FIT  p16 lines 1->2 size 7.50->7.50 | ○ Used to verify the authenticity of submitted documents
 FIT  p16 lines 2->2 size 7.50->6.00 | ※ Documents written in a language other than Korean or Engli
+FIT  p17 lines 1->1 size 8.00->6.75 | College
+FIT  p17 lines 1->1 size 8.00->6.75 | Department/Division
+FIT  p17 lines 1->1 size 8.00->6.75 | Field
 FIT  p17 lines 1->1 size 8.00->6.75 | Korean Track
 FIT  p17 lines 1->2 size 8.00->6.75 | English Track
 FIT  p17 lines 1->1 size 8.00->6.75 | Tuition (KRW)
@@ -127,16 +154,20 @@ FIT  p17 lines 1->1 size 8.00->7.25 | Health Administration
 FIT  p17 lines 3->4 size 8.00->7.00 | College of/Health Welfare
 FIT  p17 lines 1->1 size 8.00->7.25 | Social Welfare
 FIT  p17 lines 1->1 size 8.00->7.25 | Food Science & Nutrition
+FIT  p17 lines 1->1 size 8.00->7.50 | Natural
 FIT  p17 lines 1->1 size 8.00->7.25 | Pet Health Industry
 FIT  p17 lines 1->1 size 8.00->7.25 | Sports Science
 FIT  p17 lines 1->1 size 8.00->7.25 | Taekwondo
 FIT  p17 lines 1->1 size 8.00->7.25 | Visual & Media Design
 FIT  p17 lines 1->1 size 8.00->7.25 | Interior Design
 FIT  p17 lines 1->1 size 8.00->7.25 | Fashion & Jewelry Design
+FIT  p17 lines 1->1 size 8.00->7.25 | Arts·P.E.
 FIT  p17 lines 1->1 size 8.00->7.25 | Beauty Science
 FIT  p17 lines 1->1 size 8.00->7.25 | Photography & Media
 FIT  p17 lines 1->1 size 8.00->7.25 | Airline Service
 FIT  p17 lines 1->1 size 8.00->7.25 | Hotel Culinary & Baking
+FIT  p17 lines 1->1 size 8.00->7.75 | Hum.·Soc.
+FIT  p17 lines 1->1 size 8.00->7.75 | Hum.·Soc.
 FIT  p17 lines 1->1 size 8.00->7.25 | Education & Counseling
 FIT  p17 lines 1->1 size 8.00->7.25 | Psychology
 FIT  p17 lines 1->1 size 8.00->7.25 | Police Administration
@@ -144,48 +175,54 @@ FIT  p17 lines 4->3 size 8.00->5.50 | College of/Humanities &/Social Sciences
 FIT  p17 lines 1->1 size 8.00->7.25 | Fire Administration
 FIT  p17 lines 1->1 size 8.00->7.25 | Library & Info. Science
 FIT  p17 lines 1->1 size 8.00->7.25 | Business Administration
+FIT  p17 lines 1->1 size 8.00->7.50 | Hum.·Soc.
 FIT  p17 lines 1->1 size 8.00->7.25 | Accounting & Tax
 FIT  p17 lines 1->1 size 8.00->7.25 | Trade & Distribution
+FIT  p17 lines 1->1 size 8.00->7.25 | Eng.
 FIT  p17 lines 1->1 size 8.00->7.25 | Architectural Engineering
 FIT  p17 lines 1->1 size 8.00->7.25 | Computer Engineering
 FIT  p17 lines 2->1 size 8.00->7.00 | Engineering
 FIT  p17 lines 1->1 size 8.00->7.25 | Electrical Engineering
 FIT  p17 lines 1->1 size 8.00->7.25 | Civil Engineering
 FIT  p17 lines 1->1 size 8.00->7.25 | Mechanical & Auto. Eng.
+FIT  p17 lines 1->1 size 8.00->7.75 | Eng.
 FIT  p17 lines 2->3 size 8.00->6.75 | AI/Entrepre-/neurship
-FIT  p17 lines 1->1 size 8.00->7.25 | Global Contents
-FIT  p18 lines 1->1 size 8.00->7.25 | College
-FIT  p18 lines 1->2 size 8.00->8.00 | Tuition (KRW)
+FIT  p17 lines 1->1 size 8.00->6.75 | Global Contents
+FIT  p17 lines 1->1 size 8.00->6.75 | Hum.·Soc.
+FIT  p18 lines 1->1 size 8.00->7.00 | College
+FIT  p18 lines 1->1 size 8.00->6.75 | Department/Division
+FIT  p18 lines 1->1 size 8.00->7.00 | Field
+FIT  p18 lines 1->2 size 8.00->7.25 | Tuition (KRW)
 FIT  p18 lines 1->1 size 8.00->6.75 | Social Welfare
 FIT  p18 lines 1->1 size 8.00->7.00 | Hum.·Soc.
 FIT  p18 lines 3->4 size 8.00->7.00 | College of/Health Welfare
-FIT  p18 lines 1->1 size 8.00->7.25 | Food Science & Nutrition
+FIT  p18 lines 1->1 size 8.00->6.75 | Food Science & Nutrition
 FIT  p18 lines 1->1 size 8.00->7.00 | Natural
-FIT  p18 lines 1->1 size 8.00->7.25 | Health Administration
+FIT  p18 lines 1->1 size 8.00->6.75 | Health Administration
 FIT  p18 lines 1->1 size 8.00->7.00 | Natural
-FIT  p18 lines 1->1 size 8.00->7.25 | Pet Health Industry
+FIT  p18 lines 1->1 size 8.00->6.75 | Pet Health Industry
 FIT  p18 lines 1->1 size 8.00->7.00 | Natural
-FIT  p18 lines 1->1 size 8.00->7.25 | Sports Science
+FIT  p18 lines 1->1 size 8.00->6.75 | Sports Science
 FIT  p18 lines 1->1 size 8.00->7.00 | Arts·P.E.
-FIT  p18 lines 1->1 size 8.00->7.25 | Visual & Media Design
+FIT  p18 lines 1->1 size 8.00->6.75 | Visual & Media Design
 FIT  p18 lines 1->1 size 8.00->7.00 | Arts·P.E.
-FIT  p18 lines 1->1 size 8.00->7.25 | Industrial Design
+FIT  p18 lines 1->1 size 8.00->6.75 | Industrial Design
 FIT  p18 lines 1->1 size 8.00->7.00 | Arts·P.E.
-FIT  p18 lines 1->1 size 8.00->7.25 | Interior Design
+FIT  p18 lines 1->1 size 8.00->6.75 | Interior Design
 FIT  p18 lines 1->1 size 8.00->7.00 | Arts·P.E.
 FIT  p18 lines 3->4 size 8.00->8.00 | College of/Cultural Industry
-FIT  p18 lines 1->1 size 8.00->7.25 | Fashion & Jewelry Design
+FIT  p18 lines 1->1 size 8.00->6.75 | Fashion & Jewelry Design
 FIT  p18 lines 1->1 size 8.00->7.00 | Arts·P.E.
-FIT  p18 lines 1->1 size 8.00->7.25 | Beauty Science
+FIT  p18 lines 1->1 size 8.00->6.75 | Beauty Science
 FIT  p18 lines 1->1 size 8.00->7.00 | Arts·P.E.
-FIT  p18 lines 1->1 size 8.00->7.25 | Photography & Image
+FIT  p18 lines 1->1 size 8.00->6.75 | Photography & Image
 FIT  p18 lines 1->1 size 8.00->7.00 | Arts·P.E.
 FIT  p18 lines 1->1 size 8.00->6.75 | Airline Service
 FIT  p18 lines 1->1 size 8.00->7.00 | Hum.·Soc.
 FIT  p18 lines 1->1 size 8.00->6.75 | Hotel Culinary & Baking
 FIT  p18 lines 1->1 size 8.00->7.00 | Hum.·Soc.
 FIT  p18 lines 1->1 size 8.00->6.75 | Youth & Lifelong Education
-FIT  p18 lines 1->1 size 8.00->7.00 | Hum.·Soc.
+FIT  p18 lines 1->1 size 8.00->6.75 | Hum.·Soc.
 FIT  p18 lines 1->1 size 8.00->6.75 | Psychology
 FIT  p18 lines 1->1 size 8.00->7.00 | Hum.·Soc.
 FIT  p18 lines 1->1 size 8.00->6.75 | Police Administration
@@ -201,39 +238,55 @@ FIT  p18 lines 1->1 size 8.00->6.75 | Accounting & Tax
 FIT  p18 lines 1->1 size 8.00->7.00 | Hum.·Soc.
 FIT  p18 lines 1->1 size 8.00->6.75 | Trade & Distribution
 FIT  p18 lines 1->1 size 8.00->7.00 | Hum.·Soc.
-FIT  p18 lines 1->1 size 8.00->7.25 | Architecture
+FIT  p18 lines 1->1 size 8.00->6.75 | Architecture
 FIT  p18 lines 1->1 size 8.00->7.00 | Eng.
-FIT  p18 lines 1->1 size 8.00->7.25 | Computer Engineering
+FIT  p18 lines 1->1 size 8.00->6.75 | Computer Engineering
 FIT  p18 lines 1->1 size 8.00->7.00 | Eng.
 FIT  p18 lines 2->1 size 8.00->6.25 | Engineering
-FIT  p18 lines 1->1 size 8.00->7.25 | Electrical Engineering
+FIT  p18 lines 1->1 size 8.00->6.75 | Electrical Engineering
 FIT  p18 lines 1->1 size 8.00->7.00 | Eng.
-FIT  p18 lines 1->1 size 8.00->7.25 | Civil Engineering
+FIT  p18 lines 1->1 size 8.00->6.75 | Civil Engineering
 FIT  p18 lines 1->1 size 8.00->7.00 | Eng.
-FIT  p18 lines 1->1 size 8.00->7.25 | Mechanical & Auto. Eng.
+FIT  p18 lines 1->1 size 8.00->6.75 | Mechanical & Auto. Eng.
 FIT  p18 lines 1->1 size 8.00->7.00 | Eng.
+FIT  p19 lines 1->1 size 8.00->6.00 | Category
 FIT  p19 lines 1->1 size 8.00->6.00 | Where to Apply
+FIT  p19 lines 1->1 size 8.00->6.00 | Korean mission in the home country
+FIT  p19 lines 1->1 size 8.00->6.00 | GU Office of International Affairs
+FIT  p19 lines 1->1 size 8.00->5.44 | Change of status of stay (D-2)
+FIT  p19 lines 1->1 size 8.00->5.44 | Issuance of a study (D-2) visa
 FIT  p19 lines 1->2 size 8.00->5.00 | Type of Application
-FIT  p19 lines 1->1 size 8.00->6.25 | When to Apply
+FIT  p19 lines 1->1 size 8.00->6.25 | 2027. Feb.
+FIT  p19 lines 1->1 size 8.00->6.25 | 2027. Jan. ~ Feb.
+FIT  p19 lines 1->1 size 8.00->6.00 | When to Apply
+FIT  p19 lines 3->3 size 8.00->5.50 | ○ GU sends visa papers after/   tuition payment & doc check/
 FIT  p19 lines 2->2 size 8.00->5.50 | ○ Attend the OIA briefing on change of status/○ Prepare the 
-FIT  p19 lines 1->2 size 8.00->8.00 | Important Notes
+FIT  p19 lines 1->1 size 8.00->5.50 | Procedure
+FIT  p19 lines 1->2 size 8.00->6.00 | Important Notes
 FIT  p19 lines 1->2 size 8.00->8.00 | ○ Complete alien registration immediately after arrival
+FIT  p19 lines 1->1 size 8.00->5.44 | Track
 FIT  p19 lines 3->2 size 8.00->5.25 | Korean Track and/Bilingual Program
-FIT  p19 lines 1->2 size 8.00->8.00 | English Track
+FIT  p19 lines 1->1 size 8.00->5.44 | English Track
+FIT  p19 lines 1->1 size 8.00->6.75 | Benefit
 FIT  p19 lines 1->1 size 8.00->6.75 | 20% tuition reduction
+FIT  p19 lines 1->1 size 8.00->6.75 | TOPIK Level 3
+FIT  p19 lines 1->1 size 8.00->6.75 | TOPIK Level 4
 FIT  p19 lines 1->1 size 8.00->6.75 | 30% tuition reduction
 FIT  p19 lines 2->3 size 8.00->8.00 | Language Proficiency/Scholarship
+FIT  p19 lines 1->1 size 8.00->6.75 | TOPIK Level 5
 FIT  p19 lines 1->1 size 8.00->6.75 | 40% tuition reduction
+FIT  p19 lines 1->1 size 8.00->6.75 | TOPIK Level 6
 FIT  p19 lines 1->1 size 8.00->6.75 | 50% tuition reduction
 FIT  p19 lines 1->1 size 8.00->6.75 | KRW 300,000
 FIT  p19 lines 1->2 size 8.00->8.00 | Merit/Scholarship
 FIT  p19 lines 1->1 size 8.00->6.75 | KRW 500,000
 FIT  p19 lines 3->3 size 7.50->5.50 | ※ The Academic Excellence Scholarship is based on a 4.5 scal
 FIT  p20 lines 4->6 size 8.00->8.00 | ○ Entering students may choose between the dormitory and off
+FIT  p20 lines 1->1 size 8.00->7.75 | Accommodation fee (180 days)
 FIT  p20 lines 1->1 size 8.00->7.75 | Meal fee (130 days, KRW 4,500 per meal)
-FIT  p20 lines 1->2 size 8.00->8.00 | 1 meal/a day
-FIT  p20 lines 1->2 size 8.00->8.00 | 2 meals/a day
-FIT  p20 lines 1->2 size 8.00->8.00 | 3 meals/a day
+FIT  p20 lines 1->2 size 8.00->7.75 | 1 meal/a day
+FIT  p20 lines 1->2 size 8.00->7.75 | 2 meals/a day
+FIT  p20 lines 1->2 size 8.00->7.75 | 3 meals/a day
 FIT  p20 lines 5->7 size 7.50->7.50 | ※ Double and triple rooms may be applied for only within the
 FIT  p20 lines 1->2 size 8.00->8.00 | Choose dormitory
 FIT  p20 lines 1->2 size 8.00->7.00 | Room assignment
@@ -245,11 +298,19 @@ FIT  p21 lines 3->6 size 8.00->8.00 | ○ Enrollment: once alien registration is
 FIT  p22 lines 31->29 size 7.84->7.84 | 1. Applicants may not apply to more than one program./2. Ent
 FIT  p23 lines 2->3 size 7.50->7.50 | ※ Building locations and interior VR tour: https://www.gwang
 FIT  p23 lines 1->1 size 8.00->7.75 | Language · Country
+FIT  p23 lines 1->1 size 8.00->7.75 | Telephone
 FIT  p23 lines 1->1 size 8.00->7.75 | Language · Country
-FIT  p23 lines 1->2 size 8.00->8.00 | Mongolian & Other Countries
-FIT  p24 lines 1->1 size 10.00->9.50 | Learn hospital administration and health information systems
-FIT  p24 lines 1->2 size 7.80->6.80 | Head of/Dept.
+FIT  p23 lines 1->1 size 8.00->7.75 | Telephone
+FIT  p23 lines 1->1 size 8.00->7.75 | Chinese
+FIT  p23 lines 1->1 size 8.00->7.75 | Vietnamese
+FIT  p23 lines 1->1 size 8.00->7.75 | English
+FIT  p23 lines 1->2 size 8.00->7.75 | Mongolian & Other Countries
+FIT  p24 lines 1->1 size 10.00->6.75 | Learn hospital administration and health information systems
+FIT  p24 lines 1->1 size 7.80->6.30 | Prof. Baek Jae-seong | +82-62-670-2282 | baekis@gwangju.ac.k
+FIT  p24 lines 1->2 size 7.80->6.30 | Head of/Dept.
 FIT  p24 lines 1->1 size 7.80->6.55 | Dept. office
+FIT  p24 lines 1->1 size 7.80->6.30 | +82-62-670-2059
+FIT  p24 lines 1->1 size 8.00->7.25 | Why we recommend this department to international students
 FIT  p24 lines 1->1 size 7.80->6.75 | ① A nationally accredited curriculum: awarded the top grade,
 FIT  p24 lines 1->1 size 7.80->6.85 | Korean Accreditation Board for Health Information Management
 FIT  p24 lines 1->1 size 7.80->6.75 | ② A Korean national licence within reach: graduating student
@@ -271,7 +332,8 @@ FIT  p24 lines 3->4 size 7.80->6.05 | records and health information management,
 FIT  p24 lines 1->1 size 7.80->6.05 | - Graduate study: master’s program in Health Care
 FIT  p24 lines 1->1 size 7.80->6.05 | Management, leading to research and teaching
 FIT  p25 lines 2->2 size 15.00->12.00 | Educating capable welfare professionals/who lead community w
-FIT  p25 lines 1->2 size 7.80->6.80 | Head of/Dept.
+FIT  p25 lines 1->1 size 7.80->6.80 | Prof. Kim So-jeong | +82-10-4271-2189
+FIT  p25 lines 1->2 size 7.80->6.55 | Head of/Dept.
 FIT  p25 lines 1->1 size 7.80->6.55 | Dept. office
 FIT  p25 lines 4->4 size 7.80->6.55 | - The first university in the Gwangju-Jeonnam region to educ
 FIT  p25 lines 5->5 size 7.80->6.55 | - Programs prepare social workers and healthy-family special
@@ -279,27 +341,32 @@ FIT  p25 lines 2->3 size 7.80->6.05 | Introduction to Social Welfare, Welfare fo
 FIT  p25 lines 5->6 size 7.80->6.05 | Sangdong (Mokpo), Duam, Gakhwa and Mujin community welfare c
 FIT  p25 lines 2->3 size 7.80->6.30 | - Seo Eun-ji: Chair’s Award, Korea Youth/   Entrepreneurship
 FIT  p25 lines 1->1 size 7.80->7.55 | Field visit to Bitgoeul Senior Health Town
-FIT  p25 lines 1->2 size 7.80->7.80 | - Study visit to social welfare agencies in Japan
+FIT  p25 lines 1->1 size 7.80->6.30 | - Study visit to social welfare agencies in Japan
 FIT  p26 lines 2->2 size 15.00->13.50 | “From diets designed for each person/to safe food manufactur
-FIT  p26 lines 1->2 size 7.80->6.80 | Head of/Dept.
+FIT  p26 lines 1->1 size 7.80->6.80 | Prof. Seo Dong-ju | +82-10-9533-2473
+FIT  p26 lines 1->2 size 7.80->6.55 | Head of/Dept.
 FIT  p26 lines 1->1 size 7.80->6.55 | Dept. office
 FIT  p26 lines 7->8 size 7.80->6.80 | - Practice in the major: cook for yourself and compare how t
 FIT  p26 lines 2->3 size 7.80->6.05 | - Licences: Dietitian, Sanitarian/- National technical quali
 FIT  p26 lines 4->6 size 7.80->6.30 | - Foodservice and nutrition management: CJ Freshway, Shinseg
-FIT  p27 lines 3->3 size 10.00->8.25 | “Through theory and practice across the companion-animal ind
-FIT  p27 lines 1->2 size 7.80->6.80 | Head of/Dept.
+FIT  p27 lines 3->5 size 10.00->7.00 | “Through theory and practice across the companion-animal ind
+FIT  p27 lines 1->2 size 7.80->6.30 | Prof. Park Ji-seong | +82-62-670-2325 / Prof. Choi Hyeok | +
+FIT  p27 lines 1->2 size 7.80->6.30 | Head of/Dept.
 FIT  p27 lines 1->1 size 7.80->6.55 | Dept. office
 FIT  p27 lines 6->6 size 7.80->6.05 | - Animal shelters and animal welfare organisations/- Pet-car
 FIT  p27 lines 3->3 size 7.80->6.55 | - Art Award, University Division Level B, 5th Korea Companio
 FIT  p28 lines 2->2 size 13.00->9.50 | “Educating enterprising, creative sport professionals/who dr
-FIT  p28 lines 1->2 size 7.80->6.80 | Head of/Dept.
+FIT  p28 lines 1->1 size 7.80->6.80 | Prof. Lee Ji-hwan | +82-10-9394-7440
+FIT  p28 lines 1->2 size 7.80->6.55 | Head of/Dept.
 FIT  p28 lines 1->1 size 7.80->6.55 | Dept. office
+FIT  p28 lines 1->1 size 7.80->6.55 | +82-62-670-2491
 FIT  p28 lines 4->4 size 7.80->5.80 | Year 1: Principles of Physical Education, Sport Sociology, H
 FIT  p28 lines 6->7 size 7.80->7.80 | - First Aid/- Sport Instructor for people with disabilities,
 FIT  p28 lines 8->8 size 7.80->6.05 | Community sport instructors at the Gwangju Para Sports Counc
 FIT  p28 lines 1->1 size 7.80->7.30 | - Excellence Award, 23rd Student Functional Anatomy Contest,
 FIT  p29 lines 2->2 size 15.00->11.00 | “Educating global talent with both practical/Taekwondo skill
-FIT  p29 lines 1->2 size 7.80->6.80 | Head of/Dept.
+FIT  p29 lines 1->1 size 7.80->6.80 | Prof. Kang Gyeong-do | +82-10-9483-5948
+FIT  p29 lines 1->2 size 7.80->6.55 | Head of/Dept.
 FIT  p29 lines 1->1 size 7.80->6.55 | Dept. office
 FIT  p29 lines 2->2 size 7.80->6.05 | - Introduction to Taekwondo, Applied Movements, Coaching, Ex
 FIT  p29 lines 2->2 size 7.80->6.30 | - Taekwondo dan certification, International Instructor, Ref
@@ -308,28 +375,36 @@ FIT  p29 lines 5->4 size 7.64->5.39 | - Kim○○, 2026, Gwangsan-gu Taekwondo T
 FIT  p29 lines 5->5 size 7.80->5.55 | - MOU and exchange with Yangzhou Sports School, China; joint
 FIT  p29 lines 11->11 size 7.80->5.55 | 2025 24th Minister of Gender Equality Cup (Samcheok): 3rd (1
 FIT  p30 lines 2->2 size 13.00->10.50 | “Educating global creatives who lead K-content/and trends in
-FIT  p30 lines 1->2 size 7.80->6.80 | Head of/Dept.
+FIT  p30 lines 1->1 size 7.80->6.80 | Prof. An Hye-hyeon | +82-62-670-2589
+FIT  p30 lines 1->2 size 7.80->6.55 | Head of/Dept.
 FIT  p30 lines 1->1 size 7.80->6.55 | Dept. office
+FIT  p30 lines 1->1 size 7.80->6.55 | +82-62-670-2589
 FIT  p30 lines 2->2 size 7.80->6.05 | - Graphic design: typography, editorial design, advertising 
 FIT  p30 lines 3->3 size 7.80->6.30 | - International certificates: ACA / ACP (Adobe), GTQ Level 1
 FIT  p30 lines 7->7 size 7.80->6.30 | · Brand designer, package & advertising designer,/  publicat
 FIT  p30 lines 7->7 size 7.80->5.55 | · Leading design agencies and branding firms in/  Korea and 
 FIT  p30 lines 3->3 size 7.80->5.80 | - Grand Prize at national design competitions three years ru
 FIT  p30 lines 3->3 size 7.80->7.55 | - Exhibiting at G-STAR, Korea’s largest game and digital con
-FIT  p31 lines 1->1 size 7.80->7.05 | +82-62-670-2655
+FIT  p31 lines 1->1 size 10.00->9.25 | Educating T.I.P.S.-type designers with the professional
+FIT  p31 lines 1->2 size 7.80->6.05 | Prof. Kim Min-gyeong | +82-62-670-2838
+FIT  p31 lines 1->1 size 7.80->6.30 | +82-62-670-2655
 FIT  p31 lines 1->2 size 7.80->6.30 | Head of Dept.
-FIT  p31 lines 1->1 size 7.80->7.55 | Dept. office
-FIT  p31 lines 1->2 size 7.80->6.30 | Head of/Dept.
+FIT  p31 lines 1->1 size 7.80->6.30 | Dept. office
+FIT  p31 lines 1->2 size 7.80->6.05 | Head of/Dept.
+FIT  p31 lines 1->1 size 7.80->6.05 | Prof. Kwak U-seop | +82-62-670-2535
 FIT  p31 lines 2->2 size 7.80->6.30 | Interior Space Design I-VI, Interior Design Methodology, Int
+FIT  p31 lines 1->1 size 7.80->6.80 | - National technical certificates:
 FIT  p31 lines 3->6 size 7.80->6.80 | Interior Architecture (Industrial) Engineer, Colourist/(Indu
 FIT  p31 lines 7->7 size 7.40->5.90 | Jeon○○, 2026, Dowo E&D, site management/No○○, 2026, Design U
 FIT  p31 lines 7->7 size 7.40->6.65 | Im○○, 2025, AUBE Design, commercial spaces/Kim○○, 2024, Loca
-FIT  p31 lines 1->2 size 7.80->7.80 | Exchange with the Department of Environmental Design, Hebei 
+FIT  p31 lines 1->1 size 7.80->7.30 | Exchange with the Department of Environmental Design, Hebei 
 FIT  p31 lines 8->8 size 7.80->5.30 | - Special Prize, 18th Interni & Decor Space Design Awards/- 
 FIT  p32 lines 1->1 size 21.00->20.50 | Fashion & Jewelry Design
 FIT  p32 lines 2->2 size 15.00->10.75 | “Educating AI fashion-jewellery design creators/built on 3D 
-FIT  p32 lines 1->2 size 7.80->6.80 | Head of/Dept.
+FIT  p32 lines 1->1 size 7.80->6.80 | Prof. Hwang Ye-jin | +82-10-3185-3450
+FIT  p32 lines 1->2 size 7.80->6.55 | Head of/Dept.
 FIT  p32 lines 1->1 size 7.80->6.55 | Dept. office
+FIT  p32 lines 1->1 size 7.80->6.55 | +82-62-670-2294, +82-62-670-2707
 FIT  p32 lines 1->1 size 7.80->6.05 | - Required certificates:
 FIT  p32 lines 1->1 size 7.80->6.05 | GTQ (Photoshop/Illustrator/InDesign)
 FIT  p32 lines 1->1 size 7.80->6.05 | - Recommended certificates:
@@ -337,28 +412,41 @@ FIT  p32 lines 1->1 size 7.80->6.05 | Fashion Technical Design, Gemmologist, Jew
 FIT  p32 lines 4->4 size 7.80->7.55 | - Visits and placements at global fashion-jewellery companie
 FIT  p32 lines 7->7 size 7.80->5.30 | Yang○○, 2025 (Gold, gem processing, Gwangju Skills Competiti
 FIT  p33 lines 2->2 size 15.00->9.25 | “Educating global beauty professionals who lead the/converge
-FIT  p33 lines 1->2 size 7.80->6.80 | Head of/Dept.
+FIT  p33 lines 1->1 size 7.80->6.80 | Prof. Park Hye-seon | +82-10-9212-3414
+FIT  p33 lines 1->2 size 7.80->6.55 | Head of/Dept.
 FIT  p33 lines 1->1 size 7.80->6.55 | Dept. office
 FIT  p33 lines 2->2 size 7.80->6.05 | Korean Film Special Effects Makeup, 3D & Creative Nail Art, 
 FIT  p33 lines 3->3 size 7.80->6.55 | Beautician (general, skin, makeup, nail), Barber,/Customised
 FIT  p33 lines 2->2 size 7.80->5.55 | Comprehensive beautician licence, Secondary School/Teacher L
 FIT  p33 lines 5->5 size 7.40->5.90 | - Jeong○○, Park○○ (2026): ID Hair, Seoul/- Ko○○ (2026): ARTD
 FIT  p33 lines 5->5 size 7.40->5.90 | - Bae○○ (2024): Spa Sobe/- Chae○○ (2024): founded The Chaeum
+FIT  p33 lines 1->1 size 7.80->6.80 | Practice-based curriculum
+FIT  p33 lines 1->1 size 7.80->6.80 | Volunteer activities
 FIT  p33 lines 1->1 size 7.80->6.80 | Skills-building student circles
+FIT  p33 lines 1->1 size 7.80->6.80 | On-campus competitions
+FIT  p33 lines 1->1 size 7.80->6.80 | External awards
 FIT  p33 lines 1->1 size 7.80->6.80 | Competing at beauty festivals
-FIT  p34 lines 1->2 size 7.80->6.80 | Head of/Dept.
+FIT  p34 lines 1->1 size 7.80->6.80 | +82-62-670-2338
+FIT  p34 lines 1->2 size 7.80->6.55 | Head of/Dept.
 FIT  p34 lines 1->1 size 7.80->6.55 | Dept. office
+FIT  p34 lines 1->1 size 7.80->6.30 | Fine-art photography, advertising photography, documentary, 
 FIT  p34 lines 1->1 size 7.80->6.30 | AI image/video, post-production, virtual production, converg
+FIT  p34 lines 1->1 size 7.80->6.30 | Year 1 | Common foundation
+FIT  p34 lines 1->1 size 7.80->6.30 | Year 3 | Advanced major
 FIT  p34 lines 2->2 size 7.80->6.30 | Basic Photography Practice, Making a Video Essay,/Frame and 
 FIT  p34 lines 2->2 size 7.80->6.30 | Commercial Photography, Photo Story,/Video Content Creator W
+FIT  p34 lines 1->1 size 7.80->6.30 | Year 2 | Expanding production
+FIT  p34 lines 1->1 size 7.80->6.30 | Year 4 | Completing the work
 FIT  p34 lines 2->2 size 7.80->6.30 | Narrative Cinematography, Photographic/Communication, Colour
 FIT  p34 lines 2->2 size 7.80->6.30 | Art and Commercial Project Lab,/Documentary Seminar, Portfol
 FIT  p34 lines 2->2 size 7.80->6.30 | Preparation for GTQ and Adobe Certified Professional (ACP); 
 FIT  p34 lines 2->2 size 7.80->6.05 | Photo studios, broadcasters, media labs, video production ho
 FIT  p34 lines 2->3 size 7.80->6.05 | The department co-curated the Swiss Pavilion exhibition link
 FIT  p35 lines 2->2 size 15.00->11.25 | “Educating global aviation service/experts with hands-on ski
+FIT  p35 lines 1->1 size 7.80->6.30 | Prof. Kim Mi-jeong | +82-10-7764-0218
 FIT  p35 lines 1->2 size 7.80->6.30 | Head of Dept.
-FIT  p35 lines 1->1 size 7.80->6.55 | Dept. office
+FIT  p35 lines 1->1 size 7.80->6.30 | Dept. office
+FIT  p35 lines 1->1 size 7.80->6.55 | +82-62-670-2237
 FIT  p35 lines 1->1 size 7.80->7.60 | Year 1: Image Making, Aviation English 1·2, Service Role Pla
 FIT  p35 lines 1->1 size 7.80->7.60 | Aviation & Tourism, Cabin Service Theory, Geography, Cabin P
 FIT  p35 lines 1->1 size 7.80->7.60 | Year 2: Inflight F&B, Aviation Chinese, F&B Practice, Aviati
@@ -371,9 +459,10 @@ FIT  p35 lines 1->1 size 7.80->7.30 | - Required: TOEIC, TOEIC Speaking, Air Res
 FIT  p35 lines 3->3 size 7.80->6.30 | Cabin crew at Asiana Airlines, T’way Air, Jin Air, Parata Ai
 FIT  p35 lines 6->6 size 7.80->6.55 | The overseas experiences and global programs in this departm
 FIT  p35 lines 1->1 size 7.80->6.30 | T’way Air cabin-crew experience
-FIT  p36 lines 1->1 size 13.00->9.25 | “Learning the food cultures of the world and creative
-FIT  p36 lines 2->2 size 13.00->12.75 | culinary skills - educating global hotel,/foodservice and cu
-FIT  p36 lines 1->2 size 7.80->6.80 | Head of/Dept.
+FIT  p36 lines 1->1 size 13.00->8.50 | “Learning the food cultures of the world and creative
+FIT  p36 lines 2->2 size 13.00->8.84 | culinary skills - educating global hotel,/foodservice and cu
+FIT  p36 lines 1->1 size 7.80->6.80 | Prof. Kang Gyeong-gu | +82-62-670-2359
+FIT  p36 lines 1->2 size 7.80->6.55 | Head of/Dept.
 FIT  p36 lines 1->1 size 7.80->6.55 | Dept. office
 FIT  p36 lines 1->2 size 7.80->6.30 | Korean, Western, Chinese and Japanese cuisine, baking and pa
 FIT  p36 lines 4->4 size 7.80->6.05 | - Pastry and Bread Technician/- Culinary Industrial Engineer
@@ -381,30 +470,41 @@ FIT  p36 lines 7->7 size 7.80->6.55 | - Kitchens of five-star and tourist hotels
 FIT  p36 lines 7->7 size 7.80->5.80 | - Specialist bakeries and dessert cafés/- Coffee shops and b
 FIT  p36 lines 5->5 size 7.80->5.55 | Hotels and resorts: five-star and tourist hotels in Korea, h
 FIT  p36 lines 1->1 size 7.80->6.30 | Western cuisine practice kitchen
-FIT  p36 lines 1->1 size 7.80->6.55 | Korean cuisine practice kitchen
+FIT  p36 lines 1->1 size 7.80->6.30 | Korean cuisine practice kitchen
+FIT  p36 lines 1->1 size 7.80->6.30 | Baking and pastry room
 FIT  p36 lines 1->1 size 7.80->7.05 | Ingredient exploration circle
-FIT  p36 lines 1->1 size 7.80->7.55 | Culinary competition circle
+FIT  p36 lines 1->1 size 7.80->7.05 | Culinary competition circle
+FIT  p36 lines 1->1 size 7.80->7.05 | Culinary contest win
+FIT  p38 lines 1->1 size 13.00->11.50 | “Educating counselling experts for the
+FIT  p38 lines 1->1 size 13.00->11.50 | Fourth Industrial Revolution”
 FIT  p38 lines 1->2 size 8.00->6.75 | Head of/Dept.
-FIT  p38 lines 1->1 size 8.00->7.25 | Dept. office
+FIT  p38 lines 1->1 size 8.00->6.75 | Prof. Park Jin-yeong | +82-10-6495-0201
+FIT  p38 lines 1->1 size 8.00->6.75 | Dept. office
+FIT  p38 lines 1->1 size 8.00->7.25 | +82-62-670-2057
 FIT  p38 lines 6->6 size 7.80->5.55 | - A convergence of education and psychology, leading to a de
 FIT  p38 lines 3->3 size 7.80->6.05 | - Youth counselling: Personality Psychology, Psychological T
+FIT  p38 lines 2->2 size 7.80->6.05 | Required: Youth Counselor L3, Youth Worker L2, Lifelong Educ
 FIT  p38 lines 1->1 size 7.80->6.05 | Career Coaching Instructor L2, Senior Cognitive Play Instruc
 FIT  p38 lines 3->3 size 7.80->5.55 | - Multicultural family support centres: program planning and
 FIT  p38 lines 1->2 size 7.80->5.55 | - Lifelong education: researchers and officers at national, 
 FIT  p38 lines 9->9 size 7.80->6.80 | - Lee○○, 2017, Samsung Heavy Industries, counsellor, mental 
 FIT  p39 lines 3->3 size 10.00->8.25 | “Educating psychologists who, from a scientific understandin
+FIT  p39 lines 1->1 size 7.80->6.80 | Prof. Kim Dong-won | +82-62-670-2045
 FIT  p39 lines 1->2 size 7.80->6.80 | Head of/Dept.
-FIT  p39 lines 1->1 size 7.80->7.05 | Dept. office
+FIT  p39 lines 1->1 size 7.80->6.80 | Dept. office
+FIT  p39 lines 1->1 size 7.80->7.05 | +82-62-670-2796
 FIT  p39 lines 2->2 size 7.80->5.45 | Year 1: Intro to Psychology, Personality, Development, Art T
 FIT  p39 lines 1->1 size 7.80->5.45 | Statistics 2, Art Therapy Practice, Stress and Adaptation
 FIT  p39 lines 1->1 size 7.80->5.45 | Year 3: Psychotherapy, Testing, Clinical Psych., Practicum 1
 FIT  p39 lines 1->1 size 7.80->5.45 | Family Counseling, Positive Psychology, Contemporary Counsel
 FIT  p39 lines 1->1 size 7.80->5.45 | Year 4: Cognitive Therapy, Psychological Assessment and Prac
 FIT  p39 lines 4->5 size 7.80->6.05 | Baekam Psychiatric Hospital (Seoul); public health officer, 
-FIT  p40 lines 1->1 size 15.00->11.00 | “A home of education for the police and
+FIT  p40 lines 1->1 size 15.00->10.25 | “A home of education for the police and
 FIT  p40 lines 1->1 size 15.00->14.00 | public servants who lead the future”
+FIT  p40 lines 1->1 size 7.80->6.80 | Prof. Jeong Bo-seong | +82-62-670-2068
 FIT  p40 lines 1->2 size 7.80->6.80 | Head of/Dept.
-FIT  p40 lines 1->1 size 7.80->7.05 | Dept. office
+FIT  p40 lines 1->1 size 7.80->6.80 | Dept. office
+FIT  p40 lines 1->1 size 7.80->7.05 | +82-62-670-2637
 FIT  p40 lines 1->2 size 7.80->5.80 | Introduction to Police Science, Introduction to Law, Martial
 FIT  p40 lines 2->2 size 7.80->5.55 | - Required: Security Instructor, Korean History Proficiency 
 FIT  p40 lines 5->5 size 7.80->7.30 | Ku○○ (’17, Jeonnam PA), Lee○○ (’17, Gyeonggi South PA), Lee○
@@ -414,29 +514,49 @@ FIT  p40 lines 2->2 size 7.80->5.30 | - Master arrest and self-defence technique
 FIT  p40 lines 3->3 size 7.80->5.30 | - Mock interviews with a professor who served on police/  re
 FIT  p40 lines 2->2 size 7.80->6.05 | *Police officer/  → grow into an officer who keeps people sa
 FIT  p40 lines 4->4 size 7.80->6.05 | *Corrections, prosecution and court officials/  → public ser
-FIT  p41 lines 1->1 size 15.00->13.75 | “Educating fire-service professionals
-FIT  p41 lines 1->2 size 7.80->6.80 | Head of/Dept.
-FIT  p41 lines 1->1 size 7.80->7.05 | Dept. office
+FIT  p41 lines 1->1 size 15.00->12.75 | “Educating fire-service professionals
+FIT  p41 lines 1->2 size 7.80->6.30 | Prof. Hong Seong-un | +82-62-670-2448 / Prof. Na Uk-jeong | 
+FIT  p41 lines 1->2 size 7.80->6.30 | Head of/Dept.
+FIT  p41 lines 1->1 size 7.80->6.80 | Dept. office
+FIT  p41 lines 1->1 size 7.80->6.30 | +82-62-670-2653
 FIT  p41 lines 1->1 size 7.80->6.30 | The curriculum prepares you for national fire-safety certifi
+FIT  p41 lines 1->1 size 7.80->5.55 | ▶ Fire manager: a systematic path from fire theory to real r
 FIT  p41 lines 1->1 size 7.80->6.80 | - Introduction to Fire Science, Fire Administration, Fire Po
+FIT  p41 lines 1->1 size 7.80->5.55 | ▶ Fire engineer: the fire technology used on site
 FIT  p41 lines 1->1 size 7.80->6.80 | - Fire Mechanical Systems, Fire Electrical Systems, Hazardou
+FIT  p41 lines 1->1 size 7.80->5.55 | ① Core certificates (national)
 FIT  p41 lines 3->3 size 7.80->5.55 |  - Years 2-3: Fire Equipment Industrial Engineer, Hazardous 
+FIT  p41 lines 1->1 size 7.80->5.55 | ② Global skills certificates
 FIT  p41 lines 2->2 size 7.80->5.55 |  - Fire-service English (TOEIC, G-TELP), Computerised Accoun
 FIT  p41 lines 3->3 size 7.80->5.80 | - Safety management at sites handling hazardous materials/- 
 FIT  p41 lines 3->3 size 7.80->7.30 | - Students who want a Korean national certificate/- Students
+FIT  p41 lines 1->1 size 7.40->6.39 | Fire academy practice
 FIT  p41 lines 1->1 size 7.64->6.39 | Fire-service fitness test practice
+FIT  p41 lines 1->1 size 7.64->6.39 | Department student circle
 FIT  p42 lines 1->1 size 21.00->17.50 | Library & Information Science
-FIT  p42 lines 1->2 size 7.80->6.80 | Head of/Dept.
+FIT  p42 lines 1->1 size 10.00->8.75 | “A platform that educates professionals who optimise
+FIT  p42 lines 1->1 size 10.00->8.75 | the use of data and information through libraries
+FIT  p42 lines 1->1 size 10.00->8.75 | and can plan and run varied programs!”
+FIT  p42 lines 1->1 size 7.80->6.80 | Prof. Jeong Dae-geun | +82-62-670-2330
+FIT  p42 lines 1->2 size 7.80->5.80 | Head of/Dept.
 FIT  p42 lines 1->2 size 7.80->5.80 | Dept. office
-FIT  p42 lines 2->2 size 7.80->6.30 | - Student circles in the field: the Chaekgalpi reading-educa
+FIT  p42 lines 1->1 size 7.80->5.80 | +82-62-670-2566
+FIT  p42 lines 1->1 size 7.80->5.55 | - Department-wide workshop: once a year
+FIT  p42 lines 2->2 size 7.80->5.55 | - Student circles in the field: the Chaekgalpi reading-educa
 FIT  p42 lines 2->2 size 7.80->5.55 | - Library visits: public libraries in Gwangju and Jeonnam/- 
+FIT  p42 lines 1->1 size 7.80->5.30 | - Appointed as teacher-librarians
 FIT  p42 lines 3->3 size 7.80->5.30 | Mun○○, Park○○, Hwang○○ (Jeonnam Office of Education, 2022); 
+FIT  p42 lines 1->1 size 7.80->5.30 | - Appointed as librarian civil servants
 FIT  p42 lines 3->3 size 7.80->5.30 | Lee○○, Kang○○ (Jeonnam Office of Education, 2025); Lee○○ (So
+FIT  p42 lines 1->1 size 7.80->5.30 | - Hired by libraries and companies
 FIT  p42 lines 2->2 size 7.80->5.30 | Lee○○ (Jeonnam Science University Library, 2022); Jeong○○ (A
 FIT  p42 lines 4->4 size 7.80->6.05 | - 2022: 20 students earned the Book Curator certificate/- 20
 FIT  p42 lines 5->7 size 7.80->7.30 | - Librarian civil servants; the National Library of Korea,/ 
-FIT  p43 lines 1->2 size 7.88->6.88 | Head of/Dept.
-FIT  p43 lines 1->1 size 7.88->7.13 | Dept. office
+FIT  p43 lines 1->1 size 10.00->7.50 | “Creative business experts for the Fourth Industrial Revolut
+FIT  p43 lines 1->2 size 7.88->6.13 | Head of/Dept.
+FIT  p43 lines 1->2 size 7.88->6.13 | Prof. Kim Jeong-hun | +82-62-670-2371 / Prof. Nam A-yeong | 
+FIT  p43 lines 1->1 size 7.88->6.88 | Dept. office
+FIT  p43 lines 1->1 size 7.88->6.13 | +82-62-670-2632
 FIT  p43 lines 2->3 size 7.80->6.55 | Data Analysis and AI-based Management, Principles of Marketi
 FIT  p43 lines 2->2 size 7.88->5.63 | Management Consultant, ERP Information Manager, Social Surve
 FIT  p43 lines 7->7 size 7.72->5.72 | - Kim○○, 2025, National Health Insurance Service,/   public 
@@ -446,17 +566,23 @@ FIT  p43 lines 2->3 size 7.80->6.80 | Large companies (Samsung, LG), financial/i
 FIT  p43 lines 5->5 size 7.80->6.30 | # Activities the MZ generation wants/ - Start-up circle → in
 FIT  p43 lines 6->6 size 7.80->5.30 | # Maximising employment competitiveness/ - A practice-led cu
 FIT  p44 lines 2->2 size 13.00->8.75 | “Educating accounting and tax professionals for/AI-ERP infor
+FIT  p44 lines 1->1 size 7.80->6.80 | Prof. Shin Chun-u | +82-10-7174-8163
 FIT  p44 lines 1->2 size 7.80->6.80 | Head of/Dept.
-FIT  p44 lines 1->1 size 7.80->7.05 | Dept. office
+FIT  p44 lines 1->1 size 7.80->6.80 | Dept. office
+FIT  p44 lines 1->1 size 7.80->7.05 | +82-62-670-2595
 FIT  p44 lines 3->4 size 7.80->5.80 | - Professional: Certified Public Accountant, Certified Tax A
 FIT  p44 lines 1->1 size 7.80->7.05 | ERP Information Manager (accounting, HR, logistics, producti
 FIT  p44 lines 2->2 size 7.80->5.80 | - National technical: Computerised Accounting Operator/- Pri
 FIT  p44 lines 2->2 size 7.80->5.80 | - Textbook support for first-year students/- Support from th
 FIT  p44 lines 1->1 size 6.86->6.11 | Visit to the Korea Exchange (KRX)
+FIT  p44 lines 1->1 size 6.86->6.11 | Visit: Korean Tax Accountants
+FIT  p44 lines 1->1 size 6.86->6.11 | Visit to Douzone ICT Group
 FIT  p45 lines 2->2 size 15.00->11.75 | “Educating global K-business talent/to lead the age of AI”
-FIT  p45 lines 1->2 size 7.88->6.88 | Head of/Dept.
-FIT  p45 lines 1->1 size 7.88->7.13 | Dept. office
-FIT  p45 lines 6->6 size 7.80->7.05 | ① Trade practice: the essentials of import and export, A to 
+FIT  p45 lines 1->2 size 7.88->6.63 | Head of/Dept.
+FIT  p45 lines 1->1 size 7.88->6.63 | Prof. Kim Hyeon-jong | +82-62-670-2352, +82-10-5602-0007
+FIT  p45 lines 1->1 size 7.88->6.88 | Dept. office
+FIT  p45 lines 6->6 size 7.80->5.80 | ① Trade practice: the essentials of import and export, A to 
+FIT  p45 lines 1->1 size 7.80->5.80 | ⑦ Local content: discovering a region’s own heritage and res
 FIT  p45 lines 1->1 size 7.80->5.80 | ⑧ Overseas market research: practical marketing and trade sk
 FIT  p45 lines 2->2 size 7.72->7.22 | - Retail: CJ Logistics, Coupang, BGF Retail, GS Retail, Hari
 FIT  p45 lines 2->2 size 7.72->7.22 | - Public bodies and associations: aT, Korea Power Exchange, 
@@ -466,56 +592,83 @@ FIT  p46 lines 1->1 size 21.00->20.50 | Architectural Engineering
 FIT  p46 lines 1->1 size 13.00->11.00 | “Educating construction engineers strong in
 FIT  p46 lines 1->1 size 13.00->11.00 | theory, practice and advanced technology”
 FIT  p46 lines 1->2 size 7.88->6.88 | Head of/Dept.
-FIT  p46 lines 1->1 size 7.88->7.13 | Dept. office
+FIT  p46 lines 1->1 size 7.88->6.88 | Dept. office
 FIT  p46 lines 1->2 size 7.80->6.05 | Building structures and design; construction and constructio
 FIT  p46 lines 3->3 size 7.80->5.80 | - Construction firms: Namhae E&C, Gold Class, Jeil E&C, Taey
 FIT  p46 lines 1->1 size 7.80->6.80 | Grand Prize: Kim Gwon-hui and Kim Geon-hwi
+FIT  p46 lines 1->1 size 7.80->6.80 | Company visits
 FIT  p47 lines 2->2 size 13.00->10.25 | “Educating hands-on software developers and/AI specialists f
-FIT  p47 lines 1->1 size 7.80->6.55 | +82-62-670-2648
+FIT  p47 lines 1->1 size 7.80->6.30 | Prof. Lee Ik-hun | +82-10-4271-2189
+FIT  p47 lines 1->1 size 7.80->6.30 | +82-62-670-2648
 FIT  p47 lines 1->2 size 7.80->6.30 | Head of Dept.
-FIT  p47 lines 1->1 size 7.80->7.55 | Dept. office
+FIT  p47 lines 1->1 size 7.80->6.30 | Dept. office
 FIT  p47 lines 1->2 size 7.80->6.30 | Head of/Dept.
+FIT  p47 lines 1->1 size 7.80->6.30 | Prof. Seo Jae-hyeon | +82-10-2030-3660
 FIT  p47 lines 3->3 size 7.80->5.30 | [AI and application software] AI/SW developers at IT firms i
+FIT  p47 lines 1->1 size 7.80->5.30 | (KEPCO KDN, KISA and others), cyber investigation and counte
+FIT  p47 lines 1->1 size 7.80->6.30 | [Teaching centred on software, AI and digital transformation
 FIT  p47 lines 3->3 size 7.80->6.30 | - A curriculum for software and data talent/- Courses centre
+FIT  p47 lines 1->1 size 7.80->6.30 | [Excellent facilities]
 FIT  p47 lines 3->3 size 7.80->6.30 | - Well-equipped, comfortable labs funded by national project
+FIT  p47 lines 1->1 size 7.80->6.30 | [Industry partnerships and field practice]
 FIT  p47 lines 4->4 size 7.80->6.30 | - Partners including AWS, NHN Cloud, URP, Daesang ICT, Witch
 FIT  p47 lines 3->3 size 7.80->7.05 | - 2025 Capstone Design Grand Prize [integrated monitoring of
 FIT  p48 lines 1->1 size 15.00->11.00 | “Educating future energy specialists
+FIT  p48 lines 1->1 size 7.80->6.80 | Prof. Jeong Seong-in
 FIT  p48 lines 1->2 size 7.80->6.80 | Head of/Dept.
-FIT  p48 lines 1->1 size 7.80->7.05 | Dept. office
+FIT  p48 lines 1->1 size 7.80->6.80 | Dept. office
 FIT  p48 lines 1->2 size 7.80->6.05 | Electromagnetics, Circuit Theory, Power Engineering, Electri
 FIT  p48 lines 2->2 size 7.80->6.55 | KEPCO, Korea Hydro & Nuclear Power, Korea Atomic Energy Rese
-FIT  p48 lines 1->1 size 7.80->7.30 | Visit to KEPCO headquarters
+FIT  p48 lines 1->1 size 7.80->7.05 | Visit to KEPCO headquarters
+FIT  p48 lines 1->1 size 7.80->7.05 | Department retreat
 FIT  p48 lines 1->1 size 7.80->7.05 | Global Challenge in Germany
 FIT  p48 lines 1->1 size 7.40->6.90 | KIEE Capstone Design Contest
 FIT  p49 lines 1->1 size 13.00->9.75 | “There is no future without civil engineering -
 FIT  p49 lines 1->1 size 13.00->9.75 | roads, tunnels, water supply, infrastructure”
 FIT  p49 lines 1->2 size 7.80->6.80 | Head of/Dept.
-FIT  p49 lines 1->1 size 7.80->7.05 | Dept. office
+FIT  p49 lines 1->1 size 7.80->6.80 | Dept. office
+FIT  p49 lines 1->1 size 7.80->7.05 | +82-62-670-2650
 FIT  p49 lines 2->2 size 7.80->5.55 | Civil Engineer, Concrete Engineer, Surveying & Geospatial In
+FIT  p49 lines 1->1 size 7.80->6.55 | UTC Vietnam exchange
 FIT  p49 lines 1->1 size 7.80->6.55 | Japanese Geotechnical Society
+FIT  p49 lines 1->1 size 7.80->6.55 | Hiroshima Univ. exchange
 FIT  p49 lines 1->1 size 7.80->7.55 | Civil Engineering award (1)
 FIT  p49 lines 1->1 size 7.80->7.55 | Civil Engineering award (2)
+FIT  p49 lines 1->1 size 7.80->7.55 | Field visit class
 FIT  p50 lines 1->1 size 21.00->13.75 | Mechanical & Automotive Engineering
-FIT  p50 lines 1->1 size 13.00->9.50 | “Educating hands-on engineers who can design and
-FIT  p50 lines 2->1 size 13.00->9.50 | control mechanical and mobility systems”
+FIT  p50 lines 1->1 size 13.00->8.00 | “Educating hands-on engineers who can design and
+FIT  p50 lines 2->1 size 13.00->8.00 | control mechanical and mobility systems”
+FIT  p50 lines 1->1 size 7.80->6.80 | Prof. Park Chang-gyu | +82-10-7535-7019
 FIT  p50 lines 1->2 size 7.80->6.80 | Head of/Dept.
-FIT  p50 lines 1->1 size 7.80->7.05 | Dept. office
+FIT  p50 lines 1->1 size 7.80->6.80 | Dept. office
+FIT  p50 lines 1->1 size 7.80->7.05 | +82-62-670-2051, +82-62-670-2279
 FIT  p50 lines 7->7 size 7.80->6.05 | - Year 1: General Mathematics, Engineering Mathematics, Basi
+FIT  p50 lines 1->1 size 7.80->6.80 | [Mechanical & design]
+FIT  p50 lines 1->1 size 7.80->6.80 | [Automotive]
+FIT  p50 lines 1->1 size 7.80->6.80 | [Quality & safety]
 FIT  p50 lines 9->9 size 7.80->7.55 | - General Machinery/- Machine Design/- Mould Engineer/- Weld
 FIT  p50 lines 4->8 size 7.80->6.80 | - Automotive Maintenance Engineer / Industrial/- Automotive 
 FIT  p50 lines 4->9 size 7.80->7.80 | - Electrical Engineer / Industrial / Technician/- Electronic
 FIT  p50 lines 2->2 size 7.80->6.55 | KEPCO, Korea Hydro & Nuclear Power, Korea Atomic Energy Rese
 FIT  p52 lines 2->2 size 13.00->8.75 | “The first step to challenge and/achievement - find your maj
+FIT  p52 lines 1->1 size 7.80->6.80 | Prof. Oh Seon-a
 FIT  p52 lines 1->2 size 7.80->6.80 | Head of/Dept.
-FIT  p52 lines 1->1 size 7.80->7.05 | Dept. office
+FIT  p52 lines 1->1 size 7.80->6.80 | Dept. office
 FIT  p52 lines 1->1 size 7.80->6.30 | Educating global content talent who find the right major on 
 FIT  p52 lines 1->1 size 7.80->6.30 | Almost any department the student wishes
+FIT  p52 lines 1->1 size 7.80->6.30 | [Common courses]
 FIT  p52 lines 1->1 size 7.80->6.30 | GU KOREAN, A Journey into K-Media, Basic Korean for Understa
+FIT  p52 lines 1->1 size 7.80->6.30 | [Main courses in the K-Culture major]
 FIT  p52 lines 6->6 size 7.80->6.30 | - K-POP and contemporary Korean society: how popular culture
+FIT  p52 lines 1->1 size 7.80->6.30 | 01 Foundations and exploring majors
 FIT  p52 lines 2->2 size 7.80->6.30 | Discussion, presentation and writing classes, together with 
+FIT  p52 lines 1->1 size 7.80->6.30 | 02 Solid advising and support
 FIT  p52 lines 2->2 size 7.80->6.30 | Support covers dormitory life, mentoring and career advice, 
+FIT  p52 lines 1->1 size 7.80->6.30 | 03 Choosing the major that fits
 FIT  p52 lines 2->2 size 7.80->6.30 | After exploring several fields, students move on to the depa
+FIT  p52 lines 1->1 size 7.80->6.30 | 04 Learner-centred teaching
 FIT  p52 lines 1->1 size 7.80->6.30 | Courses and activities are experience-based and matched to e
+FIT  p52 lines 1->1 size 7.80->7.55 | School activities
 FIT  p52 lines 1->1 size 6.84->5.84 | Korean culture experience
 FIT  p52 lines 1->1 size 7.80->7.55 | With entrepreneurs
+FIT  p52 lines 1->1 size 7.80->7.55 | Major seminar
