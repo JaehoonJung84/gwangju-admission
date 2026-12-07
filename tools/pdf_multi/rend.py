@@ -302,9 +302,12 @@ def layout_lines(c, tx, in_table, F, fixed=None):
 
     # 큰 제목(14pt 이상)이 원래 한 줄이면 한 줄로 둔다 — 두 줄로 흘리면
     # 엇갈려 앉힌 제목 짜임이 무너지고 윗줄과 겹친다. 0.7배까지 줄여 본다.
-    if n0 == 1 and nseg == 1 and size >= 14.0:
+    # 표 밖의 한 줄짜리 칸도 되도록 한 줄로 둔다(0.80배까지). 두 줄로 접히면 굵은
+    # 머리줄과 이어지는 줄이 한 줄에 뒤섞여 '서식 오류' 처럼 보인다(35쪽 교과목).
+    if n0 == 1 and nseg == 1 and (size >= 14.0 or not in_table):
+        floor1 = 0.50 if size >= 14.0 else 0.80
         s = size
-        while s >= size * 0.50 - 0.001:
+        while s >= size * floor1 - 0.001:
             lines = wrap(tx, font, s, avail)
             # 낱말 하나(예: 'Graduate')는 접히지 않으므로 너비도 같이 봐야 한다
             if len(lines) == 1 and not wide(lines, s):
@@ -553,47 +556,58 @@ def run(tag, lang, out=None):
             fc = forced.get(id(c))
             return fc[0] if fc is not None else layout_lines(c, tx, it, F)[0]
 
+        natural = {id(c): nat(c, tx, it) for c, tx, it in tcells}
+        target = {}
+
         def unify(lst):
+            """한 묶음을 가장 작은 칸에 맞춘다. 혼자 유난히 작은 칸은 빼고 센다 —
+            열 하나 때문에 나머지 열 칸이 다 쪼그라드는 것을 막는다."""
             if len(lst) < 2:
                 return
-            sz0 = min(c['size'] for c, _s in lst)
-            tgt = max(min(s for _c, s in lst), round(sz0 * COLFLOOR, 2))
+            sz0 = min(c['size'] for c in lst)
+            sizes = sorted(natural[id(c)] for c in lst)
+            k = 1 if (len(lst) >= 4 and sizes[1] - sizes[0] > 0.9) else 0
+            tgt = max(sizes[k], round(sz0 * COLFLOOR, 2))
             if tgt >= sz0 - 0.01:
                 return
-            for c, s in lst:
-                if s > tgt + 0.01:
-                    o = forced.get(id(c))
-                    forced[id(c)] = (tgt, o[1] if o else None)
+            for c in lst:
+                if natural[id(c)] > tgt + 0.01:
+                    old = target.get(id(c))
+                    target[id(c)] = tgt if old is None else min(old, tgt)
 
-        # 한 열은 '왼끝이 같은 칸' 으로 묶는다 — 아래 칸이 옆 열까지 합쳐져 있어도
-        # (전형 '선발기준' 줄처럼) 보기에는 같은 열이므로 크기를 맞춰야 한다.
         # 디자인 자체가 7.8pt·8.0pt 로 섞여 있는 자리가 있다(전형절차 상자) —
-        # 0.5pt 단위로 뭉뚱그려 한 묶음으로 본다.
+        # 0.5pt 단위로 뭉뚱그려 한 묶음으로 본다. 두 가름(열·줄)은 서로 영향을 주지
+        # 않게 '본래 크기' 로만 재고, 마지막에 둘 중 작은 쪽을 쓴다.
         for keyf, need_row in (
-                (lambda c: (round(c['cell'][0] / 2.0),), False),                  # 한 열
+                (lambda c: (round(c['cell'][0] / 2.0),), False),                   # 한 열
                 (lambda c: (round(c['row'][0], 1), round(c['row'][1], 1)), True)):  # 한 줄
             grp = {}
             for c, tx, it in tcells:
                 if need_row and not it:
                     continue
-                # 굵기는 키에 넣지 않는다 — 표의 머리글·첫 열만 굵게 쓴 자리가 많은데,
-                # 굵은 칸을 따로 재면 그 열만 9pt 로 남아 표가 두 크기로 갈린다.
-                grp.setdefault(keyf(c) + (round(c['size'] * 2) / 2,), [])                    .append((c, nat(c, tx, it)))
+                # 글자 빛깔도 열쇠에 넣는다 — 머리글 띠(흰 글자)는 본문과 다른 덩이다.
+                # 안 그러면 '평가내용' 머리글만 본문에 끌려 내려가 머리글 줄이 어긋난다.
+                grp.setdefault(keyf(c) + (round(c['size'] * 2) / 2, c['color']), []).append(c)
             for lst in grp.values():
                 if need_row:
                     unify(lst)
                     continue
                 # 한 쪽에 표가 둘 있으면 왼끝이 같아도 다른 표다 — 위아래로 이어지는
                 # 덩이끼리만 묶는다(전형일정 표와 전형기준 표가 한 크기로 엮이던 것).
-                lst.sort(key=lambda t: t[0]['bbox'][1])
+                lst.sort(key=lambda c: c['bbox'][1])
                 run = [lst[0]]
                 for cur in lst[1:]:
-                    prev = run[-1][0]
-                    if cur[0]['bbox'][1] - prev['bbox'][3] > max(30.0, 3.0 * prev['size']):
+                    prev = run[-1]
+                    if cur['bbox'][1] - prev['bbox'][3] > max(30.0, 3.0 * prev['size']):
                         unify(run)
                         run = []
                     run.append(cur)
                 unify(run)
+        for c, tx, it in tcells:
+            t = target.get(id(c))
+            if t is not None:
+                o = forced.get(id(c))
+                forced[id(c)] = (t, o[1] if o else None)
         # ② 쪽 안의 짧은 이름표(학과 이름·사진 설명)도 크기를 하나로
         bysz = {}
         for c, tx in todo:
@@ -637,4 +651,21 @@ def run(tag, lang, out=None):
             else:
                 n, n0, size = draw_cell(page, c, tx, F)
             if n != n0 or abs(size - c['size']) > 0.01:
-                report.appen
+                report.append('FIT  p%d lines %d->%d size %.2f->%.2f | %s'
+                              % (pi + 1, n0, n, c['size'], size, tx[:60].replace('\n', '/')))
+    try:
+        post = importlib.import_module('post_' + tag)
+    except ImportError:
+        post = None
+    if post is not None:
+        post.apply(doc, lang)
+
+    path = out or ('out_%s_%s.pdf' % (tag, lang))
+    doc.save(path, garbage=4, deflate=True)
+    io.open('report_%s_%s.txt' % (tag, lang), 'w', encoding='utf-8').write('\n'.join(report))
+    print('saved', path, 'issues', len(report),
+          'miss', sum(1 for r in report if r.startswith('MISS')))
+
+
+if __name__ == '__main__':
+    run(sys.argv[1], sys.argv[2])

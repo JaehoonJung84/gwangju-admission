@@ -1,0 +1,30 @@
+p12  ci2   줄 2 -> 3  10.00->10.00  폭 119.3 | Khoảnh khắc tuổi trẻ tỏa sáng, chính là Đại học Gwangju!
+p19  ci59  줄 3 -> 4  7.50->7.25  폭 332.0 | ※ Học bổng thành tích tính theo thang 4.5, không phân biệt năm học, dự
+p22  ci2   줄 31 -> 32  7.84->5.59  폭 323.0 | 1. Thí sinh không được dự tuyển đồng thời từ hai đơn vị tuyển sinh trở
+p24  ci24  줄 5 -> 7  7.80->6.30  폭 314.1 | - Chứng chỉ quốc gia (có thể thi): Quản lý Thông tin Y tế (giấy phép c
+p24  ci31  줄 2 -> 3  7.80->5.30  폭 145.7 | viên bệnh nhân nước ngoài, bộ phận viện phí· / thẩm định bảo hiểm, công 
+p24  ci33  줄 3 -> 5  7.80->4.80  폭 145.1 | quản lý bệnh án·thông tin y tế, bệnh viện có vốn / đầu tư Hàn Quốc tại n
+p25  ci18  줄 2 -> 3  7.80->6.05  폭 314.1 | Nhập môn phúc lợi xã hội, Phúc lợi người cao tuổi, Phúc lợi người khuy
+p25  ci21  줄 5 -> 6  7.80->6.55  폭 313.6 | TT Phúc lợi XH Sangdong Mokpo, TT Duam, TT Gakhwa, Hội đồng Phúc lợi X
+p26  ci12  줄 7 -> 8  7.80->6.80  폭 313.6 | - Thực hành chuyên ngành: tự nấu và so sánh vị, kết cấu thay đổi ra sa
+p26  ci15  줄 2 -> 3  7.80->6.05  폭 312.9 | - Chứng chỉ hành nghề: Chuyên viên dinh dưỡng, Chuyên viên vệ sinh / - C
+p26  ci18  줄 4 -> 5  7.80->6.80  폭 312.9 | - Quản lý suất ăn·dinh dưỡng: CJ Freshway, Shinsegae Food, Pulmuone Fo
+p27  ci2   줄 3 -> 4  10.00->8.50  폭 218.4 | “Đào tạo nhân lực thực hành dẫn dắt / ngành thú cưng toàn cầu qua lý thu
+p29  ci15  줄 4 -> 6  7.64->5.39  폭 153.4 | - Jo○○, TN 2024, Đội Taekwondo TP Chuncheon Gangwon / - Kim○○, TN 2024, 
+p29  ci16  줄 5 -> 4  7.64->5.14  폭 150.4 | - Kim○○, TN 2026, Đội Taekwondo quận Gwangsan Gwangju / - Oh○○, TN 2026,
+p30  ci12  줄 3 -> 4  7.80->6.80  폭 313.6 | - Chứng chỉ quốc tế (dùng toàn cầu): ACA / ACP (chứng chỉ quốc tế của 
+p31  ci13  줄 2 -> 3  7.80->6.05  폭 309.8 | Thiết kế không gian nội thất I~VI, Phương pháp luận thiết kế nội thất,
+p31  ci29  줄 8 -> 12  7.80->7.80  폭 200.3 | - Giải Đặc biệt Triển lãm Thiết kế Không gian lần 18 (Interni & Decor)
+p32  ci11  줄 3 -> 5  7.80->6.80  폭 163.7 | Lý thuyết thiết kế, Thiết kế kỹ thuật thời trang, Rhino CAD, Thiết kế 
+p33  ci9   줄 2 -> 3  7.80->6.30  폭 313.6 | Hóa trang đặc biệt điện ảnh Hàn, Nail art 3D và sáng tạo, Sáng tạo vid
+p38  ci16  줄 2 -> 3  7.80->5.80  폭 313.6 | Chứng chỉ quốc gia bắt buộc: Tư vấn viên TTN cấp 3, Hướng dẫn viên TTN
+p39  ci9   줄 2 -> 3  7.80->5.30  폭 313.6 | Năm 1: Nhập môn tâm lý học, Tâm lý nhân cách, Tâm lý phát triển, Trị l
+p40  ci28  줄 3 -> 4  7.80->6.05  폭 143.1 | - Phỏng vấn thử với giảng viên từng là giám khảo tuyển cảnh sát / - Mời 
+p41  ci20  줄 2 -> 3  7.80->6.30  폭 311.7 |  - Tiếng Anh PCCC toàn cầu (TOEIC, G-TELP), Kế toán máy cấp 2 /    * Điề
+p41  ci23  줄 3 -> 4  7.80->5.80  폭 135.7 | - Doanh nghiệp kiểm tra·bảo trì thiết bị PCCC / - Doanh nghiệp thiết kế·
+p43  ci22  줄 3 -> 4  7.80->6.80  폭 153.1 | Nhiều giải thưởng cuộc thi (marketing·khởi / nghiệp·chiến lược), vận hàn
+p43  ci23  줄 2 -> 3  7.80->6.55  폭 151.5 | Tập đoàn lớn (Samsung, LG...), tổ chức tài chính, / doanh nghiệp nhà nướ
+p43  ci26  줄 5 -> 8  7.80->6.05  폭 153.1 | # Tăng cường hoạt động thế hệ MZ yêu thích /  - CLB khởi nghiệp → trải n
+p44  ci12  줄 3 -> 4  7.80->6.05  폭 313.6 | - Chứng chỉ hành nghề: Kiểm toán viên công chứng, Đại lý thuế, Tư vấn 
+p45  ci18  줄 2 -> 3  7.72->5.47  폭 313.6 | - Tập đoàn và công ty phân phối: CJ Logistics, Coupang, BGF Retail (CU
+p50  ci16  줄 9 -> 13  7.80->5.80  폭 103.5 | - KS cơ khí tổng hợp / KS công nghiệp / - KS thiết kế máy / KS công nghi

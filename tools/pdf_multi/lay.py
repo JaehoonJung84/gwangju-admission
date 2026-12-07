@@ -30,6 +30,24 @@ def cuts_for(page):
     return out
 
 
+def img_cuts(page):
+    """사진·QR·마스코트 같은 그림도 글월을 막는 벽이다 — 번역문이 길어지면 그 밑으로
+    기어들어가 글자가 가려진다(학과 쪽 머리말·교수 연락처).
+
+    줄 단위로 재면 그림에 걸친 줄과 안 걸친 줄의 칸 경계가 달라져 한 문단이 쪼개진다.
+    그래서 칸을 다 묶은 뒤에 덩이째로 좁힌다. 쪽 너비의 60% 가 넘는 큰 그림은 배경이다.
+    """
+    out = []
+    lim = 0.6 * page.rect.width
+    for im in page.get_image_info():
+        r = im['bbox']
+        if not (4 < r[2] - r[0] <= lim) or r[3] - r[1] < 4:
+            continue
+        out.append((round(r[0], 2), r[1], r[3]))
+        out.append((round(r[2], 2), r[1], r[3]))
+    return out
+
+
 def hcuts_for(page):
     """가로 괘선: (y, x0, x1) — 줄 사이에 끼면 다른 칸이다."""
     out = []
@@ -251,7 +269,10 @@ def cells_of(page):
     for (L, R), lst in col.items():
         if len(lst) < 3 or all(c['align'] == 'C' for c in lst):
             continue
-        tol = max(3.0, 0.06 * (R - L))
+        # 디자인에서 가운데 맞춤을 준 열이라도 글자 폭 때문에 좌우 여백이 몇 pt 씩
+        # 어긋난다 — 너무 빡빡하게 보면 열 전체가 왼쪽 맞춤으로 떨어지고, 긴 이름
+        # 하나 때문에 열 전체가 6pt 로 쪼그라든다('표준입학허가서 발급' 줄).
+        tol = max(4.0, 0.10 * (R - L))
         ok = True
         for c in lst:
             gl, gr = c['bbox'][0] - L, R - c['bbox'][2]
@@ -266,9 +287,24 @@ def cells_of(page):
     flow(cells, hcuts)
     # 괘선이 없어 칸의 오른끝이 쪽 여백까지 열려 있으면, 옆 단 글월을 덮어쓴다.
     # 세로로 겹치면서 오른쪽에 있는 다른 칸의 왼끝까지로 좁힌다.
+    icuts = img_cuts(page)
     for c in cells:
         c['cell0'] = c['cell']          # 괘선으로 잡은 본래 경계(표 안인지 가릴 때 쓴다)
         L, R = c['cell']
+        for x, y0, y1 in icuts:         # 그림에 가리지 않게 덩이째 좁힌다
+            if y1 <= c['bbox'][1] + 1 or y0 >= c['bbox'][3] - 1:
+                continue
+            if x >= c['bbox'][2] - 0.6:
+                R = min(R, x)
+            elif x <= c['bbox'][0] + 0.6:
+                L = max(L, x)
+        # 글월 '옆' 에서 오른쪽으로 뻗는 장식 가로줄도 벽이다 — 9쪽 'HAPPY' 처럼
+        # 글자 높이 한가운데를 지나는 줄에 번역문이 길어지면 줄 위에 덧찍힌다.
+        for y, a, b in hcuts:
+            if b - a < 20 or not (c['bbox'][1] + 0.5 < y < c['bbox'][3] - 0.5):
+                continue
+            if a > c['bbox'][2] - 0.6:
+                R = min(R, a)
         for o in cells:
             if o is c or o['bbox'][0] < c['bbox'][2] - 0.5:
                 continue
@@ -328,7 +364,7 @@ def row_bounds(hcuts, bbox, cell, size=8.0):
 
 
 # 글머리·번호로 새 항목이 시작되는 자리
-MARK = re.compile(r'^\s*(?:[①-⑳○●■□▶▷◆◇★☆※•▪\-–]|\d{1,2}[.)]|\(\d{1,2}\))')
+MARK = re.compile(r'^\s*(?:[①-⑳○●■□▶▷◆◇★☆※•▪\-–]|[Ⅰ-Ⅻⅰ-ⅻ]+\s*[.)]|\d{1,2}[.)]|\(\d{1,2}\))')
 
 
 def flow(cells, hcuts):

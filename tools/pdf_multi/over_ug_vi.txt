@@ -1,3 +1,5 @@
-p5   over  30.5>29.3 sz25.00 n1->1 | Ước mơ và tương lai,
-p5   over  30.5>29.3 sz25.00 n1->1 | và hình ảnh rạng rỡ của bạn!
-p49  over   9.5>8.5 sz7.80 n1->1 | GS. Kang Gyeong-o
+p4   over  43.0>38.4 sz35.25 n1->1 | Chào mừng đến với
+p5   over  30.5>29.3 sz25.00 n1->1 | Ước mơ & Tương lai -
+p5   over  30.5>29.3 sz25.00 n1->1 | Hình ảnh rạng rỡ của bạn!
+p9   over  39.7>34.2 sz16.75 n1->2 | Hạnh phúc tại
+p49  over   9.5>8.5 sz7.80 n1->1 | GS. Kang Gyeong-o | +82-10-7194-4751

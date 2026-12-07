@@ -6,9 +6,9 @@
 
 T = {
  # ── 3쪽 CONTENTS
- 'HELLO 광주대학교': 'HELLO Đại học Gwangju',
- 'CHALLENGE 광주대학교': 'CHALLENGE Đại học Gwangju',
- 'HAPPY 광주대학교': 'HAPPY Đại học Gwangju',
+ 'HELLO 광주대학교': 'Chào mừng đến với Đại học Gwangju',
+ 'CHALLENGE 광주대학교': 'Bứt phá cùng Đại học Gwangju',
+ 'HAPPY 광주대학교': 'Hạnh phúc tại Đại học Gwangju',
  'Ⅰ. 전형일정': 'Ⅰ. Lịch tuyển sinh',
  'Ⅱ. 전형방법': 'Ⅱ. Phương thức tuyển sinh',
  'Ⅲ. 지원자격': 'Ⅲ. Điều kiện dự tuyển',
@@ -19,7 +19,7 @@ T = {
  'Ⅷ. 기숙사': 'Ⅷ. Ký túc xá',
  'Ⅸ. 기타사항': 'Ⅸ. Các vấn đề khác',
  'Ⅹ. 유의사항': 'Ⅹ. Lưu ý',
- 'ⅩⅠ. 캠퍼스 안내': 'ⅩⅠ. Bản đồ trường',
+ 'ⅩⅠ. 캠퍼스 안내': 'ⅩⅠ. Giới thiệu khuôn viên trường',
  'ⅩⅡ. 학과소개': 'ⅩⅡ. Giới thiệu các ngành',
 
  # ── 4~5쪽 연혁
@@ -27,17 +27,17 @@ T = {
  '김인곤 설립자': 'Người sáng lập 김인곤',
  '김혁종 총장님 취임식': 'Lễ nhậm chức Hiệu trưởng 김혁종',
  '대학의 문을 열다!': 'Mở cánh cửa đại học!',
- '“광주경상전문대학 개교”': '“Khai giảng Cao đẳng Kinh Thương Gwangju”',
+ '“광주경상전문대학 개교”': '“Khai giảng Cao đẳng Kinh tế - Thương mại Gwangju”',
  '4년제 대학으로 도약!': 'Vươn lên thành đại học 4 năm!',
  '“광주개방대학 승격”': '“Nâng cấp thành Đại học Mở Gwangju”',
  '일반종합 대학으로 도약!': 'Vươn lên thành đại học tổng hợp!',
  '“광주대학교 탄생”': '“Đại học Gwangju ra đời”',
  '제5대 총장 김혁종 박사 취임': 'TS. 김혁종 nhậm chức Hiệu trưởng thứ 5',
  '“취업·창업중심 교육명문대학으로 도약”': '“Vươn lên thành đại học danh tiếng lấy việc làm·khởi nghiệp làm trọng tâm”',
- '꿈 미래를,': 'Ước mơ và tương lai,',
- '너의 멋진 모습을!': 'và hình ảnh rạng rỡ của bạn!',
+ '꿈 미래를,': 'Ước mơ & Tương lai -',
+ '너의 멋진 모습을!': 'Hình ảnh rạng rỡ của bạn!',
  '미래를 품은 당신의 빛, 기업가정신 광주대학교':
-   'Ánh sáng của bạn ôm trọn tương lai - Tinh thần khởi nghiệp, Đại học Gwangju',
+   'Ánh sáng của bạn ôm trọn tương lai, Đại học Gwangju với tinh thần Doanh Nhân',
  '김동진 총장님 취임식': 'Lễ nhậm chức Hiệu trưởng 김동진',
  '송숙남 이사장님 취임식': 'Lễ nhậm chức Chủ tịch HĐQT 송숙남',
  '제10대 총장 김동진 박사 취임': 'TS. 김동진 nhậm chức Hiệu trưởng thứ 10',
@@ -47,14 +47,17 @@ T = {
  '제5대 이사장 송숙남 교수 취임': 'GS. 송숙남 nhậm chức Chủ tịch HĐQT thứ 5',
 
  # ── 6~7쪽 단과대학 및 학과소개
- '단과대학 및 학과소개': 'Các khoa và ngành đào tạo',
+ 'HELLO': 'Chào mừng đến với',
+ 'CHALLENGE': 'Bứt phá cùng',
+ 'HAPPY': 'Hạnh phúc tại',
+ '단과대학 및 학과소개': 'Các trường trực thuộc và ngành đào tạo',
  '보건복지 대학': 'Khoa Y tế\n- Phúc lợi',
  '문화산업 대학': 'Khoa Công\nnghiệp VH',
  '인문사회 과학대학': 'Khoa KH\nNhân văn XH',
  '공과 대학': 'Khoa\nKỹ thuật',
  'AI앙트십 대학': 'Khoa AI\nKhởi nghiệp',
  '보건행정학과★': 'Quản trị Y tế★',
- '반려동물보건산업학과': 'Công nghiệp Thú cưng',
+ '반려동물보건산업학과': 'Công nghiệp Y tế Thú cưng',
  '사회복지학부': 'Phúc lợi xã hội',
  '식품영양학과 응급구조학과': 'Dinh dưỡng thực phẩm\nCấp cứu ngoại viện',
  '스포츠과학부 태권도학과': 'Khoa học thể thao\nTaekwondo',
@@ -83,15 +86,15 @@ T = {
 
  # ── 8쪽 국가지원사업
  '국가지원사업 실적': 'Thành tích các dự án nhà nước',
- '국가지원으로': 'Đại học phát triển',
- '성장하는 대학!': 'nhờ hỗ trợ nhà nước!',
+ '국가지원으로': 'Ngôi trường phát triển',
+ '성장하는 대학!': 'cùng sự hỗ trợ từ nhà nước!',
  '고용노동부': 'Bộ Việc làm và Lao động',
- '대학일자리 플러스사업': 'Dự án Việc làm Đại học PLUS',
+ '대학일자리 플러스사업': 'Dự án Plus Việc làm Đại học',
  '사회적기업가육성사업': 'Dự án bồi dưỡng doanh nhân xã hội',
  '광주청년일자리스테이션': 'Trạm việc làm thanh niên Gwangju',
  '교육부': 'Bộ Giáo dục',
  '대학혁신지원사업 A등급': 'Dự án hỗ trợ đổi mới đại học - Hạng A',
- '지역혁신중심대학 지원사업': 'Dự án đại học trung tâm đổi mới vùng',
+ '지역혁신중심대학 지원사업': 'Dự án Hỗ trợ Đại học Trọng điểm Đổi mới Địa phương (RISE)',
  '대학기관평가인증대학': 'Đại học được kiểm định đánh giá cơ sở',
  '국가장학금지원대학': 'Đại học được hỗ trợ học bổng nhà nước',
  '첨단산업 인재양성 부트캠프': 'Bootcamp đào tạo nhân lực ngành công nghệ cao',
@@ -106,7 +109,7 @@ T = {
    'Gangjin 2025 - Dự án phát huy di sản quốc gia Hyanggyo·Seowon',
  '함께라서 더 즐겁고, 매일매일이 새로운 우리들의': 'Vui hơn vì có nhau, mỗi ngày đều mới mẻ -',
  '캠퍼스 라이프!': 'Cuộc sống sinh viên của chúng mình!',
- '2025 외국인 유학생 제주도 문화탐방': '2025 Du khảo văn hóa đảo Jeju dành cho du học sinh',
+ '2025 외국인 유학생 제주도 문화탐방': '2025 Trải nghiệm văn hóa tại đảo Jeju dành cho Du học sinh',
  '우리들의 Global Campus Life': 'Global Campus Life\ncủa chúng mình',
  '2025 기회균형 프로그램(K-역사속으로)': '2025 Chương trình cân bằng cơ hội (Bước vào lịch sử Hàn Quốc)',
  '2026 전남 기업 탐방 및 지역 사회공헌 플로깅 봉사활동':
@@ -153,13 +156,13 @@ T = {
  '2027. 1. 21.(목)': '21/01/2027 (T5)',
  '2027. 1. 4.(월) ∼ 1. 8.(금)': '04/01/2027 (T2) ~ 08/01 (T6)',
  '2027. 1. 25.(월) ∼ 1. 29.(금)': '25/01/2027 (T2) ~ 29/01 (T6)',
- '등록금 납부 및 제출서류 확인 후 발급': 'Cấp sau khi nộp học phí và xác minh hồ sơ',
+ '등록금 납부 및 제출서류 확인 후 발급': 'Cấp sau khi nộp học phí và kiểm tra hồ sơ đã nộp',
  '2027. 1월 ∼ 2월': 'Tháng 1 ~ tháng 2/2027',
  '2027. 3. 2.(화)': '02/3/2027 (T3)',
  '※ 모든 일정은 한국 시간(KST) 기준 ※ 원서 및 제출서류는 접수 마감일까지 본교에 도착한 것에 한하여 접수 ※ 아포스티유·영사확인 원본 서류는 합격 후 등록기간까지 제출 가능 ※ 면접 일시 및 방법은 지원자에게 개별 안내 ※ 세부일정은 전형 진행 상황에 따라 변동 및 추가모집 가능':
    '※ Mọi mốc thời gian theo giờ Hàn Quốc (KST)\n'
    '※ Hồ sơ chỉ được tiếp nhận nếu đến Nhà trường trước hạn chót nhận hồ sơ\n'
-   '※ Bản gốc có Apostille · chứng nhận lãnh sự có thể nộp đến hết thời hạn nhập học sau khi trúng tuyển\n'
+   '※ Bản gốc có xác nhận Apostille hoặc hợp pháp hóa lãnh sự có thể nộp đến hết thời hạn làm thủ tục đăng ký sau khi trúng tuyển\n'
    '※ Thời gian và hình thức phỏng vấn được thông báo riêng cho từng thí sinh\n'
    '※ Lịch chi tiết có thể thay đổi theo tiến độ tuyển sinh và có thể tuyển bổ sung',
  '전형방법': 'Phương thức tuyển sinh',
@@ -241,7 +244,7 @@ T = {
  '순번': 'STT',
  '비고': 'Ghi chú',
  '○ 지원서, 유학계획서, 자기소개서, 유학경비 부담 서약서 ○ 개인정보 수집·이용·제공 동의서':
-   '○ Đơn dự tuyển, kế hoạch du học, bản giới thiệu bản thân, cam kết chi trả chi phí\n'
+   '○ Đơn dự tuyển, kế hoạch học tập, bản giới thiệu bản thân, bản cam kết chi trả chi phí du học\n'
    '○ Giấy đồng ý thu thập·sử dụng·cung cấp thông tin cá nhân',
  '입학지원서 (본교 소정양식)': 'Đơn xin nhập học (mẫu của Nhà trường)',
  '여권 사본 및 여권용 사진 2매': 'Bản sao hộ chiếu và 2 ảnh thẻ',
@@ -256,8 +259,8 @@ T = {
  '○ 국내 체류자에 한함': '○ Chỉ áp dụng với người đang cư trú tại Hàn Quốc',
  '○ (신입학) 고등학교 졸업(예정)증명서 및 전 학년 성적증명서 ○ (편입학) 전문대학 이상 졸업(학위)증명서 및 성적증명서, 4년제 대학 재학자는 수료증명서 포함 ○ 아포스티유 또는 재외공관 영사인증 원본, 중국은 학력인증보고서 ○ 접수 시 사본 제출, 원본은 합격 후 등록기간까지 제출 가능 ○ 베트남은 고등학교 졸업시험 응시 증명서로 졸업(예정)증명서 대체 가능 (졸업 후 졸업증명서 제출)':
    '○ (Nhập học mới) Bằng (hoặc giấy chứng nhận dự kiến) tốt nghiệp THPT và học bạ\n'
-   '○ (Chuyển tiếp) Bằng (học vị) và bảng điểm cao đẳng trở lên;\n'
-   '   SV đang học đại học 4 năm nộp thêm giấy xác nhận hoàn thành\n'
+   '○ (Chuyển tiếp) Bằng tốt nghiệp/học vị từ cao đẳng trở lên và bảng điểm\n'
+   '   (đang học đại học 4 năm: kèm giấy chứng nhận hoàn thành/quá trình học tập)\n'
    '○ Bản gốc có Apostille hoặc chứng nhận lãnh sự;\n'
    '   Trung Quốc nộp báo cáo xác minh học lực\n'
    '○ Nộp bản sao khi dự tuyển, bản gốc nộp đến hết thời hạn nhập học\n'
@@ -270,7 +273,7 @@ T = {
  '○ 재직증명서: 근무처 발행 (자영업자는 사업자등록증 사본으로 갈음) ○ 수입증명서: 최근 1년간 소득금액 확인 서류 ○ 입학 지원일로부터 3개월 이내 발급분':
    '○ Giấy xác nhận công tác: do nơi làm việc cấp\n   (hộ kinh doanh: bản sao giấy phép kinh doanh)\n'
    '○ Giấy chứng minh thu nhập: tài liệu xác nhận thu nhập 1 năm gần nhất\n'
-   '○ Cấp trong vòng 3 tháng tính từ ngày nộp đơn',
+   '○ Bản cấp trong vòng 3 tháng tính từ ngày nộp hồ sơ dự tuyển',
  '부모 재직증명서 및 수입증명서': 'Giấy xác nhận công tác và thu nhập của cha mẹ',
  '○ 해당자에 한함 (TOPIK 성적증명서 등) ※ 지원하는 차수의 원서접수 시작일 기준으로 유효기간 이내여야 함':
    '○ Chỉ áp dụng với người có (chứng chỉ TOPIK...)\n※ Phải còn hiệu lực tính đến ngày bắt đầu\n   nhận hồ sơ của đợt dự tuyển',
@@ -320,7 +323,7 @@ T = {
  '기계자동차공학부': 'Kỹ thuật Cơ khí - Ô tô',
  '보건행정학부': 'Quản trị Y tế',
  '산업디자인학과': 'Thiết kế Công nghiệp',
- '패션주얼리디자인학부': 'TK Thời trang - Trang sức',
+ '패션주얼리디자인학부': 'Thiết kế Thời trang - Trang sức',
  '사진영상학과': 'Nhiếp ảnh - Hình ảnh',
  '청소년상담·평생교육학과': 'Tư vấn TTN - GD thường xuyên',
  '건축학부': 'Kiến trúc',
@@ -388,7 +391,7 @@ T = {
    '○ Sinh viên mới·chuyển tiếp có thể chọn ở ký túc xá hoặc ở ngoài\n'
    '○ Khi đăng ký ở phải nộp「Giấy xác nhận xét nghiệm lao」\n'
    '○ Bắt buộc ăn tối thiểu 1 bữa/ngày (phải nộp tiền ăn ít nhất 1 bữa)\n'
-   '○ Người ở phải tuân thủ nội quy ký túc xá (đăng trên trang web); vi phạm sẽ bị trừ điểm và có thể bị buộc rời KTX',
+   '○ SV ở KTX phải tuân thủ nội quy KTX (đăng trên website KTX); vi phạm có thể bị trừ điểm phạt và buộc rời KTX',
  '2. 기간 및 비용': '2. Thời gian và chi phí',
  '○ 기간: 2027년 2월말 입국 시 ∼ 2027. 8. 27.(금)':
    '○ Thời gian: từ khi nhập cảnh cuối tháng 2/2027 ~ 27/8/2027 (T6)',
@@ -402,7 +405,7 @@ T = {
  '※ 2인실·3인실은 잔여 객실 범위 내에서만 신청 가능하며, 초과 시 신청 불가 ※ 최소 1일 1식 식비(585,000원) 의무 납부, 식당 현장 구매 시 1식 5,500원 ※ 식당은 주말 및 명절 연휴 미운영 ※ 식수 변경은 개강 초 식수변경기간에만 가능하며, 이후 변경·환불 불가 (일정 추후 공지) ※ 기간은 학사일정에 따라 변경 가능하며, 이에 따라 관리비·식비도 변동 가능':
    '※ Phòng 2·3 người chỉ đăng ký được trong phạm vi phòng còn trống; vượt quá sẽ không nhận\n'
    '※ Bắt buộc nộp tiền ăn tối thiểu 1 bữa/ngày (585.000 KRW); mua trực tiếp tại nhà ăn là 5.500 KRW/bữa\n'
-   '※ Nhà ăn không hoạt động vào cuối tuần và dịp lễ Tết\n'
+   '※ Nhà ăn không hoạt động vào cuối tuần và ngày lễ\n'
    '※ Chỉ được đổi số bữa ăn trong thời gian đổi bữa đầu học kỳ; sau đó không đổi·không hoàn tiền\n'
    '※ Thời gian có thể thay đổi theo lịch học, kéo theo phí quản lý·tiền ăn cũng có thể thay đổi',
  '3. 입사절차': '3. Quy trình vào ký túc xá',
@@ -445,14 +448,15 @@ T = {
 
  # ── 22쪽 유의사항
  '1. 지원자는 두 개 이상의 모집단위에 중복 지원 불가 2. 원서의 기재 사항은 모두 정확히 입력하여야 하며, 입력 착오·누락·오기 및 제출서류 미비로 발생하는 불이익은 지원자 본인 부담 3. 기재 사항이 사실과 다르거나 입학사정에 중대한 영향을 미칠 사항을 사전에 고지하지 않은 경우 합격 취소 4. 입학사정에 사용된 전형자료에 주요 사항의 누락·허위·부정이 확인될 경우 입학 전후를 불문하고 합격 및 입학 취소, 재학 중이라도 부정한 방법으로 입학한 사실이 드러나면 입학 허가 취소 5. 제4호에 따라 입학 허가가 취소된 경우 납부한 등록금은 반환하지 않음 6. 입학성적 및 평가 내용은 공개하지 않음 7. 제출한 원서 및 서류는 합격 여부와 관계없이 반환하지 않으므로, 비자 신청 등에 필요한 서류는 별도 준비 필요 8. 필수 제출서류를 기한 내 제출하지 않을 경우 면접 대상에서 제외하고 불합격 처리하며, 합격 후 확인된 경우 합격(입학) 무효 처리 9. 졸업예정증명서 제출자는 입학 전까지 졸업증명서를 제출하여야 함 10. 원서접수가 완료(전형료 결제 및 입금)된 후에는 지원을 취소할 수 없으며 전형료는 반환하지 않음 11. 등록기간 내 등록금 미납 시 합격 취소 12. 등록을 포기하려는 경우 학기 개시일 7일 전까지 국제협력처에 등록 포기 의사를 통보 13. 복수 대학 합격 시 1개 대학에만 등록하여야 하며, 이중학적은 금지되므로 학기 개시일(2027. 3. 2.) 이전에 타 대학 학적을 정리하여야 함 (위반 시 입학 취소) 14. 사증(비자) 발급 거부 또는 체류자격 변경 불허로 입국하지 못한 경우 입학 허가 취소, 등록금은 본교 규정에 따라 반환 15. 신입생은 입학 후 첫 학기 휴학 불가 16. 원서접수 후 TOPIK 급수 상승 시 면접심사 전까지 성적증명서를 제출하여야 장학금 산정에 반영 17. 번역공증·아포스티유·영사확인 등 인증 절차는 해당 발급기관에 문의 18. 등록금 및 장학금은 본교 규정에 따름 19. 연락처는 전형 기간 중 연락 가능한 것으로 정확히 기재하여야 하며, 연락처 오류로 인한 안내 미수신의 불이익은 지원자 본인 부담 20. 본 요강의 국문본과 다국어 번역본의 내용이 서로 다를 경우 국문본을 우선 적용 21. 본 요강에 명시되지 않은 사항은 본교 학사 관련 규정 및 「외국인 유학생 입학 시행세칙」에 따르며, 그 밖의 사항은 국제협력처가 정함 22. 문의: 062-670-2855(중국), 2779(베트남), 2569(몽골 및 기타 국가), 2858(영어)':
-   '1. Thí sinh không được dự tuyển đồng thời từ hai ngành trở lên\n'
+   '1. Thí sinh không được dự tuyển đồng thời từ hai đơn vị tuyển sinh trở lên\n'
    '2. Mọi thông tin trong đơn phải khai chính xác; thiệt hại do khai sai·thiếu sót·nhầm lẫn và hồ sơ\n'
    '    không đầy đủ do thí sinh tự chịu\n'
    '3. Nếu thông tin khai không đúng sự thật, hoặc không báo trước những điều ảnh hưởng lớn đến\n'
    '    việc xét tuyển, kết quả trúng tuyển sẽ bị hủy\n'
-   '4. Nếu phát hiện hồ sơ xét tuyển có thiếu sót·gian dối·gian lận ở nội dung quan trọng thì hủy\n'
-   '    trúng tuyển và nhập học bất kể trước hay sau nhập học; đang học mà phát hiện cũng bị hủy\n'
-   '5. Trường hợp bị hủy giấy phép nhập học theo mục 4, học phí đã nộp không được hoàn lại\n'
+   '4. Nếu phát hiện hồ sơ xét tuyển có thiếu sót, khai man hoặc gian lận ở các nội dung trọng yếu\n'
+   '    thì sẽ bị hủy kết quả trúng tuyển và hủy nhập học bất kể trước hay sau khi nhập học; kể cả khi\n'
+   '    đang theo học, nếu phát hiện nhập học bằng phương thức gian lận thì sẽ bị hủy giấy phép nhập học\n'
+   '5. Trường hợp bị hủy giấy phép nhập học theo khoản 4, học phí đã nộp không được hoàn lại\n'
    '6. Không công bố điểm xét tuyển và nội dung đánh giá\n'
    '7. Đơn và hồ sơ đã nộp không hoàn trả bất kể kết quả, vì vậy hãy chuẩn bị riêng giấy tờ cần\n'
    '    cho việc xin visa\n'
@@ -461,24 +465,24 @@ T = {
    '9. Người nộp giấy chứng nhận dự kiến tốt nghiệp phải nộp bằng tốt nghiệp trước khi nhập học\n'
    '10. Sau khi hoàn tất nộp hồ sơ (đã thanh toán lệ phí) thì không được hủy và lệ phí không hoàn lại\n'
    '11. Không nộp học phí trong thời hạn sẽ bị hủy trúng tuyển\n'
-   '12. Nếu muốn từ bỏ nhập học, phải báo cho Phòng HTQT trước ngày bắt đầu học kỳ 7 ngày\n'
-   '13. Nếu trúng tuyển nhiều trường chỉ được nhập học 1 trường; cấm hai học tịch, phải xóa học tịch\n'
+   '12. Nếu muốn từ bỏ đăng ký nhập học, phải báo cho Phòng HTQT trước ngày bắt đầu học kỳ 7 ngày\n'
+   '13. Nếu trúng tuyển nhiều trường chỉ được nhập học 1 trường; cấm hai học tịch (học song song hai trường), phải xóa\n'
    '      ở trường khác trước ngày bắt đầu học kỳ (02/3/2027) (vi phạm sẽ bị hủy nhập học)\n'
    '14. Nếu không nhập cảnh được do bị từ chối cấp visa hoặc không được chuyển đổi tư cách lưu trú\n'
    '      thì hủy nhập học, học phí hoàn theo quy định của Nhà trường\n'
    '15. Sinh viên mới không được bảo lưu trong học kỳ đầu tiên\n'
    '16. Nếu TOPIK tăng cấp sau khi nộp hồ sơ, phải nộp chứng chỉ trước vòng phỏng vấn mới được xét học bổng\n'
-   '17. Các thủ tục chứng thực như dịch công chứng·Apostille·chứng nhận lãnh sự xin liên hệ cơ quan cấp\n'
+   '17. Các thủ tục chứng thực như dịch công chứng·Apostille·hợp pháp hóa lãnh sự xin liên hệ cơ quan cấp\n'
    '18. Học phí và học bổng theo quy định của Nhà trường\n'
    '19. Thông tin liên lạc phải ghi chính xác và liên lạc được trong thời gian tuyển sinh; thiệt hại do\n'
    '      sai thông tin dẫn đến không nhận được thông báo do thí sinh tự chịu\n'
    '20. Nếu bản tiếng Hàn và bản dịch các ngôn ngữ khác khác nhau, áp dụng bản tiếng Hàn\n'
-   '21. Những điều không nêu trong thông báo này theo học quy của Nhà trường và「Quy định chi tiết\n'
+   '21. Những điều không nêu trong thông báo này theo các quy định liên quan đến học vụ của Nhà trường và「Quy định chi tiết\n'
    '      về nhập học của du học sinh」; các vấn đề khác do Phòng HTQT quyết định\n'
    '22. Liên hệ: 062-670-2855 (Trung Quốc), 2779 (Việt Nam), 2569 (Mông Cổ và các nước khác), 2858 (tiếng Anh)',
 
  # ── 23쪽 캠퍼스 안내
- '캠퍼스 안내': 'Bản đồ khuôn viên trường',
+ '캠퍼스 안내': 'Giới thiệu khuôn viên trường',
  '※ 건물 위치 및 내부 VR 보기: https://www.gwangju.ac.kr/page/?site=pvr&mn=871 ※ 주소: (61743) 전남광주통합특별시 남구 효덕로 277 광주대학교 국제협력처':
    '※ Vị trí tòa nhà và xem VR bên trong: https://www.gwangju.ac.kr/page/?site=pvr&mn=871\n'
    '※ Địa chỉ: (61743) Phòng Hợp tác Quốc tế, ĐH Gwangju, 277 Hyodeok-ro, Nam-gu, Jeonnam-Gwangju',
@@ -506,3 +510,13 @@ T.update(fix_ug.table('vi'))
 T = {k: kname.fix(v) for k, v in T.items()}   # 값에 남은 한글 사람이름만 로마자로
 # 광주은행의 영문 이름은 Kwangju Bank 다
 T = {k: v.replace('Ngân hàng Gwangju', 'Ngân hàng Kwangju') for k, v in T.items()}
+
+
+# ── 검수 메모(2026-12-07) 56번: 29쪽 4번 칸은 '수상 이력' 이 아니라 국제교류 내용이다.
+#    국문 열쇠가 5번 칸과 똑같아 자리로 집어 따로 적는다.
+OVER = {
+ ('ug', 29, 17): 'Hợp tác quốc tế · Giao lưu',
+ # 9쪽 'HAPPY' 자리는 오른쪽에서 장식 가로줄이 글자 한가운데로 들어온다 — 두 칸으로 나눠 적는다
+ ('ug', 9, 0): 'Hạnh phúc',
+ ('ug', 9, 1): 'tại Đại học Gwangju',
+}

@@ -5,7 +5,7 @@ T = {
  # ══ 24쪽 보건행정학과
  '한국 병원의 행정과 의료정보 시스템을 배워,': 'Học hành chính và hệ thống thông tin y tế của bệnh viện Hàn Quốc,',
  '한국과 모국의 병원·헬스케어 분야에서 활약하는 글로벌 보건의료 전문가로!':
-   'trở thành chuyên gia y tế toàn cầu hoạt động trong lĩnh vực\nbệnh viện·chăm sóc sức khỏe ở Hàn Quốc và quê nhà!',
+   'trở thành chuyên gia y tế · chăm sóc sức khỏe toàn cầu\nhoạt động tại Hàn Quốc và quê nhà!',
  '백재성 교수 | 062-670-2282 | baekis@gwangju.ac.kr':
    'GS. 백재성 | 062-670-2282 | baekis@gwangju.ac.kr',
  '입학담당': 'Tuyển sinh',
@@ -34,11 +34,11 @@ T = {
  '(한국어트랙)으로 진학할 수 있습니다.': 'tại Sau đại học ĐH Gwangju (hệ tiếng Hàn).',
  '취득 가능 자격증': 'Chứng chỉ có thể lấy',
  '- 국가면허(도전) : 보건의료정보관리사 - 한국 의료기관의 의무기록·보건의료정보 관리 전문가 면허 - 병원 실무 자격증 : 병원행정사(원무·병원 행정), 건강보험사(건강보험 실무), 보험심사청구관리사 (진료비 청구·심사), 병원코디네이터(환자 응대·진료 안내), 국제의료관광코디네이터(외국인 환자 유치·지원) - 의료정보·데이터 자격증 : 의료정보IT관리사(의료정보시스템 관리), 컴퓨터활용능력, 데이터분석 준전문가(ADsP), 빅데이터분석기사':
-   '- Chứng chỉ quốc gia (có thể thi): Quản lý Thông tin Y tế - chứng chỉ chuyên gia quản lý bệnh án·thông tin y tế\n'
+   '- Chứng chỉ quốc gia (có thể thi): Quản lý Thông tin Y tế (giấy phép chuyên gia quản lý hồ sơ bệnh án & thông tin y tế tại cơ sở y tế Hàn Quốc)\n'
    '- Chứng chỉ thực hành bệnh viện: Hành chính bệnh viện, Bảo hiểm y tế, Quản lý thẩm định·thanh toán bảo hiểm\n'
    '  (thanh toán·thẩm định viện phí), Điều phối viên bệnh viện, Điều phối viên du lịch y tế quốc tế\n'
-   '- Chứng chỉ thông tin·dữ liệu y tế: Quản lý IT thông tin y tế, Tin học ứng dụng, Phân tích dữ liệu\n'
-   '  bán chuyên (ADsP), Kỹ sư phân tích dữ liệu lớn',
+   '- Chứng chỉ thông tin·dữ liệu y tế: Quản lý IT thông tin y tế, Tin học ứng dụng, Chuyên viên Sơ cấp\n'
+   '  Phân tích Dữ liệu (ADsP), Kỹ sư phân tích dữ liệu lớn',
  '주요과목': 'Môn học chính',
  '의학용어, 해부생리학, 질병및의료행위분류, 보건의료정보관리학, 보건의료데이터관리, 보건 의료통계, 병원경영학, 서비스경영, 건강보험이론및실무':
    'Thuật ngữ y học, Giải phẫu sinh lý, Phân loại bệnh và thủ thuật y tế, Quản lý thông tin y tế,\nQuản lý dữ liệu y tế, Thống kê y tế, Quản trị bệnh viện, Quản trị dịch vụ, Lý thuyết và thực hành BHYT',
@@ -48,7 +48,7 @@ T = {
    'viên bệnh nhân nước ngoài, bộ phận viện phí·\nthẩm định bảo hiểm, công ty thu hút bệnh nhân\nnước ngoài, doanh nghiệp IT·dữ liệu y tế',
  '- 모국에서 : 병원 행정관리 및 의무기록·보건': '- Tại quê nhà: quản lý hành chính bệnh viện và',
  '의료정보 관리, 한국 의료기관의 해외 진출 병원, 의료관광 에이전시·의료 통역, 한국계 제약·의료 기기·헬스케어 기업 현지 법인':
-   'quản lý bệnh án·thông tin y tế, bệnh viện Hàn Quốc\nở nước ngoài, công ty du lịch y tế·phiên dịch y tế,\npháp nhân địa phương của doanh nghiệp dược·\nthiết bị y tế·chăm sóc sức khỏe Hàn Quốc',
+   'quản lý bệnh án·thông tin y tế, bệnh viện có vốn\nđầu tư Hàn Quốc tại nước sở tại, công ty du lịch y tế·phiên dịch y tế,\npháp nhân địa phương của doanh nghiệp dược·\nthiết bị y tế·chăm sóc sức khỏe Hàn Quốc',
  '- 진학 : 광주대학교 대학원 보건의료관리학과': '- Học tiếp: ngành Quản lý Y tế, Sau đại học',
  '석사과정 진학 후 연구·교육 분야로 성장': 'ĐH Gwangju, phát triển sang nghiên cứu·giảng dạy',
  '현장견학 및 의료기관 탐방': 'Tham quan thực tế và khảo sát cơ sở y tế',
@@ -115,7 +115,7 @@ T = {
 
  # ══ 27쪽 반려동물보건산업학과
  '“반려동물 미용·행동훈련·건강관리·동물복지 등 반려동물 산업 전반의 이론과 실습으로 글로벌 반려동물 산업을 이끌어갈 현장 실무형 전문인재 양성”':
-   '“Qua lý thuyết và thực hành toàn diện về làm đẹp·huấn luyện\nhành vi·chăm sóc sức khỏe·phúc lợi động vật, đào tạo nhân lực\nthực hành dẫn dắt ngành thú cưng toàn cầu”',
+   '“Đào tạo nhân lực thực hành dẫn dắt\nngành thú cưng toàn cầu qua lý thuyết và thực hành\ntoàn diện về làm đẹp, huấn luyện hành vi,\nchăm sóc sức khỏe và phúc lợi động vật”',
  '박지성 교수 | 062-670-2325 / 최혁 교수ㅣ 062-670-2634':
    'GS. 박지성 | 062-670-2325 / GS. 최혁ㅣ062-670-2634',
  '주요 과목': 'Môn học chính',
@@ -123,7 +123,7 @@ T = {
    '- Thú cưng học\n- Khoa học sự sống động vật\n- Phúc lợi động vật và pháp quy\n- Lý thuyết và thực hành grooming',
  '- 동물기초훈련학 및 실습 - 동물매개치료학 - 동물보건외과학 및 실습 - 동물병원실무 및 실습':
    '- Huấn luyện cơ bản động vật và thực hành\n- Trị liệu có hỗ trợ của động vật\n'
-   '- Ngoại khoa thú y và thực hành\n- Thực hành tại bệnh viện thú y',
+   '- Ngoại khoa điều dưỡng thú y & thực hành\n- Nghiệp vụ bệnh viện thú y & thực hành',
  '- 반려동물 미용 분야: 애견미용사, 반려견스타일리스트 - 반려동물 행동·훈련 분야: 반려견지도사, 훈련사 - 반려동물 관리 분야: 반려동물종합관리사, 펫시터 - 동물매개활동 분야: 동물매개치유사, 동물매개심리치료사 - 동물산업 분야: 축산기능사':
    '- Làm đẹp thú cưng: Thợ làm đẹp chó cảnh, Stylist thú cưng\n'
    '- Hành vi·huấn luyện: Huấn luyện viên chó cảnh, Người huấn luyện\n'
@@ -146,9 +146,9 @@ T = {
    '- Học sau đại học các ngành thú y·y học·khoa học sự sống·\n'
    '  tài nguyên động vật trong và ngoài nước',
  '- 제5회 한국반려동물예술문화 미용대회 대학부 레벨 B 예술상 수상 - 제6회 한국반려동물예술문화 미용대회 대학부 레벨 B 신인예술상 수상 - 제10회 리케이배 펫 아트 페스티벌 위그 K-OPEN 펫그루밍 부문 장려상 수상':
-   '- Giải Nghệ thuật, bảng đại học Level B, Cuộc thi làm đẹp thú cưng lần 5\n'
-   '- Giải Tân binh nghệ thuật, bảng đại học Level B, cuộc thi lần 6\n'
-   '- Giải Khuyến khích hạng mục Wig K-OPEN Pet Grooming, Pet Art Festival Cúp LIKEI lần 10',
+   '- Đạt Giải Nghệ thuật, bảng đại học Level B, Cuộc thi Tạo mẫu & Văn hóa Nghệ thuật Thú cưng Hàn Quốc lần thứ 5\n'
+   '- Đạt Giải Nghệ thuật Tân binh, bảng đại học Level B, Cuộc thi Tạo mẫu & Văn hóa Nghệ thuật Thú cưng Hàn Quốc lần thứ 6\n'
+   '- Đạt Giải Khuyến khích hạng mục Wig K-OPEN Pet Grooming tại Lễ hội Nghệ thuật Thú cưng Cúp Lee K lần thứ 10',
 
  # ══ 28쪽 스포츠과학부
  '“스포츠와 기술의 만남(융합)을 견인하는 진취적이고 창의적인 스포츠 인재 양성”':
@@ -157,7 +157,7 @@ T = {
  '교과과정': 'Chương trình học',
  '1학년 : 체육원리, 스포츠사회학, 한국체육사, 스포츠윤리학, 축구 2학년 : 뉴스포츠, 스포츠교육학, 운동생리학, 크로스핏, 태권도 3학년 : 골프, 스포츠경기분석, 스포츠마케팅, 스포츠심리학, 수상스포츠 4학년 : 스포츠창업론, 응급처치와 테이핑, 축구코칭론, 스포츠현장실습, 피지컬트레이닝':
    'Năm 1: Nguyên lý thể dục, Xã hội học thể thao, Lịch sử thể dục Hàn Quốc, Đạo đức thể thao, Bóng đá\n'
-   'Năm 2: Thể thao mới, Giáo dục học thể thao, Sinh lý vận động, CrossFit, Taekwondo\n'
+   'Năm 2: Thể thao mới (New Sports), Giáo dục học thể thao, Sinh lý vận động, CrossFit, Taekwondo\n'
    'Năm 3: Golf, Phân tích thi đấu, Marketing thể thao, Tâm lý thể thao, Thể thao dưới nước\n'
    'Năm 4: Khởi nghiệp thể thao, Sơ cứu và băng dán, Huấn luyện bóng đá, Thực tập, Thể lực',
  '취득 자격증': 'Chứng chỉ có thể lấy',
@@ -167,7 +167,7 @@ T = {
  '- 응급처치 자격증 - 장애인·유소년·노인 스포츠지도사 - 스포츠윤리지도사 자격증 - 스포츠테이핑 자격증 - 축구심판 자격증 - 스포츠경영관리사':
    '- Chứng chỉ sơ cứu\n- HLV thể thao cho người khuyết tật·thiếu nhi·người cao tuổi\n'
    '- Chứng chỉ HLV đạo đức thể thao\n- Chứng chỉ băng dán thể thao\n- Chứng chỉ trọng tài bóng đá\n'
-   '- Quản lý kinh doanh thể thao',
+   '- Chuyên viên Quản lý Kinh doanh Thể thao',
  '주요 취업 사례': 'Việc làm tiêu biểu',
  '광주광역시 장애인 체육회 생활체육지도자, 광주광역시 북구 체육회 생활체육지도자, 전라남도 영암군 체육회 생활체육지도자, 용인삼성생명블루밍스 농구선수, 대전하나시티즌 축구선수, 국립공주대학교 체육진흥원(국민체력100) 건강운동관리사, 청담제일정형외과 운동처방사 - 홍○○, 2020년 졸업, 현재 광주광역시 장애인 체육회, 생활체육지도자 - 김○○, 2021년 졸업, 현재 광주광역시 북구 체육회, 생활체육지도자 - 박○○, 2022년 졸업, 현재 전라남도 영암군 체육회, 생활체육지도자 - 강○○, 2022년 졸업, 현재 용인삼성생명블루밍스, 농구선수 - 서○○, 2023년 졸업, 현재 서울시 청담 제일 정형외과, 운동처방사':
    'HLV thể thao đại chúng Hội Thể thao Người khuyết tật Gwangju, Hội Thể thao Buk-gu Gwangju,\n'
@@ -179,14 +179,14 @@ T = {
    '- 강○○, tốt nghiệp 2022, Yongin Samsung Life Blueminx, cầu thủ bóng rổ\n'
    '- 서○○, tốt nghiệp 2023, BV Chỉnh hình Cheongdam Jeil Seoul, chuyên viên kê đơn vận động',
  '- 제26회 운동사 대회, 2025 운동학 학술대회에서 제23회 대학생 기능해부학 경시대회 우수상':
-   '- Giải Xuất sắc cuộc thi Giải phẫu chức năng sinh viên lần 23 tại Đại hội Vận động học 2025',
+   '- Đạt Giải Xuất sắc Cuộc thi Giải phẫu chức năng sinh viên lần 23 tại Hội nghị Học thuật Vận động học 2025 và Đại hội Chuyên viên Vận động lần 26',
 
  # ══ 29쪽 태권도학과
  '“태권도 실기 능력과 이론적 지식을 겸비한 글로벌 인재 양성”':
    '“Đào tạo nhân tài toàn cầu có cả\nkỹ năng thực hành và kiến thức lý luận Taekwondo”',
  '강경도 교수 | 010 9483 5948': 'GS. 강경도 | 010 9483 5948',
  '- 태권도개론, 태권도응용동작, 태권도코칭론, 익스트림태권도, 태권도겨루기론, 태권도격파술, 태권도공연기획, 종합실기, 현장실습':
-   '- Nhập môn Taekwondo, Động tác ứng dụng, Huấn luyện, Taekwondo mạo hiểm, Lý thuyết đối kháng,\n  Kỹ thuật công phá, Dàn dựng biểu diễn, Thực hành tổng hợp, Thực tập hiện trường',
+   '- Nhập môn Taekwondo, Động tác ứng dụng, Lý thuyết huấn luyện Taekwondo, Taekwondo mạo hiểm, Lý thuyết đối kháng,\n  Kỹ thuật công phá Taekwondo, Dàn dựng biểu diễn, Thực hành tổng hợp, Thực tập hiện trường',
  '- 태권도단증 취득, 태권도국제사범자격증, 심판자격증, 스포츠윤리지도사, 스포츠마사지, 유아체육, 스포츠테이핑, 퍼스널트레이너, 스포츠애널리스트, 스포츠에이전시 등':
    '- Chứng chỉ đẳng Taekwondo, Chứng chỉ sư phạm quốc tế, Trọng tài, HLV đạo đức thể thao,\n  Massage thể thao, Thể dục mầm non, Băng dán thể thao, PT, Phân tích thể thao, Môi giới thể thao',
  '- 조○○, 2024년 졸업, 강원춘천시청 태권도선수단 - 김○○, 2024년 졸업, 경북성주군청 태권도선수단 - 정○○, 2023년 졸업, 체육회 스포츠인권 전문강사 - 서○○, 2023년 졸업, 청담제일정형외과 건강관리사':
@@ -228,7 +228,7 @@ T = {
  '- 국제공인 자격증 (글로벌 통용) : ACA / ACP (Adobe사 국제공인 자격), GTQ 1·2급 (국제 IT 자격 ICDL 상호인증 연계) - 국제 연계 민간 공인 자격증 (한국어 필기시험 포함) : 컴퓨터그래픽스운용기능사, 웹디자인기능사 등':
    '- Chứng chỉ quốc tế (dùng toàn cầu): ACA / ACP (chứng chỉ quốc tế của Adobe), GTQ cấp 1·2\n'
    '  (liên thông công nhận với chứng chỉ IT quốc tế ICDL)\n'
-   '- Chứng chỉ dân lập liên thông quốc tế (có thi viết tiếng Hàn): Vận hành đồ họa máy tính, Thiết kế web...',
+   '- Chứng chỉ kỹ thuật quốc gia liên thông quốc tế (có phần thi viết tiếng Hàn): Kỹ thuật viên Vận hành Đồ họa Máy tính, Kỹ thuật viên Thiết kế Web...',
  '- 글로벌 진출 직무:': '- Vị trí làm việc toàn cầu:',
  '- 진출 분야 및 기업 형태:': '- Lĩnh vực và loại hình doanh nghiệp:',
  '· 브랜드 디자이너, 패키지 & 광고 디자이너, 출판/편집 디자이너 · 영상/모션그래픽 디자이너, 3D 모델러/ 애니메이터 · UI/UX 디자이너, 웹/모바일 콘텐츠 기획 및 제작자 · 게임 그래픽 및 미디어 콘텐츠 제작자':
@@ -308,7 +308,7 @@ T = {
    '“Đào tạo nhà sáng tạo thiết kế thời trang - trang sức\nAI trên nền tảng digital twin 3D”',
  '황예진 교수 l 010-3185-3450': 'GS. 황예진 l 010-3185-3450',
  '디자인론, 패션테크니컬디자인, 라이노CAD, 패션액세서리디자인, IT융합제품개발, 메타버스 3D패션쇼, 패션마케팅, 귀금속창업실무':
-   'Lý thuyết thiết kế, Thiết kế kỹ thuật thời trang, Rhino CAD,\nThiết kế phụ kiện, Phát triển sản phẩm hội tụ IT, Metaverse,\nTrình diễn thời trang 3D, Marketing thời trang, Khởi nghiệp kim hoàn',
+   'Lý thuyết thiết kế, Thiết kế kỹ thuật thời trang, Rhino CAD, Thiết kế phụ kiện, Phát triển sản phẩm hội tụ IT, Metaverse, Trình diễn thời trang 3D, Marketing thời trang, Nghiệp vụ khởi nghiệp kim hoàn',
  '패션테크니컬디자인, 보석감정사, 주얼리마스터': 'Thiết kế kỹ thuật thời trang, Giám định đá quý, Jewelry Master',
  '- 필수 자격증:': '- Chứng chỉ bắt buộc:',
  'GTQ그래픽기술자격(포토샵, 일러스트, 인디자인)': 'GTQ (Photoshop, Illustrator, InDesign)',
@@ -342,11 +342,11 @@ T = {
    '“Đào tạo nhân lực làm đẹp toàn cầu dẫn đầu\nsự hội tụ giữa công nghệ AI·số và K-Beauty”',
  '박혜선 교수ㅣ010-9212-3414': 'GS. 박혜선ㅣ010-9212-3414',
  '한국영화특수분장, 3D및크리에이티브네일아트, K-뷰티영상크리에이터, 특수헤어디자인, 맨즈헤어, 에스테틱임상세미나, 메디컬스킨케어, 기초화장품제조실습, 색조화장품제조실습, 미용영어':
-   'Hóa trang đặc biệt điện ảnh Hàn, Nail art 3D và sáng tạo, Sáng tạo video K-Beauty, Tạo mẫu tóc đặc biệt,\nTóc nam, Hội thảo lâm sàng thẩm mỹ, Chăm sóc da y học, Thực hành mỹ phẩm cơ bản và trang điểm, Tiếng Anh làm đẹp',
+   'Hóa trang đặc biệt điện ảnh Hàn, Nail art 3D và sáng tạo, Sáng tạo video K-Beauty, Tạo mẫu tóc đặc biệt,\nTóc nam, Hội thảo lâm sàng thẩm mỹ, Chăm sóc da y khoa, Thực hành sản xuất mỹ phẩm cơ bản, Thực hành sản xuất mỹ phẩm trang điểm, Tiếng Anh làm đẹp',
  '- 국가자격 :': '- Chứng chỉ quốc gia:',
  '- 졸업 후 취득 가능 자격 :': '- Chứng chỉ có thể lấy sau tốt nghiệp:',
  '미용사(일반, 피부, 메이크업, 네일), 이용사, 맞춤형화장품조제관리사, 컬러리스트 (산업기사/기사), SMAT(서비스경영)':
-   'Thợ làm đẹp (tổng hợp, da, trang điểm, nail),\nThợ cắt tóc, Quản lý pha chế mỹ phẩm theo yêu cầu,\nChuyên viên màu sắc, SMAT (quản trị dịch vụ)',
+   'Chuyên viên Làm đẹp (Tổng hợp, Da, Trang điểm, Nail),\nChuyên viên Cắt tóc, Quản lý pha chế mỹ phẩm theo yêu cầu,\nChuyên viên màu sắc, SMAT (quản trị dịch vụ)',
  '미용사 종합 면허증, 중등학교 정교사 2급 (교직이수자 대상)':
    'Chứng chỉ làm đẹp tổng hợp, Giáo viên trung học bậc 2\n(dành cho người học chương trình sư phạm)',
  '- 정○○, 박○○(2026년 졸업) : 아이디헤어(서울) - 고○○(2026년 졸업) : 아티디(서울) - 김○○(2026년 졸업) : 박준뷰티랩 성수퍼퓸점(서울) - 임○○(2026년 졸업) : 쏨네일 창업 - 시○○(2025년 졸업) : 진경여자고등학교':
@@ -401,20 +401,20 @@ T = {
  '프로젝션 맵핑 수업': 'Lớp projection mapping',
 
  # ══ 35쪽 항공서비스학과
- '“현장 실무능력을 갖춘 글로벌 항공서비스 전문가 양성”': '“Đào tạo chuyên gia dịch vụ hàng không toàn cầu\ncó năng lực thực hành”',
+ '“현장 실무능력을 갖춘 글로벌 항공서비스 전문가 양성”': '“Đào tạo chuyên gia dịch vụ HK\ntoàn cầu có năng lực thực hành”',
  '김미정 교수ㅣ010-7764-0218': 'GS. 김미정ㅣ010-7764-0218',
  '1학년: 승무원이미지메이킹, 항공영어1·2, 서비스롤플레이, 항공관광학원론, 항공객실서비스론,':
-   'Năm 1: Xây dựng hình ảnh tiếp viên, Tiếng Anh hàng không 1·2, Nhập vai dịch vụ, Nhập môn hàng không - du lịch,',
- '항공여행지리, 항공객실서비스실무': 'Lý thuyết dịch vụ khoang hành khách, Địa lý du lịch hàng không, Thực hành dịch vụ khoang',
+   'Năm 1: Xây dựng hình ảnh tiếp viên, Tiếng Anh HK 1·2, Nhập vai dịch vụ, Nhập môn HK - du lịch,',
+ '항공여행지리, 항공객실서비스실무': 'Lý thuyết dịch vụ khoang hành khách, Địa lý du lịch HK, Thực hành dịch vụ khoang',
  '2학년: 항공식음료론, 항공중국어, 항공식음료실무, 항공일본어, 글로벌서비스매너, 항공사경영론,':
-   'Năm 2: Đồ ăn - thức uống hàng không, Tiếng Trung hàng không, Thực hành F&B, Tiếng Nhật hàng không,',
+   'Năm 2: Đồ ăn - thức uống HK, Tiếng Trung HK, Thực hành F&B, Tiếng Nhật HK,',
  '서비스롤플레이, 항공예약, 항공영어3·4': 'Lễ nghi dịch vụ toàn cầu, Quản trị hãng bay, Nhập vai dịch vụ, Đặt chỗ, Tiếng Anh HK 3·4',
  '3학년: 항공기구조론, 공항서비스실무, 항공안전, 항공발권, 항공헬스, 항공영어5·6, 항공안전수영,':
-   'Năm 3: Cấu tạo tàu bay, Thực hành dịch vụ sân bay, An toàn hàng không, Xuất vé, Sức khỏe hàng không,',
- '항공면접실무1·2, 항공기내방송': 'Tiếng Anh HK 5·6, Bơi an toàn hàng không, Thực hành phỏng vấn 1·2, Phát thanh trên khoang',
+   'Năm 3: Cấu tạo tàu bay, Thực hành dịch vụ sân bay, An toàn HK, Xuất vé, Sức khỏe HK,',
+ '항공면접실무1·2, 항공기내방송': 'Tiếng Anh HK 5·6, Bơi an toàn HK, Thực hành phỏng vấn 1·2, Phát thanh trên khoang',
  '4학년: 항공서비스기업론, 항공인터뷰실습, 캡스톤디자인, 진로세미나, 항공인터뷰영어1·2, 현장실습,':
-   'Năm 4: Doanh nghiệp dịch vụ hàng không, Thực hành phỏng vấn, Đồ án tốt nghiệp, Seminar nghề nghiệp,',
- '항공취업글쓰기': 'Tiếng Anh phỏng vấn HK 1·2, Thực tập hiện trường, Viết hồ sơ xin việc hàng không',
+   'Năm 4: Doanh nghiệp dịch vụ HK, Thực hành phỏng vấn, Đồ án tốt nghiệp, Seminar nghề nghiệp,',
+ '항공취업글쓰기': 'Tiếng Anh phỏng vấn HK 1·2, Thực tập hiện trường, Viết hồ sơ xin việc HK',
  '- 필수 자격증 : TOEIC, TOEIC SPEAKING, 항공예약발권 1급(ABACUS), 심폐소생술(CPR)':
    '- Chứng chỉ bắt buộc: TOEIC, TOEIC SPEAKING, Đặt chỗ - xuất vé cấp 1 (ABACUS), Hồi sức tim phổi (CPR)',
  '아시아나항공 객실승무원, 티웨이항공 객실승무원, 진에어 객실승무원, 파라타항공 객실승무원, 비엣젯항공 객실승무원, 중국동방항공 항공기지상조업 전과정 현장 총괄, 한국공항보안(주), 광주공항 보안 및 항공안전 담당, 홀리데이인호텔, 인스파이어호텔':

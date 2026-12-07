@@ -1,0 +1,3 @@
+p3   ci13  줄 3 -> 4  7.50->7.00  폭 381.9 | ※ Chỉ công nhận chứng chỉ ngôn ngữ còn hiệu lực tính đến hạn chót nhận
+p5   ci21  줄 2 -> 3  7.80->7.80  폭 23.5 | Nhân văn / Xã hội
+p5   ci44  줄 2 -> 4  7.80->6.30  폭 23.5 | Khoa học / tự nhiên

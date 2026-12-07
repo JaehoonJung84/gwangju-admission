@@ -1,304 +1,226 @@
 FIT  p1 lines 1->1 size 24.57->12.82 | Thông tin tuyển sinh dành cho người nước ngoài
 FIT  p1 lines 1->1 size 15.41->10.91 | Sau ĐH
-FIT  p2 lines 1->1 size 7.84->6.09 | Nhận hồ sơ
-FIT  p2 lines 1->1 size 7.84->6.09 | 16/11/2026 (T2) 10:00 ~ 04/12 (T6) 17:00
-FIT  p2 lines 1->1 size 7.84->6.09 | 14/12/2026 (T2) 10:00 ~ 31/12 (T5) 17:00
-FIT  p2 lines 1->1 size 7.84->6.09 | 07/12/2026 (T2) ~ 10/12 (T5)
-FIT  p2 lines 1->1 size 7.84->6.09 | 04/01/2027 (T2) ~ 07/01 (T5)
-FIT  p2 lines 1->1 size 7.84->6.09 | Xét hồ sơ
-FIT  p2 lines 1->1 size 7.84->6.09 | Phỏng vấn
-FIT  p2 lines 1->1 size 7.84->6.09 | 15/12/2026 (T3) ~ 18/12 (T6)
-FIT  p2 lines 1->1 size 7.84->6.09 | 12/01/2027 (T3) ~ 15/01 (T6)
-FIT  p2 lines 1->1 size 7.84->6.09 | 23/12/2026 (T4)
-FIT  p2 lines 1->1 size 7.84->6.09 | 21/01/2027 (T5)
-FIT  p2 lines 1->1 size 7.84->6.09 | Công bố kết quả
-FIT  p2 lines 1->1 size 7.84->6.09 | 04/01/2027 (T2) ~ 08/01 (T6)
-FIT  p2 lines 1->1 size 7.84->6.09 | 25/01/2027 (T2) ~ 29/01 (T6)
-FIT  p2 lines 1->1 size 7.84->6.09 | Nộp học phí
-FIT  p2 lines 1->1 size 7.84->6.09 | Cấp Giấy phép nhập học
-FIT  p2 lines 1->1 size 7.84->6.09 | Cấp sau khi nộp học phí và xác minh hồ sơ
-FIT  p2 lines 1->1 size 7.84->6.09 | Tháng 1 ~ tháng 2/2027
-FIT  p2 lines 1->1 size 7.84->6.09 | Xin visa
-FIT  p2 lines 1->1 size 7.84->6.09 | Khai giảng
-FIT  p2 lines 1->1 size 7.84->6.09 | 02/3/2027 (T3)
-FIT  p2 lines 1->1 size 7.80->5.80 | Nhận hồ sơ
-FIT  p2 lines 1->1 size 8.00->5.80 | Xét hồ sơ
-FIT  p2 lines 1->1 size 7.80->5.80 | Phỏng vấn
+FIT  p2 lines 1->1 size 7.84->7.09 | Nhận hồ sơ
+FIT  p2 lines 1->1 size 7.84->7.09 | Xét hồ sơ
+FIT  p2 lines 1->1 size 7.84->7.09 | Phỏng vấn
+FIT  p2 lines 1->1 size 7.84->7.09 | Công bố kết quả
+FIT  p2 lines 1->1 size 7.84->7.09 | Nộp học phí
+FIT  p2 lines 1->1 size 7.84->7.09 | Cấp Giấy phép nhập học
+FIT  p2 lines 1->1 size 7.84->7.09 | Cấp sau khi nộp học phí và xác minh hồ sơ
+FIT  p2 lines 1->1 size 7.84->7.09 | Xin visa
+FIT  p2 lines 1->1 size 7.84->7.09 | Khai giảng
+FIT  p2 lines 1->1 size 8.00->6.55 | Xét hồ sơ
 FIT  p2 lines 1->1 size 7.80->5.80 | Công bố kết quả
-FIT  p2 lines 1->1 size 7.80->5.80 | Nộp học phí
-FIT  p2 lines 1->1 size 7.80->5.80 | Cấp Giấy phép nhập học
+FIT  p2 lines 1->1 size 7.80->6.55 | Nộp học phí
+FIT  p2 lines 1->1 size 7.80->6.55 | Cấp Giấy phép nhập học
 FIT  p2 lines 1->1 size 7.80->5.80 | Xin visa
 FIT  p2 lines 1->2 size 7.80->5.80 | Nhập cảnh · Khai giảng
-FIT  p2 lines 1->1 size 8.00->5.44 | Hạng mục
-FIT  p2 lines 1->1 size 8.00->5.44 | Nội dung đánh giá
-FIT  p2 lines 1->1 size 8.00->5.44 | Điểm
 FIT  p2 lines 2->2 size 8.00->5.44 | ○ Kiểm tra điều kiện dự tuyển, học lực · điểm số tại trường 
-FIT  p2 lines 1->2 size 8.00->5.44 | Đạt //Không đạt
-FIT  p2 lines 1->1 size 8.00->5.44 | Xét hồ sơ
-FIT  p2 lines 1->1 size 8.00->5.44 | Phỏng vấn
+FIT  p2 lines 1->2 size 8.00->5.75 | Đạt //Không đạt
+FIT  p2 lines 1->1 size 8.00->5.75 | Xét hồ sơ
+FIT  p2 lines 1->1 size 8.00->5.75 | Phỏng vấn
 FIT  p2 lines 1->1 size 8.00->5.44 | ○ Đánh giá tổng hợp chuyên môn, ngôn ngữ, kế hoạch nghiên cứ
-FIT  p2 lines 1->1 size 8.00->5.44 | 100 điểm
+FIT  p2 lines 1->1 size 8.00->5.75 | 100 điểm
 FIT  p2 lines 2->2 size 8.00->5.25 | ○ Ứng viên đạt yêu cầu ở vòng xét hồ sơ và đạt từ 70 điểm tr
 FIT  p2 lines 1->2 size 8.00->5.44 | Tiêu chuẩn/tuyển chọn
-FIT  p2 lines 1->1 size 8.00->6.00 | Hạng mục
-FIT  p2 lines 1->1 size 8.00->6.00 | Nội dung
 FIT  p2 lines 2->2 size 8.00->6.00 | ○ Người nước ngoài có cả cha và mẹ đều là người nước ngoài/○
-FIT  p2 lines 1->1 size 8.00->6.00 | Chung
+FIT  p2 lines 1->1 size 8.00->7.25 | Chung
 FIT  p2 lines 2->2 size 8.00->6.00 | ○ Người đã có bằng cử nhân tại Hàn Quốc hoặc nước ngoài (gồm
 FIT  p2 lines 1->1 size 8.00->6.00 | Thạc sĩ
-FIT  p2 lines 1->2 size 8.00->6.09 | Nhập học mới
+FIT  p2 lines 1->2 size 8.00->7.00 | Nhập học mới
 FIT  p2 lines 2->2 size 8.00->6.00 | ○ Người đã có bằng thạc sĩ tại Hàn Quốc hoặc nước ngoài (gồm
 FIT  p2 lines 1->1 size 8.00->6.00 | Tiến sĩ
 FIT  p2 lines 1->2 size 8.00->6.00 | ○ Người học đúng nhóm ngành và đã hoàn thành từ 2 học kỳ trở
-FIT  p2 lines 1->1 size 8.00->6.00 | Thạc sĩ
-FIT  p2 lines 1->2 size 8.00->6.09 | Chuyển tiếp
-FIT  p2 lines 1->1 size 8.00->6.00 | Tiến sĩ
+FIT  p2 lines 1->2 size 8.00->7.00 | Chuyển tiếp
 FIT  p2 lines 1->2 size 8.00->6.00 | ○ Người học đúng nhóm ngành và đã hoàn thành từ 2 học kỳ trở
-FIT  p3 lines 1->1 size 8.00->6.34 | Hạng mục
-FIT  p3 lines 1->1 size 8.00->6.34 | Nội dung
-FIT  p3 lines 3->3 size 7.84->5.50 | ○ Chỉ người có chứng chỉ điều dưỡng (RN) được dự tuyển; kế h
-FIT  p3 lines 1->1 size 8.00->5.50 | Ngành Điều dưỡng
+FIT  p3 lines 3->4 size 7.84->6.34 | ○ Chỉ người có chứng chỉ điều dưỡng (RN) được dự tuyển; kế h
+FIT  p3 lines 1->2 size 8.00->6.84 | Ngành Điều dưỡng
 FIT  p3 lines 3->4 size 7.84->6.34 | ○ Có TOPIK (gồm TOPIK IBT) cấp 3 trở lên hoặc chứng chỉ tươn
 FIT  p3 lines 2->2 size 8.00->6.34 | Hệ tiếng Hàn/(có chứng chỉ)
-FIT  p3 lines 1->2 size 8.00->5.50 | Năng lực/ngôn ngữ
+FIT  p3 lines 1->2 size 8.00->7.00 | Năng lực/ngôn ngữ
 FIT  p3 lines 4->4 size 7.84->6.34 | ○ Người chưa đạt điều kiện tiếng Hàn nêu trên có thể dự tuyể
-FIT  p3 lines 2->2 size 8.00->6.34 | Hệ tiếng Hàn/(song ngữ)
+FIT  p3 lines 2->2 size 8.00->7.34 | Hệ tiếng Hàn/(song ngữ)
 FIT  p3 lines 1->1 size 8.00->5.50 | ○ Đạt TOPIK cấp 4 trở lên hoặc GU-TOPIK cấp 4 trở lên
 FIT  p3 lines 1->2 size 8.00->5.50 | Điều kiện/tốt nghiệp
 FIT  p3 lines 3->4 size 7.50->7.00 | ※ Chỉ công nhận chứng chỉ ngôn ngữ còn hiệu lực tính đến hạn
-FIT  p3 lines 1->1 size 8.00->5.44 | STT
-FIT  p3 lines 1->1 size 8.00->5.44 | Hồ sơ dự tuyển
-FIT  p3 lines 1->1 size 8.00->5.44 | Ghi chú
-FIT  p3 lines 2->2 size 8.00->5.44 | ○ Đơn dự tuyển, kế hoạch học tập · nghiên cứu, bản giới thiệ
-FIT  p3 lines 1->2 size 8.00->5.44 | Đơn xin nhập học (mẫu của Nhà trường)
-FIT  p3 lines 1->1 size 8.00->5.44 | Bản sao hộ chiếu và 2 ảnh thẻ
-FIT  p3 lines 1->1 size 8.00->5.44 | ○ Hộ chiếu còn hạn từ 6 tháng trở lên tính từ ngày nhập học
+FIT  p3 lines 2->2 size 8.00->5.50 | ○ Đơn dự tuyển, kế hoạch học tập · nghiên cứu, bản giới thiệ
+FIT  p3 lines 1->2 size 8.00->5.50 | Đơn xin nhập học (mẫu của Nhà trường)
+FIT  p3 lines 1->1 size 8.00->7.00 | Bản sao hộ chiếu và 2 ảnh thẻ
+FIT  p3 lines 1->1 size 8.00->5.50 | ○ Hộ chiếu còn hạn từ 6 tháng trở lên tính từ ngày nhập học
 FIT  p3 lines 1->1 size 8.00->5.00 | Bản sao CMND/CCCD bản thân và cha mẹ
 FIT  p3 lines 1->1 size 8.00->5.44 | ○ Giấy tờ tùy thân hoặc giấy chứng nhận quốc tịch của nước s
-FIT  p3 lines 3->4 size 8.00->5.44 | ○ Trung Quốc: bản sao sổ hộ khẩu (từ 2 sổ trở lên: thêm giấy
-FIT  p3 lines 1->1 size 8.00->5.44 | Giấy tờ chứng minh quan hệ gia đình
-FIT  p3 lines 1->1 size 8.00->5.44 | ○ Chỉ áp dụng với người đang cư trú tại Hàn Quốc
-FIT  p3 lines 1->1 size 8.00->5.44 | Bản sao thẻ cư trú (ARC)
+FIT  p3 lines 3->4 size 8.00->5.50 | ○ Trung Quốc: bản sao sổ hộ khẩu (từ 2 sổ trở lên: thêm giấy
+FIT  p3 lines 1->2 size 8.00->6.00 | Giấy tờ chứng minh quan hệ gia đình
+FIT  p3 lines 1->1 size 8.00->5.50 | ○ Chỉ áp dụng với người đang cư trú tại Hàn Quốc
+FIT  p3 lines 1->1 size 8.00->7.00 | Bản sao thẻ cư trú (ARC)
 FIT  p3 lines 6->8 size 8.00->5.50 | ○ Thạc sĩ: Giấy chứng nhận tốt nghiệp (hoặc dự kiến tốt nghi
-FIT  p3 lines 2->1 size 8.00->5.44 | Bằng tốt nghiệp (dự kiến) trường cũ
-FIT  p3 lines 3->3 size 8.00->5.44 | ○ (Thạc sĩ) Bảng điểm toàn khóa đại học/○ (Tiến sĩ) Bảng điể
-FIT  p3 lines 1->1 size 8.00->5.44 | Bảng điểm trường cũ
-FIT  p3 lines 1->1 size 8.00->5.44 | ○ Chỉ áp dụng với thí sinh tiến sĩ có luận văn (tối đa 3 tra
-FIT  p3 lines 1->1 size 8.00->5.44 | Tóm tắt luận văn thạc sĩ
+FIT  p3 lines 2->2 size 8.00->7.00 | Bằng tốt nghiệp (dự kiến) trường cũ
+FIT  p3 lines 3->3 size 8.00->5.50 | ○ (Thạc sĩ) Bảng điểm toàn khóa đại học/○ (Tiến sĩ) Bảng điể
+FIT  p3 lines 1->1 size 8.00->6.25 | Bảng điểm trường cũ
+FIT  p3 lines 1->1 size 8.00->5.50 | ○ Chỉ áp dụng với thí sinh tiến sĩ có luận văn (tối đa 3 tra
 FIT  p3 lines 7->8 size 8.00->5.50 | ○ Đang ở Hàn Quốc: giấy xác nhận số dư ngân hàng Hàn Quốc từ
-FIT  p3 lines 1->1 size 8.00->5.44 | Giấy tờ chứng minh tài chính
-FIT  p3 lines 3->3 size 8.00->5.44 | ○ Giấy xác nhận công tác: do nơi làm việc cấp (hộ kinh doanh
-FIT  p3 lines 1->2 size 8.00->5.44 | Giấy xác nhận công tác và thu nhập của cha mẹ
-FIT  p3 lines 2->2 size 8.00->5.44 | ○ Hệ tiếng Hàn (có chứng chỉ): 1 bản chứng chỉ TOPIK/   ※ Ph
-FIT  p3 lines 1->1 size 8.00->5.44 | Chứng chỉ năng lực ngôn ngữ
-FIT  p4 lines 1->1 size 8.00->5.44 | Khối
-FIT  p4 lines 1->1 size 8.00->5.44 | Ngành tuyển sinh
-FIT  p4 lines 1->1 size 8.00->5.44 | Hệ tiếng Anh
-FIT  p4 lines 1->1 size 8.00->5.44 | Chuyên ngành cấp bằng
-FIT  p4 lines 1->1 size 8.00->5.44 | Học phí (KRW)
-FIT  p4 lines 1->1 size 8.00->5.44 | Quản trị kinh doanh
+FIT  p3 lines 1->1 size 8.00->7.00 | Giấy tờ chứng minh tài chính
+FIT  p3 lines 3->3 size 8.00->5.50 | ○ Giấy xác nhận công tác: do nơi làm việc cấp (hộ kinh doanh
+FIT  p3 lines 1->2 size 8.00->5.50 | Giấy xác nhận công tác và thu nhập của cha mẹ
+FIT  p3 lines 2->2 size 8.00->5.50 | ○ Hệ tiếng Hàn (có chứng chỉ): 1 bản chứng chỉ TOPIK/   ※ Ph
+FIT  p3 lines 1->2 size 8.00->8.00 | Chứng chỉ năng lực ngôn ngữ
+FIT  p4 lines 1->2 size 8.00->8.00 | Hệ tiếng Anh
+FIT  p4 lines 1->2 size 8.00->8.00 | Chuyên ngành cấp bằng
+FIT  p4 lines 1->2 size 8.00->8.00 | Học phí (KRW)
+FIT  p4 lines 1->1 size 8.00->6.00 | Quản trị kinh doanh
 FIT  p4 lines 1->1 size 8.00->5.44 | Quản trị KD
-FIT  p4 lines 1->1 size 8.00->5.44 | Kế toán - Thuế
+FIT  p4 lines 1->1 size 8.00->6.00 | Kế toán - Thuế
 FIT  p4 lines 1->1 size 8.00->5.44 | Kế toán, Thuế
+FIT  p4 lines 1->1 size 8.00->6.00 | Quản trị Logistics
 FIT  p4 lines 1->1 size 8.00->5.44 | Quản trị Logistics
-FIT  p4 lines 1->1 size 8.00->5.44 | Quản trị Logistics
-FIT  p4 lines 1->1 size 8.00->5.44 | Quản trị Khách sạn - Du lịch
+FIT  p4 lines 1->1 size 8.00->5.75 | Quản trị Khách sạn - Du lịch
 FIT  p4 lines 1->1 size 8.00->5.44 | Quản trị Khách sạn và Du lịch
-FIT  p4 lines 1->1 size 8.00->5.44 | Ẩm thực Khách sạn
+FIT  p4 lines 1->1 size 8.00->6.00 | Ẩm thực Khách sạn
 FIT  p4 lines 1->1 size 8.00->5.44 | Ẩm thực Khách sạn
 FIT  p4 lines 1->2 size 8.00->6.50 | Nhân văn/Xã hội
-FIT  p4 lines 1->1 size 8.00->5.44 | Cảnh sát học
+FIT  p4 lines 1->1 size 8.00->6.00 | Cảnh sát học
 FIT  p4 lines 1->1 size 8.00->5.44 | Cảnh sát
-FIT  p4 lines 1->1 size 8.00->5.44 | Giáo dục Mầm non
+FIT  p4 lines 1->1 size 8.00->6.00 | Giáo dục Mầm non
 FIT  p4 lines 1->1 size 8.00->5.44 | GD Mầm non
-FIT  p4 lines 1->1 size 8.00->5.44 | Thông tin - Thư viện
+FIT  p4 lines 1->1 size 8.00->6.00 | Thông tin - Thư viện
 FIT  p4 lines 1->1 size 8.00->5.44 | Thông tin - Thư viện
 FIT  p4 lines 1->1 size 8.00->5.44 | Tái thiết ĐT · BĐS
 FIT  p4 lines 1->2 size 8.00->5.00 | Tái thiết ĐT,/Bất động sản
-FIT  p4 lines 1->1 size 8.00->5.44 | Khoa học Máy tính
+FIT  p4 lines 1->1 size 8.00->6.00 | Khoa học Máy tính
 FIT  p4 lines 1->1 size 8.00->5.44 | Khoa học Máy tính
 FIT  p4 lines 1->1 size 8.00->5.44 | KT Thông tin - Truyền thông
 FIT  p4 lines 1->2 size 8.00->5.00 | Thông tin,/Truyền thông
-FIT  p4 lines 1->1 size 8.00->5.44 | Kỹ thuật Xây dựng công trình
+FIT  p4 lines 1->1 size 8.00->6.00 | Kỹ thuật Xây dựng công trình
 FIT  p4 lines 1->1 size 8.00->5.44 | Xây dựng CT
-FIT  p4 lines 1->1 size 8.00->5.44 | Kỹ thuật Kiến trúc
+FIT  p4 lines 1->1 size 8.00->6.00 | Kỹ thuật Kiến trúc
 FIT  p4 lines 1->1 size 8.00->5.44 | KT Kiến trúc
 FIT  p4 lines 1->1 size 8.00->6.50 | Kỹ thuật
-FIT  p4 lines 1->1 size 8.00->5.44 | Kiến trúc
+FIT  p4 lines 1->1 size 8.00->6.00 | Kiến trúc
 FIT  p4 lines 1->1 size 8.00->5.44 | Kiến trúc
 FIT  p4 lines 2->2 size 8.00->5.44 | Hội tụ năng lượng,/Cơ khí ô tô
-FIT  p4 lines 1->1 size 8.00->5.44 | Công nghệ hội tụ tương lai
+FIT  p4 lines 1->1 size 8.00->6.00 | Công nghệ hội tụ tương lai
 FIT  p4 lines 1->2 size 8.00->5.00 | Kỹ thuật An toàn và/Phòng chống Thiên tai
 FIT  p4 lines 1->2 size 8.00->5.00 | Kỹ thuật An toàn và/Phòng chống Thiên tai
 FIT  p4 lines 2->2 size 8.00->5.44 | Thị giác, Công nghiệp,/Trang sức, Nội thất
-FIT  p4 lines 1->1 size 8.00->5.44 | Thiết kế
-FIT  p4 lines 1->1 size 8.00->5.44 | Nhiếp ảnh
+FIT  p4 lines 1->1 size 8.00->6.00 | Thiết kế
+FIT  p4 lines 1->1 size 8.00->6.00 | Nhiếp ảnh
 FIT  p4 lines 1->1 size 8.00->5.44 | Nhiếp ảnh
 FIT  p4 lines 1->2 size 8.00->6.50 | Nghệ thuật/Thể dục
 FIT  p4 lines 2->2 size 8.00->5.44 | Tóc, Da liễu,/Trang điểm, Nail
-FIT  p4 lines 1->1 size 8.00->5.44 | Làm đẹp
-FIT  p4 lines 1->1 size 8.00->5.44 | Nội dung văn hóa
+FIT  p4 lines 1->1 size 8.00->6.00 | Làm đẹp
+FIT  p4 lines 1->1 size 8.00->6.00 | Nội dung văn hóa
 FIT  p4 lines 1->1 size 8.00->5.44 | Nội dung văn hóa
 FIT  p4 lines 1->1 size 8.00->5.44 | Dinh dưỡng thực phẩm
 FIT  p4 lines 1->2 size 8.00->5.00 | Dinh dưỡng TP,/Ngành cà phê
-FIT  p4 lines 1->2 size 8.00->6.50 | Khoa học/tự nhiên
+FIT  p4 lines 1->2 size 8.00->8.00 | Khoa học/tự nhiên
+FIT  p4 lines 1->1 size 8.00->6.00 | Thời trang
 FIT  p4 lines 1->1 size 8.00->5.44 | Thời trang
-FIT  p4 lines 1->1 size 8.00->5.44 | Thời trang
-FIT  p4 lines 2->2 size 8.00->5.44 | Chuyên ngành cấp bằng
-FIT  p4 lines 1->1 size 8.00->5.44 | Phân loại
-FIT  p4 lines 1->1 size 8.00->5.44 | Ngành tuyển sinh
-FIT  p4 lines 1->1 size 8.00->5.44 | Hệ tiếng Anh
-FIT  p4 lines 1->1 size 8.00->5.44 | Học phí (KRW)
-FIT  p4 lines 1->1 size 8.00->5.44 | Quản trị kinh doanh
+FIT  p4 lines 1->2 size 8.00->8.00 | Học phí (KRW)
+FIT  p4 lines 1->1 size 8.00->6.25 | Quản trị kinh doanh
 FIT  p4 lines 1->1 size 8.00->5.44 | Quản trị KD
-FIT  p4 lines 1->1 size 8.00->5.44 | Kế toán - Thuế
+FIT  p4 lines 1->1 size 8.00->6.25 | Kế toán - Thuế
 FIT  p4 lines 1->1 size 8.00->5.44 | Kế toán, Thuế
-FIT  p4 lines 1->1 size 8.00->5.44 | Quản trị Logistics
+FIT  p4 lines 1->1 size 8.00->6.25 | Quản trị Logistics
 FIT  p4 lines 1->1 size 8.00->5.44 | Quản trị Logistics
 FIT  p4 lines 1->1 size 8.00->5.44 | Tái thiết ĐT · BĐS
 FIT  p4 lines 1->2 size 8.00->5.00 | Tái thiết ĐT,/Bất động sản
 FIT  p4 lines 1->1 size 8.00->5.44 | Quản trị Khách sạn - Du lịch
 FIT  p4 lines 1->2 size 8.00->5.00 | Quản trị Khách sạn và Du lịch
-FIT  p4 lines 1->1 size 8.00->5.44 | Giáo dục thường xuyên
+FIT  p4 lines 1->1 size 8.00->6.25 | Giáo dục thường xuyên
 FIT  p4 lines 1->1 size 8.00->5.44 | GD thường xuyên
-FIT  p4 lines 1->1 size 8.00->5.44 | Giáo dục Mầm non
+FIT  p4 lines 1->1 size 8.00->6.25 | Giáo dục Mầm non
 FIT  p4 lines 1->1 size 8.00->5.44 | GD Mầm non
-FIT  p4 lines 1->1 size 8.00->5.44 | Khởi nghiệp
+FIT  p4 lines 1->1 size 8.00->6.25 | Khởi nghiệp
 FIT  p4 lines 1->1 size 8.00->5.44 | Khởi nghiệp
 FIT  p4 lines 2->2 size 8.00->5.44 | GD ngôn ngữ-VH Hàn,/Nội dung GD văn hóa
-FIT  p4 lines 1->2 size 8.00->5.44 | Nội dung GD Ngôn ngữ - Văn hóa Hàn
+FIT  p4 lines 1->2 size 8.00->5.50 | Nội dung GD Ngôn ngữ - Văn hóa Hàn
 FIT  p4 lines 1->2 size 8.00->6.50 | Đơn ngành
-FIT  p4 lines 1->1 size 8.00->5.44 | Kỹ thuật Xây dựng công trình
+FIT  p4 lines 1->1 size 8.00->6.25 | Kỹ thuật Xây dựng công trình
 FIT  p4 lines 1->1 size 8.00->5.44 | Xây dựng CT
 FIT  p4 lines 2->2 size 8.00->5.44 | Hội tụ năng lượng,/Cơ khí ô tô
-FIT  p4 lines 1->1 size 8.00->5.44 | Công nghệ hội tụ tương lai
+FIT  p4 lines 1->1 size 8.00->5.50 | Công nghệ hội tụ tương lai
 FIT  p4 lines 1->2 size 8.00->5.00 | Kỹ thuật An toàn và/Phòng chống Thiên tai
 FIT  p4 lines 1->2 size 8.00->5.00 | Kỹ thuật An toàn và/Phòng chống Thiên tai
 FIT  p4 lines 2->2 size 8.00->5.44 | Thị giác, Công nghiệp,/Trang sức, Nội thất
-FIT  p4 lines 1->1 size 8.00->5.44 | Thiết kế
+FIT  p4 lines 1->1 size 8.00->5.50 | Thiết kế
 FIT  p4 lines 2->2 size 8.00->5.44 | Tóc, Da liễu,/Trang điểm, Nail
-FIT  p4 lines 1->1 size 8.00->5.44 | Làm đẹp
-FIT  p4 lines 1->1 size 8.00->5.44 | Ngành Điều dưỡng
+FIT  p4 lines 1->1 size 8.00->6.25 | Làm đẹp
+FIT  p4 lines 1->1 size 8.00->6.25 | Ngành Điều dưỡng
 FIT  p4 lines 1->1 size 8.00->5.44 | Điều dưỡng
-FIT  p4 lines 1->1 size 8.00->5.44 | Cảnh sát · Tư pháp · HC
+FIT  p4 lines 1->1 size 8.00->6.25 | Cảnh sát · Tư pháp · HC
 FIT  p4 lines 1->1 size 8.00->5.44 | Cảnh sát, Luật, HC
-FIT  p4 lines 1->1 size 8.00->6.50 | Liên ngành
-FIT  p4 lines 1->1 size 8.00->5.44 | KT Quang · Thông tin TT
+FIT  p4 lines 1->2 size 8.00->8.00 | Liên ngành
+FIT  p4 lines 1->1 size 8.00->5.50 | KT Quang · Thông tin TT
 FIT  p4 lines 1->1 size 8.00->5.44 | Quang · Thông tin TT
-FIT  p5 lines 1->1 size 8.00->5.30 | Khối
-FIT  p5 lines 1->1 size 8.00->5.44 | Ngành tuyển sinh
-FIT  p5 lines 1->1 size 8.00->5.44 | Chuyên ngành cấp bằng
-FIT  p5 lines 1->1 size 8.00->5.44 | Học phí (KRW)
+FIT  p5 lines 1->2 size 8.00->8.00 | Chuyên ngành cấp bằng
 FIT  p5 lines 1->1 size 7.80->5.55 | Giáo dục thường xuyên
-FIT  p5 lines 1->1 size 8.00->5.55 | GD thường xuyên
+FIT  p5 lines 1->1 size 8.00->6.25 | GD thường xuyên
 FIT  p5 lines 1->2 size 7.80->5.55 | GD · Tư vấn thanh thiếu niên
 FIT  p5 lines 1->1 size 8.00->5.55 | Giáo dục học
 FIT  p5 lines 1->2 size 7.80->5.55 | Khoa Tâm lý học/Tham vấn Lâm sàng
-FIT  p5 lines 1->2 size 8.00->5.55 | Tâm lý lâm sàng,/Tâm lý tư vấn
-FIT  p5 lines 2->3 size 7.80->5.30 | Nhân văn/Xã hội
+FIT  p5 lines 1->2 size 8.00->6.05 | Tâm lý lâm sàng,/Tâm lý tư vấn
+FIT  p5 lines 2->3 size 7.80->7.80 | Nhân văn/Xã hội
 FIT  p5 lines 1->1 size 7.80->5.55 | Quản lý Y tế
-FIT  p5 lines 1->2 size 8.00->5.55 | Quản lý y tế,/Quản trị y tế
+FIT  p5 lines 1->2 size 8.00->6.25 | Quản lý y tế,/Quản trị y tế
 FIT  p5 lines 1->1 size 7.80->5.55 | Giáo dục tiếng Hàn
-FIT  p5 lines 1->1 size 8.00->5.55 | GD tiếng Hàn
+FIT  p5 lines 1->1 size 8.00->6.25 | GD tiếng Hàn
 FIT  p5 lines 1->1 size 7.80->5.55 | Khởi nghiệp
-FIT  p5 lines 1->2 size 8.00->5.55 | Khởi nghiệp,/Nhượng quyền
+FIT  p5 lines 1->2 size 8.00->6.25 | Khởi nghiệp,/Nhượng quyền
 FIT  p5 lines 1->1 size 7.80->5.55 | Luật
-FIT  p5 lines 1->1 size 8.00->5.55 | Luật học
-FIT  p5 lines 1->1 size 8.00->5.55 | Trị liệu ngôn ngữ lâm sàng
+FIT  p5 lines 1->1 size 8.00->6.25 | Luật học
+FIT  p5 lines 1->1 size 8.00->6.05 | Trị liệu ngôn ngữ lâm sàng
 FIT  p5 lines 1->1 size 7.80->5.55 | Trị liệu ngôn ngữ lâm sàng
 FIT  p5 lines 2->3 size 7.80->5.30 | Khoa học/tự nhiên
 FIT  p5 lines 1->1 size 7.80->5.55 | Ngành Điều dưỡng
-FIT  p5 lines 1->1 size 8.00->5.55 | Điều dưỡng
+FIT  p5 lines 1->1 size 8.00->6.25 | Điều dưỡng
 FIT  p5 lines 1->1 size 7.80->5.55 | Hoạt động trị liệu
-FIT  p5 lines 1->1 size 8.00->5.55 | Hoạt động trị liệu
+FIT  p5 lines 1->1 size 8.00->6.25 | Hoạt động trị liệu
 FIT  p5 lines 1->1 size 7.80->5.30 | Huấn luyện thể thao
 FIT  p5 lines 1->2 size 7.80->4.80 | Nghệ thuật/Thể dục
 FIT  p5 lines 1->1 size 8.00->5.30 | Đạo đức thể thao
 FIT  p5 lines 1->1 size 8.00->7.75 | Hệ tiếng Hàn
 FIT  p5 lines 1->1 size 8.00->7.75 | Chỉ tiêu
-FIT  p5 lines 1->1 size 8.00->5.30 | Ngành tuyển sinh
 FIT  p5 lines 1->2 size 7.80->7.80 | Học phí (KRW)
 FIT  p5 lines 2->2 size 8.00->7.75 | Hệ song/ngữ
 FIT  p5 lines 1->1 size 8.00->7.75 | Mới
 FIT  p5 lines 1->1 size 8.00->7.75 | C.tiếp
-FIT  p5 lines 1->1 size 8.00->5.30 | Phúc lợi xã hội
-FIT  p5 lines 1->1 size 7.80->5.30 | Thạc sĩ
-FIT  p5 lines 1->2 size 7.80->5.30 | Chính sách PLXH,/Phương pháp thực hành PLXH
-FIT  p5 lines 1->1 size 8.00->5.30 | 25
-FIT  p5 lines 1->1 size 8.00->5.30 | 11
-FIT  p5 lines 3->5 size 7.80->5.30 | Chính sách · hành chính PLXH, Sức khỏe tâm thần · phúc lợi y
-FIT  p5 lines 1->1 size 8.00->5.30 | Phúc lợi xã hội
+FIT  p5 lines 1->2 size 7.80->7.80 | Thạc sĩ
+FIT  p5 lines 1->2 size 7.80->6.05 | Chính sách PLXH,/Phương pháp thực hành PLXH
+FIT  p5 lines 3->5 size 7.80->6.05 | Chính sách · hành chính PLXH, Sức khỏe tâm thần · phúc lợi y
 FIT  p5 lines 1->2 size 7.80->7.80 | Tiến sĩ
-FIT  p5 lines 1->1 size 8.00->5.30 | 10
-FIT  p5 lines 1->1 size 8.00->5.30 | 3
-FIT  p5 lines 1->1 size 8.00->5.30 | Hạng mục
-FIT  p5 lines 1->1 size 8.00->5.44 | Người đang ở Hàn Quốc
-FIT  p5 lines 1->1 size 8.00->5.44 | Người đang ở nước ngoài
-FIT  p5 lines 1->1 size 8.00->5.30 | Nơi nộp
-FIT  p5 lines 1->1 size 8.00->5.44 | Phòng Hợp tác Quốc tế, ĐH Gwangju
-FIT  p5 lines 1->1 size 8.00->5.44 | ĐSQ/LSQ Hàn Quốc tại nước sở tại
-FIT  p5 lines 1->1 size 8.00->5.30 | Nội dung
-FIT  p5 lines 1->1 size 8.00->5.44 | Chuyển đổi tư cách lưu trú (D-2)
-FIT  p5 lines 1->1 size 8.00->5.44 | Cấp visa du học (D-2)
-FIT  p5 lines 1->1 size 8.00->5.44 | Tháng 2/2027
-FIT  p5 lines 1->1 size 8.00->5.44 | Tháng 1 ~ tháng 2/2027
-FIT  p5 lines 1->1 size 8.00->5.30 | Thời điểm
-FIT  p5 lines 2->3 size 8.00->5.44 | ○ Tham dự buổi hướng dẫn chuyển đổi tư cách lưu trú của Phòn
-FIT  p5 lines 2->3 size 8.00->5.44 | ○ Sau khi nộp học phí · xác minh bản gốc, Nhà trường gửi hồ 
-FIT  p5 lines 1->1 size 8.00->5.30 | Quy trình
-FIT  p5 lines 2->2 size 8.00->5.44 | ○ Nộp trước khi hết hạn lưu trú · trước khai giảng/○ Ở lại H
-FIT  p5 lines 1->1 size 8.00->5.44 | ○ Đăng ký người nước ngoài ngay sau khi nhập cảnh
-FIT  p5 lines 1->1 size 8.00->5.30 | Lưu ý
+FIT  p5 lines 1->1 size 8.00->7.25 | Phòng Hợp tác Quốc tế, ĐH Gwangju
+FIT  p5 lines 1->1 size 8.00->7.25 | Chuyển đổi tư cách lưu trú (D-2)
+FIT  p5 lines 1->1 size 8.00->7.25 | Tháng 2/2027
+FIT  p5 lines 2->3 size 8.00->6.00 | ○ Tham dự buổi hướng dẫn chuyển đổi tư cách lưu trú của Phòn
+FIT  p5 lines 2->3 size 8.00->6.00 | ○ Sau khi nộp học phí · xác minh bản gốc, Nhà trường gửi hồ 
+FIT  p5 lines 1->1 size 8.00->6.00 | Quy trình
+FIT  p5 lines 2->2 size 8.00->7.25 | ○ Nộp trước khi hết hạn lưu trú · trước khai giảng/○ Ở lại H
+FIT  p5 lines 1->2 size 8.00->7.25 | ○ Đăng ký người nước ngoài ngay sau khi nhập cảnh
+FIT  p5 lines 1->1 size 8.00->7.25 | Lưu ý
 FIT  p6 lines 1->2 size 7.50->6.50 | ※ Học bổng trong trường áp dụng một hạng mục có lợi nhất cho
 FIT  p6 lines 1->1 size 8.00->6.75 | Tên học bổng
 FIT  p6 lines 1->2 size 8.00->6.75 | Tiêu chuẩn/tuyển chọn
 FIT  p6 lines 1->1 size 8.00->6.75 | Nội dung học bổng
-FIT  p6 lines 1->1 size 8.00->6.75 | Có TOPIK cấp 4 trở lên
-FIT  p6 lines 1->1 size 8.00->6.75 | Giảm 50% học phí
-FIT  p6 lines 1->1 size 8.00->7.25 | HB TOPIK
-FIT  p6 lines 1->1 size 8.00->6.75 | Có TOPIK cấp 3
-FIT  p6 lines 1->1 size 8.00->6.75 | Giảm 40% học phí
-FIT  p6 lines 1->1 size 8.00->6.00 | Hạng mục
-FIT  p6 lines 1->1 size 8.00->6.00 | Tên học bổng
-FIT  p6 lines 1->2 size 8.00->6.00 | Tiêu chuẩn/tuyển chọn
-FIT  p6 lines 1->1 size 8.00->6.00 | Nội dung học bổng
+FIT  p6 lines 1->1 size 8.00->7.50 | Hạng mục
+FIT  p6 lines 1->1 size 8.00->7.50 | Tên học bổng
+FIT  p6 lines 1->2 size 8.00->7.50 | Tiêu chuẩn/tuyển chọn
+FIT  p6 lines 1->1 size 8.00->7.50 | Nội dung học bổng
 FIT  p6 lines 1->1 size 8.00->6.00 | HB đặc biệt Hosim
 FIT  p6 lines 1->1 size 8.00->6.00 | Người có đóng góp cho sự phát triển của trường
 FIT  p6 lines 1->1 size 8.00->6.00 | Theo thư tiến cử đặc biệt
-FIT  p6 lines 2->2 size 8.00->6.00 | Miễn phí nhập học/Học phí 50%
-FIT  p6 lines 1->1 size 8.00->6.00 | HB Hosim
-FIT  p6 lines 1->1 size 8.00->6.00 | Người đã nhận bằng cử nhân · thạc sĩ tại trường
-FIT  p6 lines 1->2 size 8.00->7.25 | Trong/trường
-FIT  p6 lines 1->1 size 8.00->6.00 | HB đặc biệt
-FIT  p6 lines 1->1 size 8.00->6.00 | Ngành hợp đồng...
-FIT  p6 lines 1->1 size 8.00->6.00 | Học phí theo chỉ định
-FIT  p6 lines 3->3 size 8.00->6.00 | Miễn phí nhập học/Thạc sĩ: học phí 70%/Tiến sĩ: học phí 50%
-FIT  p6 lines 2->3 size 8.00->6.00 | Cán bộ, nhân viên đang công tác tại trường và pháp nhân nhà 
-FIT  p6 lines 1->1 size 8.00->6.00 | HB phúc lợi cán bộ
-FIT  p6 lines 1->1 size 8.00->6.50 | HB hội cựu SV
-FIT  p6 lines 1->1 size 8.00->6.00 | Chỉ định/tình nguyện, khác
-FIT  p6 lines 1->1 size 8.00->6.50 | HB quỹ hợp tác
-FIT  p6 lines 1->2 size 8.00->7.25 | Ngoài/trường
+FIT  p6 lines 1->1 size 8.00->7.75 | HB Hosim
+FIT  p6 lines 1->2 size 8.00->8.00 | Người đã nhận bằng cử nhân · thạc sĩ tại trường
+FIT  p6 lines 1->2 size 8.00->8.00 | Trong/trường
+FIT  p6 lines 1->1 size 8.00->7.75 | HB đặc biệt
+FIT  p6 lines 2->3 size 8.00->8.00 | Cán bộ, nhân viên đang công tác tại trường và pháp nhân nhà 
+FIT  p6 lines 1->2 size 8.00->7.75 | HB phúc lợi cán bộ
+FIT  p6 lines 1->1 size 8.00->7.75 | HB hội cựu SV
+FIT  p6 lines 1->1 size 8.00->7.75 | HB quỹ hợp tác
+FIT  p6 lines 1->2 size 8.00->8.00 | Ngoài/trường
 FIT  p6 lines 1->1 size 8.00->6.50 | HB ngoài trường khác
 FIT  p6 lines 4->4 size 8.00->7.25 | Sinh viên mới · chuyển tiếp có thể chọn ở ký túc xá hoặc ở n
-FIT  p6 lines 1->1 size 8.00->7.25 | Phí quản lý (tính 180 ngày)
-FIT  p6 lines 1->1 size 8.00->7.25 | Tiền ăn (tính 130 ngày, 4.500 KRW/bữa)
-FIT  p6 lines 1->1 size 8.00->7.25 | 1.306.800 KRW
-FIT  p6 lines 1->1 size 8.00->7.25 | 585.000 KRW
-FIT  p6 lines 1->1 size 8.00->7.25 | Phòng 2
-FIT  p6 lines 1->1 size 8.00->7.25 | 1 bữa/ngày
-FIT  p6 lines 1->1 size 8.00->7.25 | Phòng 3
-FIT  p6 lines 1->1 size 8.00->7.25 | 1.119.600 KRW
-FIT  p6 lines 1->1 size 8.00->7.25 | 2 bữa/ngày
-FIT  p6 lines 1->1 size 8.00->7.25 | 1.170.000 KRW
-FIT  p6 lines 1->1 size 8.00->7.25 | 889.200 KRW
-FIT  p6 lines 1->1 size 8.00->7.25 | 1.755.000 KRW
-FIT  p6 lines 1->1 size 8.00->7.25 | Phòng 4
-FIT  p6 lines 1->1 size 8.00->7.25 | 3 bữa/ngày
 FIT  p6 lines 5->5 size 7.50->7.25 | ※ Phòng 2 · 3 người chỉ đăng ký được trong phạm vi phòng còn
 FIT  p7 lines 1->1 size 7.80->6.80 | Chọn KTX
-FIT  p7 lines 1->1 size 8.00->6.80 | Đăng ký ở
-FIT  p7 lines 1->1 size 7.80->6.80 | Nộp phí KTX
 FIT  p7 lines 1->2 size 7.80->6.80 | Công bố phòng
 FIT  p7 lines 1->1 size 7.80->6.80 | Vào ở
 FIT  p7 lines 1->1 size 8.00->6.50 | Đăng ký ở: trang web KTX → SV mới · chuyển tiếp (đăng nhập b
@@ -307,18 +229,16 @@ FIT  p7 lines 5->5 size 8.00->7.25 | Cần mang theo: giấy tờ tùy thân, ch
 FIT  p7 lines 4->4 size 8.00->7.25 | Người rời KTX giữa chừng không được vào lại trong học kỳ đó 
 FIT  p7 lines 1->1 size 8.00->7.25 | Liên hệ: Văn phòng KTX +82-62-670-2803 / https://dorm.gwangj
 FIT  p7 lines 1->1 size 8.00->7.00 | Sau đại học
-FIT  p7 lines 1->1 size 8.00->7.00 | Học 9 tín chỉ
 FIT  p7 lines 2->2 size 8.00->7.25 | Chế độ thay thế luận văn/(học môn thay thế thay cho viết luậ
 FIT  p7 lines 1->1 size 8.00->7.00 | Sau ĐH Y tế - Tư vấn - Chính sách
 FIT  p7 lines 1->1 size 8.00->7.00 | Học 6 tín chỉ
 FIT  p7 lines 3->3 size 8.00->7.00 | Tham gia: sau khi đăng ký người nước ngoài tại Hàn Quốc sẽ t
-FIT  p8 lines 26->33 size 8.00->7.75 | 1. Thí sinh không được dự tuyển đồng thời từ hai ngành trở l
+FIT  p8 lines 26->35 size 8.00->8.00 | 1. Thí sinh không được dự tuyển đồng thời từ hai ngành trở l
 FIT  p8 lines 2->2 size 7.50->7.00 | ※ Vị trí tòa nhà và xem VR bên trong: https://www.gwangju.ac
-FIT  p8 lines 1->1 size 8.00->6.00 | Ngôn ngữ · Quốc gia
-FIT  p8 lines 1->1 size 8.00->6.00 | Số điện thoại
-FIT  p8 lines 1->1 size 8.00->6.00 | Ngôn ngữ · Quốc gia
-FIT  p8 lines 1->1 size 8.00->6.00 | Số điện thoại
-FIT  p8 lines 1->1 size 8.00->6.00 | Tiếng Trung
+FIT  p8 lines 1->1 size 8.00->7.75 | Ngôn ngữ · Quốc gia
+FIT  p8 lines 1->1 size 8.00->7.75 | Số điện thoại
+FIT  p8 lines 1->1 size 8.00->7.75 | Ngôn ngữ · Quốc gia
+FIT  p8 lines 1->1 size 8.00->7.75 | Số điện thoại
 FIT  p8 lines 1->1 size 8.00->6.00 | Tiếng Việt
 FIT  p8 lines 1->1 size 8.00->6.00 | Mông Cổ và các nước khác
 FIT  p8 lines 1->1 size 8.00->6.00 | Tiếng Anh
