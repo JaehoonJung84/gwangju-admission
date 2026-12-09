@@ -72,7 +72,7 @@ def build(key, out_path):
             t, w = TYP[ch]
             b[2 + k * 6] = t
             b[2 + k * 6 + 1] = w
-        bf_id[combo] = len(bf_idx) + len(bf_recs)
+        bf_id[combo] = len(bf_idx) + len(bf_recs) + 1   # 테두리 ID 는 1부터
         bf_recs.append(rec(H.TAG + 4, src_bf[1], bytes(b)))
 
     # 제목 글자모양(15번)을 18pt 로 줄인다
@@ -255,10 +255,7 @@ def _cells(spec):
             for rr in range(r, r + rspan):
                 for cc in range(c, c + cspan):
                     used[rr][cc] = True
-            L = 'o' if c == 0 else 't'
-            R = 'o' if c + cspan >= nc else 't'
-            T = 'o' if r == 0 else ('d' if r == head else 't')
-            B = 'o' if r + rspan >= nr else ('d' if r + rspan == head else 't')
+            L = R = T = B = 't'          # 전부 가는 홑줄 — 겹줄·굵은줄 없음
             boxes.append({'c': c, 'r': r, 'cs': cspan, 'rs': rspan,
                           'bf': L + R + T + B, 'text': lines, 'lines': len(lines),
                           'bold': 'b' in flag or r < head, 'left': 'l' in flag,
