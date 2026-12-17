@@ -1,0 +1,315 @@
+  TBL@3698
+   CELL colAddr="0" rowAddr="0" @6476
+     txt: 박애인 양성      창의인 양성      전문인 양성
+   CELL colAddr="7" rowAddr="0" @7307
+   CELL colAddr="18" rowAddr="0" @9556
+     txt: 2026학년도 광주대학교 학⋅처장단회의 회의자료 (국제협력처)
+   CELL colAddr="7" rowAddr="1" @10407
+     txt: 일시:
+   CELL colAddr="7" rowAddr="2" @11227
+     txt:  2026.12.16.(수) 14:00
+   CELL colAddr="8" rowAddr="2" @12049
+     txt: 장소:
+   CELL colAddr="10" rowAddr="2" @12853
+     txt: 행정관 6층 회의실
+   CELL colAddr="11" rowAddr="2" @13664
+     txt: 작성:
+   CELL colAddr="14" rowAddr="2" @14468
+     txt: 국제협력처장 김은실
+   CELL colAddr="15" rowAddr="2" @15279
+   CELL colAddr="0" rowAddr="3" @16070
+   CELL colAddr="1" rowAddr="3" @16839
+   CELL colAddr="2" rowAddr="3" @17608
+   CELL colAddr="5" rowAddr="3" @18378
+   CELL colAddr="6" rowAddr="3" @19147
+   CELL colAddr="7" rowAddr="3" @20268
+   CELL colAddr="9" rowAddr="3" @21039
+   CELL colAddr="12" rowAddr="3" @21811
+   CELL colAddr="17" rowAddr="3" @22583
+   CELL colAddr="19" rowAddr="3" @23354
+   CELL colAddr="20" rowAddr="3" @24125
+     txt: 실시사항
+   CELL colAddr="0" rowAddr="4" @24942
+    TBL@25523
+       txt: 연번
+     CELL colAddr="0" rowAddr="0" @26811
+       txt: 현안
+     CELL colAddr="1" rowAddr="0" @27614
+       txt: 조치사항 및 향후계획
+     CELL colAddr="2" rowAddr="0" @28427
+       txt: 1
+     CELL colAddr="0" rowAddr="1" @29244
+       txt: 중국, 베트남 4+0 복수학위(중외합작판학, 강서수리대학, 베트남대학) TF팀 12.14. 킥오프(Kick-off) 
+     CELL colAddr="1" rowAddr="1" @30559
+       txt: - 4+0 운영 우수대학 벤치마킹 및 네트워킹
+       txt: - 해당 국가 및 기관 줌회의 및 MOU 체결/ 협약
+       txt: - 각 부서별 역할 수행 및 서류 준비
+     CELL colAddr="2" rowAddr="1" @32229
+       txt: 2
+     CELL colAddr="0" rowAddr="2" @33046
+       txt: 국제협력처 리뉴얼 홈페이지 개시 및 영상물 업로드
+     CELL colAddr="1" rowAddr="2" @34025
+       txt: - 12월 셋째주까지 완료 예정
+     CELL colAddr="2" rowAddr="2" @34844
+       txt: 3
+     CELL colAddr="0" rowAddr="3" @35661
+       txt: 한국산학협력개발원 ‘요양보호사’ 관련 학과 영어트랙 가능 여부 요청 
+     CELL colAddr="1" rowAddr="3" @36653
+       txt: - 한국산학협력개발원과의 세부적 협의
+       txt: - 관련학과 미팅
+     CELL colAddr="2" rowAddr="3" @37806
+       txt: 4
+     CELL colAddr="0" rowAddr="4" @38623
+       txt: 유학생 장학정책 학생처 협의(12.14.)
+     CELL colAddr="1" rowAddr="4" @39600
+       txt: - 국제화역량 인증 장학기준 및 정책방향 반영 
+       txt: - 관련 규정 개정
+     CELL colAddr="2" rowAddr="4" @40909
+       txt: 5
+     CELL colAddr="0" rowAddr="5" @41726
+       txt: 유학생 입시 1차 접수 마감 및 2차 모집
+     CELL colAddr="1" rowAddr="5" @42698
+       txt: - SNS홍보, 유학원 협약체결, 전형책자 배포 등
+     CELL colAddr="2" rowAddr="5" @43677
+       txt: 6
+     CELL colAddr="0" rowAddr="6" @44494
+       txt: 26년도 앵커사업 마무리 및 27년도 사업구상
+     CELL colAddr="1" rowAddr="6" @45468
+       txt: - 26년도 결과보고 및 27년도 사업기획
+     CELL colAddr="2" rowAddr="6" @46293
+    /TBL
+     txt: 팀장님. 이 현안사항은 매주 다른내용으로 해주세요. 한 꼭지가 길게가지않도록...그리고 요약사항도 있지만, 협의할 사항까지 기
+     txt: [현안사항]
+     txt: (1) 국제협력팀
+     txt: ①
+     txt:  2027학년도 1학기 학부⋅전기 대학원 과정 1차 지원자 서류심사
+     txt:     - 일  자: 2026. 12. 7.(월) ∼ 12. 10.(목)
+     txt:     - 대  상: 학부 9명, 대학원 26명
+     txt:     - 향후일정: ㉠ 면접심사: 2026. 12. 15.(화) ∼ 12. 18.(금)
+     txt:   ㉡ 합격자 발표: 2026. 12. 23.(수)
+     txt:     ※ 2차 원서접수 기간: 2026. 12. 14. (월) ∼ 12. 31.(목) 
+     txt: ②
+     txt:  2027학년도 봄학기 한국어 어학연수 과정 입학 1차 원서 접수
+     txt:     - 접수기간: 2026. 11. 30.(월) ∼ 12. 11.(금)
+     txt:     - 접수인원: 총 109명
+     txt:       ※ 교육국제화역량인증제 미인증(일반대) 사유로 인하여 2026학년도 봄학기 한국어 어학연수 과정 입학생은 2명
+     txt:     - 향후일정: ㉠ 서류 및 면접심사: 2026. 12. 14.(월) ∼ 12. 24.(목)
+     txt:   ㉡ 합격자 발표: 2026. 12. 28.(월)
+     txt: ※ 2차 원서접수 
+     txt: 넣어주세요 
+     txt: 현 계획으로는 어학연수는 2차 원서접수기간이 없음
+     txt: 기간:
+     txt:    ③ 2026학년도 제2차 GU-TOPIK 실시
+     txt:     - 일  자: 2026. 12. 15.(화) 14:00 ∼ 17:00
+     txt:     - 장  소: 호심관 3층 소강당
+     txt:     - 대  상: 학위 과정 진학예정자 중 TOPIK 3급 미소지자 및 졸업예정자 중 TOPIK 4급 미소지자 79명
+     txt: ④
+     txt:  2026 GU INTERNATIONAL PARTY 시상자 인터뷰 실시
+     txt:     - 내  용: 학생 경연 시상자 5명 인터뷰 실시(대외협력처의 요청)
+     txt:     - 일  자: 2026. 12. 9.(수) 13:00
+     txt:     - 장  소: 호심관 4층 라이티라운지 
+     txt: ⑤
+     txt:  외국인 유학생 유치 홍보 영상 업로드
+     txt:     - 요청일: 2026. 12. 14.(월)
+     txt:     - 내  용: 4개 언어 버전(영어/중국어/몽골어/베트남어) 캠퍼스 투어 등 홍보 영상 각 3개, 총 12개 유튜브 업
+     txt: ⑥
+     txt:  영어교육(영어특별반) 위탁 업체 선정 요청
+     txt:     - 요청일: 2026. 12. 11.(금)
+     txt:     - 내  용: 영어교육(영어특별반) 위탁 운영 업체 선정 요청(총무처)
+     txt:     - 대  상: 본교 학부 과정 재학생
+     txt:     - 계약기간: 2027. 3. 1. ∼ 2030. 2. 28.(3년)
+     txt: ⑦
+     txt:  2026-3학기 사회통합프로그램 운영 관련 서류 제출
+     txt:     - 운영기간: 2026. 9. 6.(일) ∼ 11. 29.(일)(2026-3학기)
+     txt:     - 학기명: 2026-3학기
+     txt:     - 수강생: 51명(3개 분반)
+     txt:     - 실시사항: 2026-3학기 출석부, 평가표, 만족도조사 등 운영 관련 서류 제출
+     txt:     - 제출처: 남부대학교 대외협력처(거점 운영기관)
+     txt:     ※ 2027학년도까지 진행한 후, 계속 진행여부 판단
+     txt: (2) 국제교육센터
+     txt: ①
+     txt:  중국 4+0 복수학위(중외합작판학) 사업 TF 회의
+     txt:     - 일  자: 2026. 12. 14.(월) 13:30
+     txt:     - 장  소: 호심관 6층 국제협력처장실
+     txt:     - 참석인원: 
+     txt: 국제협력처장, 기획부처장, 교무부처장 외 7명 
+     txt:     - 회의내용: 중외합작판학사업 운영을 위한 각 부서별 검토사항 논의
+    TBL@67375
+       txt: 순번
+     CELL colAddr="0" rowAddr="0" @68657
+       txt: 구분
+     CELL colAddr="1" rowAddr="0" @69460
+       txt: 소속
+     CELL colAddr="3" rowAddr="0" @70265
+       txt: 성명
+     CELL colAddr="4" rowAddr="0" @71069
+       txt: 비고
+     CELL colAddr="5" rowAddr="0" @71872
+       txt: 1
+     CELL colAddr="0" rowAddr="1" @72689
+       txt: 총괄
+     CELL colAddr="1" rowAddr="1" @73492
+       txt: 처장
+     CELL colAddr="2" rowAddr="1" @74295
+       txt: 국제협력처
+     CELL colAddr="3" rowAddr="1" @75102
+       txt: 김은실
+     CELL colAddr="4" rowAddr="1" @75907
+     CELL colAddr="5" rowAddr="1" @76687
+       txt: 2
+     CELL colAddr="0" rowAddr="2" @77504
+       txt: 위원
+     CELL colAddr="1" rowAddr="2" @78307
+       txt: 원장
+     CELL colAddr="2" rowAddr="2" @79110
+       txt: 정보전산원
+     CELL colAddr="3" rowAddr="2" @79917
+       txt: 한상우
+     CELL colAddr="4" rowAddr="2" @80722
+     CELL colAddr="5" rowAddr="2" @81502
+       txt: 3
+     CELL colAddr="0" rowAddr="3" @82319
+       txt: 부처장
+     CELL colAddr="2" rowAddr="3" @83123
+       txt: 국제협력처
+     CELL colAddr="3" rowAddr="3" @83930
+       txt: 최재영
+     CELL colAddr="4" rowAddr="3" @84735
+     CELL colAddr="5" rowAddr="3" @85515
+       txt: 4
+     CELL colAddr="0" rowAddr="4" @86332
+       txt: 부처장
+     CELL colAddr="2" rowAddr="4" @87136
+       txt: 기획처
+     CELL colAddr="3" rowAddr="4" @87941
+       txt: 정대근
+     CELL colAddr="4" rowAddr="4" @88746
+     CELL colAddr="5" rowAddr="4" @89526
+       txt: 5
+     CELL colAddr="0" rowAddr="5" @90343
+       txt: 부처장
+     CELL colAddr="2" rowAddr="5" @91147
+       txt: 교무처
+     CELL colAddr="3" rowAddr="5" @91952
+       txt: 남윤경
+     CELL colAddr="4" rowAddr="5" @92757
+     CELL colAddr="5" rowAddr="5" @93537
+       txt: 6
+     CELL colAddr="0" rowAddr="6" @94354
+       txt: 실무진
+     CELL colAddr="1" rowAddr="6" @95158
+       txt: 팀장
+     CELL colAddr="2" rowAddr="6" @95961
+       txt: 국제협력처
+     CELL colAddr="3" rowAddr="6" @96768
+       txt: 이병연
+     CELL colAddr="4" rowAddr="6" @97573
+     CELL colAddr="5" rowAddr="6" @98353
+       txt: 7
+     CELL colAddr="0" rowAddr="7" @99170
+       txt: 팀장
+     CELL colAddr="2" rowAddr="7" @99973
+       txt: 총무처/정보전산원
+     CELL colAddr="3" rowAddr="7" @100784
+       txt: 신용현
+     CELL colAddr="4" rowAddr="7" @101589
+     CELL colAddr="5" rowAddr="7" @102369
+       txt: 8
+     CELL colAddr="0" rowAddr="8" @103186
+       txt: 팀장
+     CELL colAddr="2" rowAddr="8" @103989
+       txt: 교무처 수업학적팀
+     CELL colAddr="3" rowAddr="8" @104800
+       txt: 정기진
+     CELL colAddr="4" rowAddr="8" @105605
+     CELL colAddr="5" rowAddr="8" @106385
+       txt: 9
+     CELL colAddr="0" rowAddr="9" @107202
+       txt: 팀원
+     CELL colAddr="2" rowAddr="9" @108005
+       txt: 국제협력처
+     CELL colAddr="3" rowAddr="9" @108812
+       txt: 임자령
+     CELL colAddr="4" rowAddr="9" @109617
+     CELL colAddr="5" rowAddr="9" @110397
+       txt: 10
+     CELL colAddr="0" rowAddr="10" @111215
+       txt: 팀원
+     CELL colAddr="2" rowAddr="10" @112019
+       txt: 국제협력처
+     CELL colAddr="3" rowAddr="10" @112827
+       txt: 고해룡
+     CELL colAddr="4" rowAddr="10" @113633
+     CELL colAddr="5" rowAddr="10" @114414
+    /TBL
+     txt:     - TF팀 구성
+     txt:    ② 한국어능력시험(TOPIK) IBT 운영 관련 점검 실시
+     txt:     - 일  자: 2026. 12. 11.(금) 13:00 ∼15:00
+     txt:     - 장  소: 호심관 5층 PC실
+     txt:     - 내  용: 2027년 IBT 용역업체 변경에 따른 시스템 점검
+     txt:    ③ 번역 프로그램 시연회 실시
+     txt:     - 일  자: 2026. 12. 11.(금) 10:30
+     txt:     - 장  소: 호심관 609호 강의실
+     txt:     - 참석자: 업체 관계자 2명, 국제협력부처장, 국제협력팀장 및 팀원 5명
+     txt:     - 업체명: ㈜유비온
+     txt:     - 내  용: 번역 프로그램(코스모스) 시연 실시
+   CELL colAddr="7" rowAddr="4" @118448
+     txt: 계획사항
+   CELL colAddr="0" rowAddr="5" @119272
+     txt: (1) 국제협력팀
+     txt: ①
+     txt:  2027학년도 1학기 학위 과정 1차 지원자 면접심사
+     txt:     - 기  간: 2026. 12. 15.(화) ∼ 12. 18.(금)
+     txt:     - 대  상: 학부 9명, 대학원 26명
+     txt:     - 향후일정: 합격자 발표 2026. 12. 23.(수)
+     txt: ②
+     txt:  2027학년도 봄학기 한국어 어학연수 과정 입학 1차 지원자 서류 및 면접 심사
+     txt:     - 기  간: 2026. 12. 14.(월) ∼ 12. 24.(목)
+     txt:     - 대  상: 지원자 총 109명
+     txt:    ③ 2026학년도 1학기 학위과정 외국인 2차 입학원서 접수
+     txt:     - 접수기간: 2026. 12. 14.(월) ∼ 12. 31.(목)
+     txt:     - 내  용: 2026학년도 1학기 학부 및 대학원 과정 외국인 유학생 2차 입학원서 접수
+     txt:    ④ 
+     txt: 2026 한국대학국제교류협의회/전국대학교국제처장협의회(KAFSA/KADIA) 동계 총회 참가
+     txt:     - 일  자: 2026. 12. 16.(수) ∼ 12. 18.(금), 2박 3일
+     txt:     - 장  소: 경주 더케이호텔
+     txt:     - 출장자: 김은실 국제협력처장
+     txt: (2) 국제교육센터
+     txt: ①
+     txt:  베트남 타이응우옌대학교 내 본교 홍보관 설립 계약 체결
+     txt:     - 내  용: 홍보관 설립 관련 견적 확인 및 계약 체결 진행
+     txt:     - 사업비: 사업비 중 선금 30% 지급 예정
+     txt:    ② 중국⋅몽골 교류 및 유학생 유치 추진
+     txt:     - 중  국: 중경과창직업학원 공동운영 프로그램 운영 검토
+     txt:     - 몽  골: 동부지역 파견 강사 겨울 단기 캠프 계획 초안 수립
+     txt:     - 협  약: 몽골 MONKO BRIDGE 유학원 협력 확인 및 MOU 체결 준비
+     txt:    ③ 외국인 유학생 서포터즈 상반기 실적보고 및 활동비 지출
+     txt:     - 활동기간: 2026. 5. 1.(금) ~ 8. 31.(월)
+     txt:     - 활동내용: SNS 콘텐츠 제작 및 채널 운영
+     txt:     - 활동인원: 3명(뭉흐어르길 외 2명 / 몽골, 중국, 베트남 각 1인)
+     txt:     - 활 동 비: 인당 100,000원
+     txt: (3) 앵커사업단 [ProgressGU센터]
+     txt: ①
+     txt:  외국인 유학생 잡매칭데이 &amp; 인턴십 프로그램 운영
+     txt:     - 운영기간: 2026. 11. 2.(월) ∼ 2027. 2. 12.(금)
+     txt:     - 내  용: 현장면접 참여 기업과의 인턴십 연계 및 학생 사전 안내
+   CELL colAddr="7" rowAddr="5" @132990
+     txt: 협의사항
+   CELL colAddr="0" rowAddr="6" @133814
+   CELL colAddr="7" rowAddr="6" @134597
+   CELL colAddr="0" rowAddr="7" @135391
+   CELL colAddr="7" rowAddr="7" @136193
+   CELL colAddr="9" rowAddr="7" @136973
+   CELL colAddr="13" rowAddr="7" @137753
+     txt: 광주대학교 학⋅처장단회의 자료
+   CELL colAddr="16" rowAddr="7" @138618
+   CELL colAddr="0" rowAddr="8" @140018
+   CELL colAddr="3" rowAddr="8" @140788
+   CELL colAddr="4" rowAddr="8" @141558
+   CELL colAddr="7" rowAddr="8" @142328
+   CELL colAddr="9" rowAddr="8" @143099
+   CELL colAddr="13" rowAddr="8" @143870
+   CELL colAddr="16" rowAddr="8" @144644
+   CELL colAddr="19" rowAddr="8" @145416
+   CELL colAddr="20" rowAddr="8" @146187
+  /TBL
