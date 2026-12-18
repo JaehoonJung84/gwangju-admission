@@ -1,0 +1,175 @@
+  p pp=18 @20543
+  TBL@20654
+ vertAlign="TOP"
+ vertAlign="CENTER"
+    p pp=7 @21594
+       t: 안건1
+   CELL colAddr="0" rowAddr="0" @21937 colSpan="1" rowSpan="1" width="6163" height="3890" vertAlign="CENTER"
+    p pp=41 @22396
+       t: 2026학년도 몽골 동부지역 만달고비시 한국어 강사 <hp:lineBreak/>파견 심의
+   CELL colAddr="1" rowAddr="0" @22940 colSpan="1" rowSpan="1" width="41822" height="3890" vertAlign="CENTER"
+    p pp=39 @23415
+    p pp=39 @23723
+       t: 가. 파견 개요 
+    p pp=39 @24055
+    TBL@24166
+ vertAlign="TOP"
+ vertAlign="CENTER"
+      p pp=7 @25097
+         t: 구분
+     CELL colAddr="0" rowAddr="0" @25431 colSpan="1" rowSpan="1" width="14709" height="2048" vertAlign="CENTER"
+      p pp=7 @25892
+         t: 내용
+     CELL colAddr="1" rowAddr="0" @26226 colSpan="1" rowSpan="1" width="31972" height="2048" vertAlign="CENTER"
+      p pp=45 @26702
+         t: 사 업 명
+     CELL colAddr="0" rowAddr="1" @27052 colSpan="1" rowSpan="1" width="14709" height="1815" vertAlign="CENTER"
+      p pp=45 @27513
+         t: 몽골 만달고비시 한국어 교원 파견
+     CELL colAddr="1" rowAddr="1" @27876 colSpan="1" rowSpan="1" width="31972" height="1815" vertAlign="CENTER"
+      p pp=45 @28352
+         t: 요청 기관
+     CELL colAddr="0" rowAddr="2" @28702 colSpan="1" rowSpan="1" width="14709" height="1815" vertAlign="CENTER"
+      p pp=45 @29163
+         t: 몽골 만달고비시 · 나란차츠랄트 재단
+     CELL colAddr="1" rowAddr="2" @29528 colSpan="1" rowSpan="1" width="31972" height="1815" vertAlign="CENTER"
+      p pp=45 @30004
+         t: 파견 장소
+     CELL colAddr="0" rowAddr="3" @30354 colSpan="1" rowSpan="1" width="14709" height="3279" vertAlign="CENTER"
+      p pp=45 @30815
+         t: 만달고비시청 인근 교육센터 — 센터 명칭(안) 광주대학교 한·몽 문화센터
+     CELL colAddr="1" rowAddr="3" @31349 colSpan="1" rowSpan="1" width="31972" height="3279" vertAlign="CENTER"
+      p pp=45 @31825
+         t: 파견 인원
+     CELL colAddr="0" rowAddr="4" @32175 colSpan="1" rowSpan="1" width="14709" height="1815" vertAlign="CENTER"
+      p pp=45 @32636
+         t: 한국어 교원 1명 (본교 한국어 어학연수과정 강사)
+     CELL colAddr="1" rowAddr="4" @33009 colSpan="1" rowSpan="1" width="31972" height="1815" vertAlign="CENTER"
+      p pp=45 @33485
+         t: 파견 기간
+     CELL colAddr="0" rowAddr="5" @33835 colSpan="1" rowSpan="1" width="14709" height="1815" vertAlign="CENTER"
+      p pp=45 @34296
+         t: 2027. 1. 4.(월)∼2. 19.(금), 7주
+     CELL colAddr="1" rowAddr="5" @34669 colSpan="1" rowSpan="1" width="31972" height="1815" vertAlign="CENTER"
+      p pp=45 @35145
+         t: 수업 운영
+     CELL colAddr="0" rowAddr="6" @35495 colSpan="1" rowSpan="1" width="14709" height="1815" vertAlign="CENTER"
+      p pp=45 @35956
+         t: 오전반·오후반 각 1개 반, 1일 4시간, 주 5일
+     CELL colAddr="1" rowAddr="6" @36329 colSpan="1" rowSpan="1" width="31972" height="1815" vertAlign="CENTER"
+      p pp=45 @36805
+         t: 수강 대상
+     CELL colAddr="0" rowAddr="7" @37155 colSpan="1" rowSpan="1" width="14709" height="3279" vertAlign="CENTER"
+      p pp=45 @37616
+         t: 만달고비시 고등학생, 반당 30∼40명 <hp:lineBreak/>(1회 파견 기준 60∼80명)
+     CELL colAddr="1" rowAddr="7" @38164 colSpan="1" rowSpan="1" width="31972" height="3279" vertAlign="CENTER"
+      p pp=45 @38640
+         t: 담당 시수
+     CELL colAddr="0" rowAddr="8" @38990 colSpan="1" rowSpan="1" width="14709" height="1815" vertAlign="CENTER"
+      p pp=45 @39451
+         t: 주 20시간, 총 140시간 (35일 × 1일 4시간)
+     CELL colAddr="1" rowAddr="8" @39826 colSpan="1" rowSpan="1" width="31972" height="1815"    /TBL
+    p pp=39 @40231
+    p pp=39 @40533
+       t: 나
+    TBL@40667
+ vertAlign="TOP"
+ vertAlign="CENTER"
+      p pp=42 @41601
+         t: 항목
+     CELL colAddr="0" rowAddr="0" @41948 colSpan="1" rowSpan="1" width="15466" height="2281" vertAlign="CENTER"
+      p pp=42 @42409
+         t: 광주대학교 부담
+     CELL colAddr="1" rowAddr="0" @42762 colSpan="1" rowSpan="1" width="15466" height="2281" vertAlign="CENTER"
+      p pp=42 @43223
+         t: 만달고비시 부담
+     CELL colAddr="2" rowAddr="0" @43576 colSpan="1" rowSpan="1" width="15749" height="2281" vertAlign="CENTER"
+      p pp=42 @44051
+         t: 강의료
+     CELL colAddr="0" rowAddr="1" @44425 colSpan="1" rowSpan="1" width="15466" height="282" vertAlign="CENTER"
+      p pp=42 @44884
+         t: 7,700,000원
+      p pp=42 @45226
+         t: (140시간 × 55,000원)
+     CELL colAddr="1" rowAddr="1" @45590 colSpan="1" rowSpan="1" width="15466" height="282" vertAlign="CENTER"
+      p pp=42 @46049
+         t: －
+     CELL colAddr="2" rowAddr="1" @46395 colSpan="1" rowSpan="1" width="15749" height="282" vertAlign="CENTER"
+      p pp=42 @46869
+         t: 해외여행자보험
+     CELL colAddr="0" rowAddr="2" @47247 colSpan="1" rowSpan="1" width="15466" height="282" vertAlign="CENTER"
+      p pp=42 @47706
+         t: 약 750,000원
+     CELL colAddr="1" rowAddr="2" @48061 colSpan="1" rowSpan="1" width="15466" height="282" vertAlign="CENTER"
+      p pp=42 @48520
+         t: －
+     CELL colAddr="2" rowAddr="2" @48866 colSpan="1" rowSpan="1" width="15749" height="282" vertAlign="CENTER"
+      p pp=42 @49340
+         t: 왕복 항공료
+     CELL colAddr="0" rowAddr="3" @49717 colSpan="1" rowSpan="1" width="15466" height="282" vertAlign="CENTER"
+      p pp=42 @50176
+         t: －
+     CELL colAddr="1" rowAddr="3" @50522 colSpan="1" rowSpan="1" width="15466" height="282" vertAlign="CENTER"
+      p pp=42 @50981
+         t: 1,100,000원
+     CELL colAddr="2" rowAddr="3" @51336 colSpan="1" rowSpan="1" width="15749" height="282" vertAlign="CENTER"
+      p pp=42 @51810
+         t: 식비
+     CELL colAddr="0" rowAddr="4" @52183 colSpan="1" rowSpan="1" width="15466" height="282" vertAlign="CENTER"
+      p pp=42 @52642
+         t: －
+     CELL colAddr="1" rowAddr="4" @52988 colSpan="1" rowSpan="1" width="15466" height="282" vertAlign="CENTER"
+      p pp=42 @53447
+         t: 약 480,000원
+      p pp=42 @53789
+         t: (월 800,000투그릭 × 1.5개월)
+     CELL colAddr="2" rowAddr="4" @54307 colSpan="1" rowSpan="1" width="15749" height="282" vertAlign="CENTER"
+      p pp=42 @54781
+         t: 숙소·강의실·안전·모집
+     CELL colAddr="0" rowAddr="5" @55164 colSpan="1" rowSpan="1" width="15466" height="282" vertAlign="CENTER"
+      p pp=42 @55623
+         t: －
+     CELL colAddr="1" rowAddr="5" @55969 colSpan="1" rowSpan="1" width="15466" height="282" vertAlign="CENTER"
+      p pp=44 @56428
+         t: 현물 제공 (숙소, 시청 인근 100㎡ 건물, 현지 안전·의료, 수강생 모집)
+     CELL colAddr="2" rowAddr="5" @57114 colSpan="1" rowSpan="1" width="15749" height="282" vertAlign="CENTER"
+      p pp=42 @57588
+         t: 합  계
+     CELL colAddr="0" rowAddr="6" @57963 colSpan="1" rowSpan="1" width="15466" height="282" vertAlign="CENTER"
+      p pp=42 @58422
+         t: 8,450,000원
+     CELL colAddr="1" rowAddr="6" @58803 colSpan="1" rowSpan="1" width="15466" height="282" vertAlign="CENTER"
+      p pp=42 @59262
+         t: 약 1,580,000원
+     CELL colAddr="2" rowAddr="6" @59645 colSpan="1" rowSpan="1" width="15749" height="282"    /TBL
+       t: . 예산<hp:lineBreak/>
+    p pp=39 @60229
+       t: ※ 
+       t: 투그릭 환산 1투그릭 ≒ 0.4원 적용, 현물 제공분은 금액 산정에서 제외
+    p pp=39 @60640
+       t: ※ 
+       t: 보험료는 추정치로, 추진 확정 시 재무회계팀과 재산출 예정
+    p pp=39 @61042
+    p pp=39 @61345
+       t: 다. 관련내용
+    p pp=48 @61676
+       t: 2026. 9. 몽골 만달고비시와 나란차츠랄트 재단이 한국어 교육센터 설립 및 한국어 교원 파견을 제안하였고, 2026. 12. 16. 만달고비 시장 앞으로 파견
+    p pp=46 @62644
+       t: 파견 강사는 본교 한국어 어학연수과정에서 강의 중인 교원 1명이며, 시간강사 위촉 계약을 체결한 뒤 파견합니다. 이 사업은 유학생 유치 기반 확보를 목적으로 합니
+    p pp=39 @63219
+    p pp=39 @63529
+       t: ※ 향후 운영위원회 심의 통과후 총장 결재 예정
+    p pp=39 @63877
+    p pp=39 @64187
+       t: 다. 관련근거
+    p pp=40 @64527
+       t: ①
+       t:  규정 「한국어 어학연수과정 운영 시행세칙」 상 시간강사의 주당 담당 시수는   15시간 미만으로, 파견 강사의 주 20시간 담당에 대한 예외 인정이 필요합니다.
+    p pp=40 @65198
+       t: ② 강의료 단가는 시간당 55,000원을 적용하였으며, 안건 2의 지급 기준 제정과 함   께 심의가 필요합니다.
+    p pp=47 @65794
+       t:   ③ 재원은 앵커사업단 지원이 불가하여 본예산·추경 중 확정이 필요합니다. 
+    p pp=40 @66172
+    p pp=40 @66554
+    p pp=40 @66857
+   CELL colAddr="0" rowAddr="1" @67173 colSpan="2" rowSpan="1" width="47985" height="62305"  /TBL

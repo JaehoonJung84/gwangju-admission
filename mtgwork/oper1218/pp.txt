@@ -1,0 +1,42 @@
+pp 7   <hh:align horizontal="CENTER" vertical="BASELINE"/>
+     <hh:margin><hc:intent value="0" unit="HWPUNIT"/><hc:left value="0" unit="HWPUNIT"/><hc:right value="0" unit="HWPUNIT"/><hc:prev value="0" unit="HWPUNIT"/><hc:next value="0" unit="HWPUNIT"/></hh:margin>
+pp 18  <hh:align horizontal="JUSTIFY" vertical="BASELINE"/>
+     <hh:margin><hc:intent value="0" unit="HWPUNIT"/><hc:left value="0" unit="HWPUNIT"/><hc:right value="0" unit="HWPUNIT"/><hc:prev value="0" unit="HWPUNIT"/><hc:next value="0" unit="HWPUNIT"/></hh:margin>
+pp 36  <hh:align horizontal="JUSTIFY" vertical="BASELINE"/>
+     <hh:margin><hc:intent value="0" unit="HWPUNIT"/><hc:left value="2680" unit="HWPUNIT"/><hc:right value="0" unit="HWPUNIT"/><hc:prev value="0" unit="HWPUNIT"/><hc:next value="0" unit="HWPUNIT"/></hh:margin>
+pp 37  <hh:align horizontal="JUSTIFY" vertical="BASELINE"/>
+     <hh:margin><hc:intent value="-1000" unit="HWPUNIT"/><hc:left value="1680" unit="HWPUNIT"/><hc:right value="0" unit="HWPUNIT"/><hc:prev value="0" unit="HWPUNIT"/><hc:next value="0" unit="HWPUNIT"/></hh:margin>
+pp 38  <hh:align horizontal="JUSTIFY" vertical="BASELINE"/>
+     <hh:margin><hc:intent value="-1000" unit="HWPUNIT"/><hc:left value="1000" unit="HWPUNIT"/><hc:right value="0" unit="HWPUNIT"/><hc:prev value="0" unit="HWPUNIT"/><hc:next value="0" unit="HWPUNIT"/></hh:margin>
+pp 39  <hh:align horizontal="JUSTIFY" vertical="BASELINE"/>
+     <hh:margin><hc:intent value="0" unit="HWPUNIT"/><hc:left value="0" unit="HWPUNIT"/><hc:right value="0" unit="HWPUNIT"/><hc:prev value="0" unit="HWPUNIT"/><hc:next value="0" unit="HWPUNIT"/></hh:margin>
+pp 40  <hh:align horizontal="JUSTIFY" vertical="BASELINE"/>
+     <hh:margin><hc:intent value="-2441" unit="HWPUNIT"/><hc:left value="0" unit="HWPUNIT"/><hc:right value="0" unit="HWPUNIT"/><hc:prev value="0" unit="HWPUNIT"/><hc:next value="0" unit="HWPUNIT"/></hh:margin>
+pp 41  <hh:align horizontal="CENTER" vertical="BASELINE"/>
+     <hh:margin><hc:intent value="0" unit="HWPUNIT"/><hc:left value="700" unit="HWPUNIT"/><hc:right value="0" unit="HWPUNIT"/><hc:prev value="0" unit="HWPUNIT"/><hc:next value="0" unit="HWPUNIT"/></hh:margin>
+pp 42  <hh:align horizontal="CENTER" vertical="BASELINE"/>
+     <hh:margin><hc:intent value="0" unit="HWPUNIT"/><hc:left value="0" unit="HWPUNIT"/><hc:right value="0" unit="HWPUNIT"/><hc:prev value="50" unit="HWPUNIT"/><hc:next value="50" unit="HWPUNIT"/></hh:margin>
+pp 44  <hh:align horizontal="LEFT" vertical="BASELINE"/>
+     <hh:margin><hc:intent value="0" unit="HWPUNIT"/><hc:left value="0" unit="HWPUNIT"/><hc:right value="0" unit="HWPUNIT"/><hc:prev value="50" unit="HWPUNIT"/><hc:next value="50" unit="HWPUNIT"/></hh:margin>
+pp 45  <hh:align horizontal="CENTER" vertical="BASELINE"/>
+     <hh:margin><hc:intent value="0" unit="HWPUNIT"/><hc:left value="0" unit="HWPUNIT"/><hc:right value="0" unit="HWPUNIT"/><hc:prev value="50" unit="HWPUNIT"/><hc:next value="50" unit="HWPUNIT"/></hh:margin>
+pp 46  <hh:align horizontal="LEFT" vertical="BASELINE"/>
+     <hh:margin><hc:intent value="0" unit="HWPUNIT"/><hc:left value="0" unit="HWPUNIT"/><hc:right value="0" unit="HWPUNIT"/><hc:prev value="0" unit="HWPUNIT"/><hc:next value="200" unit="HWPUNIT"/></hh:margin>
+pp 47  <hh:align horizontal="LEFT" vertical="BASELINE"/>
+     <hh:margin><hc:intent value="0" unit="HWPUNIT"/><hc:left value="0" unit="HWPUNIT"/><hc:right value="0" unit="HWPUNIT"/><hc:prev value="0" unit="HWPUNIT"/><hc:next value="300" unit="HWPUNIT"/></hh:margin>
+pp 48  <hh:align horizontal="LEFT" vertical="BASELINE"/>
+     <hh:margin><hc:intent value="0" unit="HWPUNIT"/><hc:left value="0" unit="HWPUNIT"/><hc:right value="0" unit="HWPUNIT"/><hc:prev value="0" unit="HWPUNIT"/><hc:next value="400" unit="HWPUNIT"/></hh:margin>
+
+--- charPr ---
+cp 23  height=1500 bold=Y color=#000000
+cp 42  height=1500 bold=Y color=#000000
+cp 43  height=1400 bold=Y color=#000000
+cp 44  height=1000 bold=Y color=#000000
+cp 45  height=1200 bold=n color=#000000
+cp 46  height=1200 bold=n color=#0000FF
+cp 48  height=1200 bold=n color=#000000
+cp 49  height=1200 bold=n color=#000000
+cp 50  height=1200 bold=Y color=#000000
+cp 51  height=1200 bold=Y color=#000000
+cp 52  height=900 bold=Y color=#000000
+cp 53  height=900 bold=Y color=#000000
